@@ -1,5 +1,7 @@
 # CURRENT UPDATE — 2026-12-01 S5 WP1 phone thermal system map opened
 
+- Canonical Evidence Index, ID Registry and Restart Snapshot were regenerated successfully after S5 ingestion: [Refresh canonical generated views](https://github.com/xiejinsen/Russia-Thermal/actions/runs/46606519446). Generated-view HEAD: `dee09ebce4f8c06cf71835751d39acc7ad1ff2ac`. The initial health check ran against the pre-refresh commit and is not the post-refresh validation; a new validation commit follows.
+
 - [S5 WP1 phone thermal system problem map](../analysis/audits/s5-phone-thermal-system-problem-map-2026-12-01.md): first-pass heat-source/time-profile/outcome inventory and seven phone scenarios complete; S5 remains OPEN.
 - New canonical evidence: 2026 micromembrane UTVC (0.31/0.41 mm, reported 7 W/cm² anti-gravity prototype), smartphone-display UTVC/graphite stack under steady/transient heating, smartphone battery calorimetry, user-contact/form-factor thermal experience, 0.7 mm flexible LHP bend prototype, and externally water-cooled smartphone TEC demonstration. Six source records, bounded 10Q reads and six claims added.
 - Updated Tsinghua thermal claim/capability and P1/LHP direction baselines. No Russian direction upgraded; no P1/P2/TPU/hold/watch lane change; no experiments, external outreach or internal product values inferred.
