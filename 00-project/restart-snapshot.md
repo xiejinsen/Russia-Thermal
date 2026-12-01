@@ -4,8 +4,8 @@ DO NOT EDIT - GENERATED FROM CANONICAL OBJECTS
 
 - authority: AUTHORITATIVE_V2_1_MAIN
 - mode: PHASE1_PUBLIC_EVIDENCE_RESEARCH
-- phase: S6_REPORT_CONTENT_AUDIT_COMPLETE
-- next: Generate formal DOCX from audited report v1.1; validate headings, tables, fonts, hyperlinks and TOC; then decide whether a separate publication-ready revision is needed.
+- phase: S7_DOCX_AND_FIGURE_BANK_COMPLETE
+- next: User review of generated DOCX and figure bank; after acceptance, reuse SVG/CSV/source assets for leadership PPT.
 
 ## Directions
 
