@@ -576,19 +576,21 @@ def build_docx():
       "9.5 主动冷却的完整系统预算":["fig-12-2027-2029-observation-map"],
       "10.3 最终结论":["fig-13-evidence-to-decision-chain"]}
     by_id={f["id"]:f for f in FIGURES}; current=None; base=REPO_URL+"reports/"
+    def figures_for_heading(title):
+        return [fid for key, ids in anchors.items() if title.startswith(key) for fid in ids]
     for node in soup.contents:
         if not isinstance(node,Tag): continue
         if node.name=="h1":
             if current:
-                for fid in anchors.get(current,[]): add_figure(doc,by_id[fid])
+                for fid in figures_for_heading(current): add_figure(doc,by_id[fid])
                 current=None
         elif node.name=="h2":
             if current:
-                for fid in anchors.get(current,[]): add_figure(doc,by_id[fid])
+                for fid in figures_for_heading(current): add_figure(doc,by_id[fid])
             current=node.get_text(" ",strip=True)
         add_block(doc,node,base)
     if current:
-        for fid in anchors.get(current,[]): add_figure(doc,by_id[fid])
+        for fid in figures_for_heading(current): add_figure(doc,by_id[fid])
     doc.core_properties.title="俄罗斯热管理技术与科研能力综合研究报告"
     doc.core_properties.subject="面向智能手机及紧凑型移动终端的公开证据研究、技术比较与合作决策"
     doc.core_properties.author="Russia-Thermal Research"
