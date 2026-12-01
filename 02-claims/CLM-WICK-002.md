@@ -13,6 +13,8 @@ supporting_sources:
 - PATENT-WO2026045372A1
 - PATENT-WO2024152684A1
 - PATENT-CN117529010B
+- PAPER-CN-WUT-CIO-2024-001
+- PAPER-CN-WUT-ORDERED-WICK-2026-001
 
 Boundary:
-evidence gap, not proof impossible; promotion requires a quantitatively distinct phone-scale transport frontier or a new dynamic/state-dependent control point rather than generic capillary-pressure/permeability optimization.
+the Chinese comparator now includes ordered copper-fiber transient modeling with CFD-derived resistance, VOF and enlarged-sample visualization benchmarking; it remains non-phone-scale and its micro-scale dynamic similarity is unproven. This is an evidence gap, not proof impossible; promotion requires a quantitatively distinct phone-scale transport frontier or a new dynamic/state-dependent control point rather than generic capillary-pressure/permeability optimization.
