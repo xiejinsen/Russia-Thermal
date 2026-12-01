@@ -32,7 +32,7 @@ LIGHT="#D8E0E8"; AMBER="#C58A2B"; RED="#B85C5C"; GREEN="#4E8A78"; WHITE="#FFFFFF
 
 def setup_plotting():
     names={f.name for f in font_manager.fontManager.ttflist}
-    family=next((n for n in ["Noto Sans CJK SC","Microsoft YaHei","SimHei","Arial Unicode MS"] if n in names),"DejaVu Sans")
+    family=next((n for n in ["WenQuanYi Micro Hei","WenQuanYi Zen Hei","Noto Sans CJK SC","Microsoft YaHei","SimHei","Arial Unicode MS"] if n in names),"DejaVu Sans")
     plt.rcParams.update({"font.family":family,"font.size":9,"axes.titlesize":17,"axes.labelsize":10,
         "xtick.labelsize":9,"ytick.labelsize":9,"figure.facecolor":WHITE,"axes.facecolor":WHITE,
         "savefig.facecolor":WHITE,"axes.edgecolor":LIGHT,"text.color":INK,"axes.labelcolor":INK,
