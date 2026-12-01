@@ -1,5 +1,5 @@
 # S4 evidence ingestion (2026-12-01): trigger one deterministic regeneration of canonical indexes.
-# S4 reliability comparator added: PAPER-CN-AGE-005 (2026-12-01).
+# S4 reliability comparator uses existing canonical PAPER-CN-AGE-002 (duplicate candidate deduplicated).
 name: Refresh canonical generated views
 
 on:
