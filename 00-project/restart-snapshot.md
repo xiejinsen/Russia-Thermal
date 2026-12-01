@@ -4,8 +4,8 @@ DO NOT EDIT - GENERATED FROM CANONICAL OBJECTS
 
 - authority: AUTHORITATIVE_V2_1_MAIN
 - mode: PHASE1_PUBLIC_EVIDENCE_RESEARCH
-- phase: S5_WP3_DESK_DECISION_AUDIT_COMPLETE
-- next: Start WP4 cross-portfolio counterfactual value and kill audit; compare overlap, resource burden, evidence gaps and internal alternatives before S6.
+- phase: S5_WP4_CROSS_PORTFOLIO_AUDIT_COMPLETE
+- next: Begin S6 final research report: consolidate WP1-WP4, refresh evidence/source traceability, reconcile leadership brief, then run repository and generated-view audits before declaring closeout.
 
 ## Directions
 
