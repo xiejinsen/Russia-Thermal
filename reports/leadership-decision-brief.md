@@ -6,6 +6,15 @@ date: 2026-10-07
 scope: SMARTPHONE_PRIMARY / TABLET_SECONDARY
 
 > This brief is the preferred leadership-level source for the Phase-1 conclusion.  
+
+## WP4 portfolio refresh — 2026-12-01 (current addendum)
+
+The S5 WP1–WP4 public-evidence and engineering-decision review has now covered all eight canonical directions plus TSU as a supporting capability. The portfolio remains selective: P1 Kutateladze Lab 1.3 is the sole conditional lead feasibility thesis, restricted to mechanism-resolved laboratory ground truth / model falsification; P2 MPEI is a data-dependent reserve; foundational modeling and Lab 6.6 are reserves; ITP-Ural/NovSU LHP and aeroacoustics are watches; TPU and ordered wick remain holds; TSU remains a supporting watch.
+
+**No direction currently merits a funded phone hardware PoC on public evidence alone. P1's incremental information gain remains NOT MEASURED. No external contact is authorized.** The older PRI-01 readiness and OPP-01 contact-first wording are preparation metadata, not permission to contact. Any feasibility inquiry requires explicit management authorization and must first establish internal ownership, data/IP route, disclosure boundary and a strong M0–M2 baseline.
+
+See [S5-WP4 cross-portfolio value and kill audit](../analysis/audits/s5-wp4-cross-portfolio-value-and-kill-audit-2026-12-01.md) and the refreshed [current portfolio synthesis](../07-decisions/syntheses/SYN-CURRENT-PORTFOLIO.md). This addendum supersedes any conflicting action wording in the dated 2026-10-07 body; historical evidence counts and claims below retain their original as-of dates.
+
 > It compresses the canonical V2.1 evidence graph and decision portfolio; detailed evidence remains in the linked canonical objects and supporting reports.
 
 ---
