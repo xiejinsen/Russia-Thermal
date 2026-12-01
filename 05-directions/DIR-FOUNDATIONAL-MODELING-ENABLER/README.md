@@ -46,3 +46,7 @@ on one matched phone-relevant two-phase subproblem, the exact/stability layer mu
 
 Kill / downgrade gate:
 move to WATCH / background methodology if the exact/stability layer cannot be parameterized to a phone-relevant regime or adds no measurable information beyond the product semi-analytical / numerical model stack.
+
+## WP3 decision audit — 2026-12-01
+
+[Foundational modeling / TSU decision audit](../../analysis/audits/s5-wp3-foundational-modeling-capability-to-decision-audit-2026-12-01.md). RESERVE unchanged. Exact-solution verification, regime transfer and predictive/decision validation are separate gates; TSU PCM/CFD is a separate WATCH capability. No matched gain established.
