@@ -28,7 +28,7 @@ authority: DERIVED_COMPARATIVE_ANALYSIS / CANONICAL_CLAIMS_UPDATED_FOR_ORDERED_W
 2. 俄罗斯较可信的互补残余不在“更薄VC/更高热流/更先进吸液芯”，而在少数团队的机理诊断与长期观察：ITP Lab1.3 的干斑/沸腾危机高时空分辨观测、可逆/不可逆干斑演化；MPEI 的长日历周期表面/毛细状态证据；ICM 的特定两相蒸发稳定性解析方法；ITP-Ural 的LHP工作边界经验。
 3. 这些残余目前多数是实验室或方法层面的互补可能性，不是手机产品优势，也没有已验证的数据访问权或合作意愿。
 4. 新发现的中国有序铜纤维吸液芯论文（索引显示2026-12-01）与MPEI 2026有序多孔吸液芯论文高度同题。中国论文报告CFD阻力系数、瞬态毛细模型、VOF和放大样品可视化基准；MPEI论文为CAD/解析模型且明确待原型验证。该对照强化MPEI ordered-wick HOLD。
-5. 本轮没有足够证据改变正式组合：P1 Kutateladze remains PRIMARY_CANDIDATE; P2 MPEI long-duration remains CONDITIONAL_RESERVE; TPU HOLD; MPEI ordered wick HOLD; ICM/TSU foundational modeling RESERVE/WATCH; Lab6.6 extreme film RESERVE; Ural LHP and aeroacoustic WATCH。
+5. 本轮没有足够证据改变正式组合：P1 Kutateladze remains PRIMARY_COLLABORATION_DIRECTION / STRATEGIC_CANDIDATE; P2 MPEI long-duration remains CONDITIONAL_RESERVE; TPU HOLD; MPEI ordered wick HOLD; ICM/TSU foundational modeling RESERVE/WATCH; Lab6.6 extreme film RESERVE; Ural LHP and aeroacoustic WATCH。
 
 ## 3. Eight capability dimensions
 
@@ -47,7 +47,7 @@ authority: DERIVED_COMPARATIVE_ANALYSIS / CANONICAL_CLAIMS_UPDATED_FOR_ORDERED_W
 
 | 方向 / 当前状态 | 俄罗斯具体残余 | 中国/全球反证或更强基线 | 真正可能的互补价值 | 本轮判断 |
 |---|---|---|---|---|
-| DIR-FAILURE-AWARE-UTVC / PRIMARY_CANDIDATE | Kutateladze Lab1.3：干斑时空演化、可逆/不可逆危机、介电液体高速度IR/光学诊断与U-Net定量 | 中国微膜UTVC在0.31/0.41 mm下报告7 W/cm²逆重力运行；国内有VC/毛细芯/微射流干涸控制与内部压力/温度真值路线 | 若俄方重复实验原始数据/状态标签提供超出内部压力温度、饱和状态和中国器件模型的额外信息，可成为机制真值层 | 保留P1，但只买“可验证的机理增量”，不买通用dryout模型或器件性能 |
+| DIR-FAILURE-AWARE-UTVC / PRIMARY_COLLABORATION_DIRECTION (STRATEGIC_CANDIDATE) | Kutateladze Lab1.3：干斑时空演化、可逆/不可逆危机、介电液体高速度IR/光学诊断与U-Net定量 | 中国微膜UTVC在0.31/0.41 mm下报告7 W/cm²逆重力运行；国内有VC/毛细芯/微射流干涸控制与内部压力/温度真值路线 | 若俄方重复实验原始数据/状态标签提供超出内部压力温度、饱和状态和中国器件模型的额外信息，可成为机制真值层 | 保留P1，但只买“可验证的机理增量”，不买通用dryout模型或器件性能 |
 | DIR-HEALTH-AWARE-UTVC / CONDITIONAL_RESERVE | MPEI 42个月日历运行后表面/毛细状态变化的长期观察 | 中国铜水VC氧足迹寿命预测：高温老化+XPS/EDS，报告R²=0.98、约8%预测误差；中国0.7mm mLHP有90°C 30天稳定性测试 | MPEI若有中间时间序列/重复样本/表面化学数据，可能补充长期非氧化或先兆机制 | P2保持储备；42个月终点不等于预测模型或手机寿命优势 |
 | DIR-FOUNDATIONAL-MODELING-ENABLER / RESERVE | ICM精确解、两相蒸发稳定性和参数闭合；TSU模型方法 | HIT/中科院三维蒸发冷凝液膜稳定性；中国孔隙尺度模型与目标器件UTVC模型 | 在一个同边界子问题上提供可解释的中性稳定边界、缩减实验搜索或发现现有产品模型遗漏的转变 | RESERVE；通用解析/CFD不构成俄罗斯差异化 |
 | DIR-EXTREME-FILM-RESERVE / RESERVE | Lab6.6气液剪切薄膜、极限狭缝、干斑/破裂与流型转换 | 中国极高CHF薄膜沸腾、受限沸腾、微射流抑制微通道干涸；物理机理并不完全同类 | 仅在气剪切机制可转成手机级封闭回路并计入气泵功耗、压降、噪声、分离器/冷凝器体积时有价值 | 高风险机理储备，不按高热流宣传升级 |
@@ -81,7 +81,7 @@ WUT同一作者线2024铜逆蛋白石吸液芯论文（DOI 10.1016/j.ijthermalsc
 **结论：**中国对照的验证链更完整，但尚未验证手机密封UTVC；MPEI模型不能凭解析形式被称为俄罗斯优势。MPEI HOLD继续。
 
 ### 5.3 MPEI long-duration reliability vs China copper-water lifetime method
-中国2026铜水VC寿命论文 Guo et al., *Research on a rapid prediction method for the service life of copper-water vapour chambers*, Applied Thermal Engineering, DOI 10.1016/j.applthermaleng.2026.131067，报告150–200°C加速老化、XPS/EDS、氧含量与寿命关系，R²=0.98、预测误差约8%，目标是量产批次的快速寿命检测。当前本项目仅完成出版商摘要核查，样本量、误差/不确定度、独立留出验证及跨批次验证仍未审计。MPEI的42个月是实际日历运行/表面状态观察，二者不是相同样本/工质/器件，不能直接用数值比较。
+中国2026铜水VC寿命论文（仓库既有规范来源 PAPER-CN-AGE-002）Guo et al., *Research on a rapid prediction method for the service life of copper-water vapour chambers*, Applied Thermal Engineering, DOI 10.1016/j.applthermaleng.2026.131067，报告150–200°C加速老化、XPS/EDS、氧含量与寿命关系，R²=0.98、预测误差约8%，目标是量产批次的快速寿命检测。当前本项目仅完成出版商摘要核查，样本量、误差/不确定度、独立留出验证及跨批次验证仍未审计。MPEI的42个月是实际日历运行/表面状态观察，二者不是相同样本/工质/器件，不能直接用数值比较。
 - 中国在产品材料体系、寿命预测和生产QA链更完整。
 - MPEI潜在残余是长期日历暴露和后验毛细状态，不是已证实的先兆预测器。
 - P2只在获得时间序列、重复样本和化学/形貌数据，并显示超出氧化足迹的独立信息时才有合作价值。
