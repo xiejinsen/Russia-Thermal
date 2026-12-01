@@ -1,5 +1,5 @@
 # S4 evidence ingestion (2026-12-01): trigger one deterministic regeneration of canonical indexes.
-# S5 WP1 evidence ingestion (2026-12-01): refresh canonical evidence index and ID registry.
+# S5 WP1 evidence ingestion + non-direction context-claim dispositions (2026-12-01): refresh canonical generated views.
 name: Refresh canonical generated views
 
 on:
