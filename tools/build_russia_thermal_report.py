@@ -440,7 +440,7 @@ def configure(doc):
             s=doc.styles.add_style(name,WD_STYLE_TYPE.PARAGRAPH)
         else: s=doc.styles[name]
         s.font.name="Microsoft YaHei"; s.font.size=Pt(sz); s.font.color.rgb=RGBColor.from_string(col.lstrip("#"))
-        s._element.get_or_add_rPr().rFonts.set(qn("w:eastAsia"),"Microsoft YaHei")
+        set_east_asia(s._element.get_or_add_rPr())
         s.paragraph_format.space_after=Pt(3)
     doc.styles["Report Quote"].font.italic=True
     doc.styles["Report Quote"].paragraph_format.left_indent=Inches(.22)
