@@ -4,8 +4,8 @@ DO NOT EDIT - GENERATED FROM CANONICAL OBJECTS
 
 - authority: AUTHORITATIVE_V2_1_MAIN
 - mode: PHASE1_PUBLIC_EVIDENCE_RESEARCH
-- phase: S5_PHONE_TRANSFER_WP2_CLOSURE_AUDIT_IN_PROGRESS
-- next: Complete only decision-relevant source-field extraction, audit existing public-data stop gate, and close WP2 with explicit comparability dispositions; then proceed to WP3.
+- phase: S5_PHONE_TRANSFER_WP2_PUBLIC_EVIDENCE_CLOSED_WITH_NONCOMPARABILITY
+- next: Start WP3 capability-to-decision audit, beginning with P1; identify the phone design/validation decision, strongest alternative, minimum evidence and kill condition.
 
 ## Directions
 
