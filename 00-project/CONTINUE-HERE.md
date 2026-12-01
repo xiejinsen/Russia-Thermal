@@ -1,3 +1,15 @@
+# 当前接续入口（2026-12-01）｜S5 WP1 第一轮完成 / WP2 待执行
+
+先读 [S5 手机热管理系统问题地图](../analysis/audits/s5-phone-thermal-system-problem-map-2026-12-01.md)，再参考 [S4 中俄科研能力比较](../analysis/audits/s4-russia-china-capability-comparison-2026-12-01.md)、冻结的平台迁移分类和十问验收合同。
+
+- S5不是从零开始：沿用34项俄罗斯能力平台迁移分类、Q07趋势报告、smartphone-transfer页面和P1/P2迁移门槛。
+- WP1第一轮已建立热源、时间负载、系统结果和7个手机场景地图；新增6篇公开证据源、6份有界10Q深读和6条Claims。新证据强化中国UTVC/手机堆叠/柔性LHP/主动TEC基线，但未改变俄罗斯方向组合。
+- Q06、Q08仍为IN_PROGRESS；没有手机级俄罗斯器件资格验证、数据授权或合作意愿证据。无实验、外联或内部参数授权；产品几何/热负载/功耗/传感器/可靠性阈值均保持UNKNOWN。
+- 下一步WP2：对三个主场景做归一化架构与约束矩阵：持续SoC热点；重复突发负载与恢复；SoC+PMIC/RF/充电并发热源。逐项覆盖热路径、厚度/面积/质量、工质/毛细/蒸汽压降、可观测性、主动系统功耗/声学、表面舒适、封装与可靠性。
+- WP2完成后才决定是否需要针对P1/P2/ICM/LHP/Lab6.6/TsAGI做定向补充检索。不要重新扩大高校清单，不联系研究者。
+
+---
+
 # 当前接续入口（2026-12-01）｜S4 完成（有边界）/ S5 待执行
 
 > 生成的 Evidence Index 与 ID Registry 已由 [Refresh canonical generated views](https://github.com/xiejinsen/Russia-Thermal/actions/runs/46602704127) 刷新；当前生成视图 HEAD 为 ce8bed8e19bc9e5150456a191e60f4951ad97460。预刷新提交上的 Repository Health 因生成视图过期而失败，需以刷新后新提交重新验收。
