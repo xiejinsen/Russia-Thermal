@@ -163,3 +163,16 @@ The next step is WP2 closure audit: complete field-level source extraction where
 - PAPER-CN-LHP-001 — https://doi.org/10.1016/j.applthermaleng.2024.122395
 - PAPER-CN-LHP-002 — https://doi.org/10.3390/eng7020084
 - PAPER-RU-LHP-001 — canonical project record
+
+## 10. P1 observability bridge — companion contract
+
+The detailed falsification design is maintained separately in [S5 P1 Lab-truth → Phone-observable bridge & falsification contract v0.1](s5-p1-lab-truth-phone-observability-bridge-2026-12-01.md).
+
+Key boundary:
+- L0 laboratory optical/IR + internal T/P are labels and physical truth, not phone inference inputs.
+- L1 saturation-aware / boiling-aware models are mandatory strong baselines.
+- L2 phone inference is restricted to actually available workload/power, temperature and control telemetry; exact handset sensor availability remains UNKNOWN.
+- M3 (same L2 inputs as M0–M2, with Russian-informed labels only as offline supervision) must show held-out information gain and change a concrete design/validation decision.
+
+The earlier public-data stop gate remains controlling: synchronized run-level Russian optical/IR + power + temperature + pressure data, stable independent label criteria and head-to-head hidden-saturation comparisons are NOT VERIFIED publicly. Do not repeat the same broad public search absent a new decision-changing lead. Current classification remains P1_KEEP_NARROW / INFORMATION_GAIN_NOT_MEASURED.
+
