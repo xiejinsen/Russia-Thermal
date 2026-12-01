@@ -19,7 +19,9 @@ WP2公开证据阶段已关闭：[S5 WP2 public-evidence closure audit v0.1](../
 
 WP3 P1已完成：[P1 capability-to-decision audit v0.1](../analysis/audits/s5-wp3-p1-capability-to-decision-audit-2026-12-01.md)。目前P1唯一可能改变的是验证方案：是否增加机制分辨的重复突发/恢复测试及持续空间失效端点；尚不能据此改变手机硬件、吸液芯/充液率/几何、传感器或固件策略。其增量价值仍未测量，保持P1_KEEP_NARROW / NO_PORTFOLIO_PROMOTION。
 
-下一步进入WP3 P2 MPEI决策审计：判断长期毛细老化能力是否能改变手机寿命/可靠性验证决策，并与现有加速老化、吸液芯耐久性路线比较。不要重新展开P1通用文献搜索，不联系研究者。
+WP3 P2已完成：[P2 MPEI capability-to-decision audit v0.1](../analysis/audits/s5-wp3-p2-capability-to-decision-audit-2026-12-01.md)。目前MPEI 42个月R410A热虹吸实验仅支持运行后的毛细吸液变化，未证明时间序列前兆、预测提前量、独立重复性或手机迁移。唯一可能改变的是手机UTVC可靠性验证中是否增加非氧化毛细状态测量/长期老化角点。中国氧化失效机理、oxygen-footprint寿命预测、氧化QA及移动级加速老化是必须对照的替代路线。P2维持RESERVE，数据请求和物理POC继续DEFERRED。
+
+下一步进入WP3 TPU表面/工艺能力决策审计：对照中国0.4 mm润湿图案化UTVC，判断是否存在能够改变手机制造或可靠性验证决策的工艺增量。不要重开P1/P2通用文献搜索，不联系研究者。
 
 ---
 
