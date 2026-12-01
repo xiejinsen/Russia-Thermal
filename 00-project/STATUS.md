@@ -1,5 +1,10 @@
 # CURRENT UPDATE — 2026-12-01 S5 WP2 first normalization pass complete / closure audit next
 
+authority: AUTHORITATIVE_V2_1_MAIN
+research_mode: PHASE1_PUBLIC_EVIDENCE_RESEARCH
+current_phase: S5_PHONE_TRANSFER_WP2_NORMALIZATION_IN_PROGRESS
+next_action: Complete WP2 source-field extraction and P1 lab-truth-to-phone-observable bridge; close WP2 before WP3.
+
 - [S5 WP2 phone baseline normalization matrix v0.1](../analysis/audits/s5-phone-baseline-normalization-matrix-2026-12-01.md): source-level first pass completed for (A) sustained hotspot / UTVC, (B) burst-dryout-rewet-recovery, and (C) multi-source LHP. Numeric claims remain attached to their own apparatus; no cross-device leaderboard created.
 - Main normalization findings: China has the most phone-proximate public UTVC/device-stack evidence (0.31/0.41 mm micromembrane UTVC, 0.39/0.4 mm sealed UTVC and smartphone-display stack); global internal T/P instrumentation plus saturation-aware transient models already provide strong dryout/rewet ground truth and prediction baselines; China dual/multi-evaporator LHP work refutes broad Russian uniqueness in operating-limit physics but remains laptop/bench scale.
 - P1 is narrowed, not upgraded: only a possible incremental value in Russian spatial crisis taxonomy / reversible-to-irreversible labels remains, conditional on information gain beyond internal T/P, saturation-aware models and sparse phone telemetry. P2, TPU HOLD, MPEI ordered-wick HOLD, ICM/TSU RESERVE/WATCH and ITP-Ural LHP WATCH remain unchanged.
