@@ -4,7 +4,7 @@
 
 先读 [S4 中俄能力比较与互补性](../analysis/audits/s4-russia-china-capability-comparison-2026-12-01.md)，并参考 S3、S2、S1 报告及项目章程/十问验收合同。
 - S4按八个能力维度、八个既有方向比较俄方具体团队、中国强基线、全球替代和内部控制边界。中国器件/制造/系统集成公开证据更直接；俄方残余主要是ITP Lab1.3机制诊断、MPEI长周期表面状态、ICM特定稳定性方法。
-- 新增来源：PAPER-RU-MPEI-ORDERED-WICK-2026-001；PAPER-CN-WUT-CIO-2024-001；PAPER-CN-WUT-ORDERED-WICK-2026-001。更新CLM-WICK-001/002并添加两份TIER_A有界深读。MPEI论文的单元体积、孔隙率和润湿假设有需要澄清的可复现性问题；WUT 2026实验使用放大样品，非微尺度动态相似验证。
+- 新增来源：PAPER-RU-MPEI-ORDERED-WICK-2026-001；PAPER-CN-WUT-CIO-2024-001；PAPER-CN-WUT-ORDERED-WICK-2026-001；PAPER-CN-AGE-005（2026铜水VC氧足迹寿命预测，摘要级）。更新CLM-WICK-001/002并添加两份TIER_A有界深读。MPEI论文的单元体积、孔隙率和润湿假设有需要澄清的可复现性问题；WUT 2026实验使用放大样品，非微尺度动态相似验证。
 - 正式组合不变：P1 PRIMARY_CANDIDATE；P2 CONDITIONAL_RESERVE；TPU HOLD；MPEI ordered wick HOLD（加强）；ICM/TSU RESERVE/WATCH；Lab6.6 RESERVE；Ural LHP/TsAGI WATCH。
 - 下一步S5：建立手机热源/时序/热路径/封装/工质/主动功耗与声学/可靠性/可观测性约束矩阵；对每个存活方向比较国内和内部最强替代。无内部参数授权时保持UNKNOWN，不推断产品指标。
 - 无实验、外联、数据权利或合作意愿授权；Q01–Q10原验收3直接/7带限制不变。
