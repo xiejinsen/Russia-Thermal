@@ -1,7 +1,7 @@
 # PAPER-CN-WUT-ORDERED-WICK-2026-001 — Deep Read
 
 paper_id: PAPER-CN-WUT-ORDERED-WICK-2026-001
-deep_read_level: TIER_A_PUBLISHER_ABSTRACT_AND_METHOD_SNIPPETS
+deep_read_level: TIER_A
 review_status: PUBLISHER_PAGE_READ / ENLARGED_SAMPLE_VALIDATION_BOUNDARY_RECORDED
 reviewed_at: 2026-12-01
 why_it_matters: This same-day publication is a direct topical comparator to MPEI's ordered-wick model and has a more complete reported validation chain.
@@ -36,6 +36,28 @@ This materially strengthens the China comparator and reinforces the existing MPE
 
 ## Q10 — Next action
 Use this paper as the primary China baseline if MPEI ordered-wick claims are reopened. A future fair comparison requires matched geometry, fluid, wetting, orientation, length, thickness and validation scale, and explicit uncertainty/error reporting.
+
+## Evidence boundary
+
+### Source facts
+
+- The paper combines steady CFD-derived resistance coefficients, a one-dimensional transient capillary-rise model, transient VOF and visualization experiments.
+- It reports square/triangular arrangement differences in transient rise time and maximum capillary height.
+- It explicitly states enlarged samples were used for experimental assessment and are not dynamically similar replicas of the microscale configurations.
+- The 2024 copper inverse-opal paper shares a substantial author cluster and reports fabricated structures and less than 7.7% simulation/experiment relative error.
+
+### Analyst inference
+
+- The Chinese author line has a more complete publicly reported model/validation chain than the 2026 MPEI analytical-only paper.
+- This does not prove phone-scale device superiority; the 2026 micro-scale validation boundary remains important.
+- The 2024 and 2026 papers are a continuing research line, not two fully independent confirmations.
+
+### Unknown / request
+
+- Full 2026 paper byline affiliation and complete uncertainty/error tables.
+- Dynamic-similarity mapping from enlarged visualization samples to 0.02–0.07 mm fibers.
+- Same-condition comparisons for fluid, contact angle, orientation, wick length and actual sealed UTHP.
+- Manufacturing yield and device-level thermal performance.
 
 ## 10Q footer
 Evidence maturity: STRUCTURAL_SIGNAL
