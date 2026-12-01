@@ -81,7 +81,7 @@ WUT同一作者线2024铜逆蛋白石吸液芯论文（DOI 10.1016/j.ijthermalsc
 **结论：**中国对照的验证链更完整，但尚未验证手机密封UTVC；MPEI模型不能凭解析形式被称为俄罗斯优势。MPEI HOLD继续。
 
 ### 5.3 MPEI long-duration reliability vs China copper-water lifetime method
-中国2026铜水VC寿命论文报告150–200°C加速老化、XPS/EDS、氧含量与寿命关系，R²=0.98、预测误差约8%，目标是量产批次的快速寿命检测。MPEI的42个月是实际日历运行/表面状态观察，二者不是相同样本/工质/器件，不能直接用数值比较。
+中国2026铜水VC寿命论文 Guo et al., *Research on a rapid prediction method for the service life of copper-water vapour chambers*, Applied Thermal Engineering, DOI 10.1016/j.applthermaleng.2026.131067，报告150–200°C加速老化、XPS/EDS、氧含量与寿命关系，R²=0.98、预测误差约8%，目标是量产批次的快速寿命检测。当前本项目仅完成出版商摘要核查，样本量、误差/不确定度、独立留出验证及跨批次验证仍未审计。MPEI的42个月是实际日历运行/表面状态观察，二者不是相同样本/工质/器件，不能直接用数值比较。
 - 中国在产品材料体系、寿命预测和生产QA链更完整。
 - MPEI潜在残余是长期日历暴露和后验毛细状态，不是已证实的先兆预测器。
 - P2只在获得时间序列、重复样本和化学/形貌数据，并显示超出氧化足迹的独立信息时才有合作价值。
