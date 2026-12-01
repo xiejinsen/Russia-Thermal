@@ -4,8 +4,8 @@ DO NOT EDIT - GENERATED FROM CANONICAL OBJECTS
 
 - authority: AUTHORITATIVE_V2_1_MAIN
 - mode: PHASE1_PUBLIC_EVIDENCE_RESEARCH
-- phase: S5_WP3_P1_P2_DECISION_AUDITS_COMPLETE
-- next: Continue WP3 with TPU surface/process capability-to-decision audit against Chinese 0.4 mm wettability-patterned UTVC; identify any manufacturing/qualification decision change, strongest alternative and kill condition.
+- phase: S5_WP3_P1_P2_TPU_DECISION_AUDITS_COMPLETE
+- next: Continue WP3 with foundational modeling ICM/TSU decision audit against strong UTVC semi-analytical and numerical baselines; then LHP and remaining reserve/HOLD coverage.
 
 ## Directions
 
