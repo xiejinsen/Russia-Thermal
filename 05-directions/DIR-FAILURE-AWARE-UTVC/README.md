@@ -56,3 +56,17 @@ a minimum falsifying dataset shows Russia-informed mechanism features classify r
 
 Kill / downgrade gate:
 downgrade if the residual mechanism labels collapse to states already explained by internal pressure/temperature or saturation/boiling-aware models, remain HFE/mm-scale specific under phone-relevant confinement, or fail to change a phone design/validation decision. Generic mesh/capillary treatment is already excluded as a strategic residual.
+
+## WP3 capability-to-decision audit — 2026-12-01
+
+See [S5-WP3 P1 capability-to-decision audit v0.1](../../analysis/audits/s5-wp3-p1-capability-to-decision-audit-2026-12-01.md).
+
+Current decision boundary:
+- The only plausible decision P1 could change is **validation-program design**: whether to add a mechanism-resolved repeated-burst/recovery test and persistent spatial-failure endpoint beyond conventional thermal response, time-to-recovery, hysteresis and saturation-aware modeling.
+- P1 does not currently justify changing phone hardware, wick/fill/geometry, fluid, sensors or firmware throttling.
+- Strongest alternatives are conventional product telemetry/RC, transient saturation-aware models, boiling/topology-aware models, internal T/P ground truth and Chinese sub-0.5 mm UTVC engineering.
+- Promotion requires reproducible lab labels, same-run M0/M1/M2/M3 incremental information, sealed phone-relevant transfer, L2-only phone observability and a predeclared counterfactual engineering decision change.
+- Current state remains P1_KEEP_NARROW / VALUE_NOT_DEMONSTRATED / NO_PORTFOLIO_PROMOTION.
+
+This is a decision-path definition, not evidence that the residual exists. No outreach or experiment is authorized.
+
