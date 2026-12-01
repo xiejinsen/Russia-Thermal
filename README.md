@@ -1,6 +1,11 @@
 # Russia-Thermal｜俄罗斯智能手机热管理科研洞察
 
-## 当前阶段（2026-12-01）：S5 手机热管理迁移分析
+## 当前阶段（2026-12-01）：S5 WP1完成，WP2矩阵已启动
+
+- [S5 WP2 手机架构与约束矩阵 v0.1](analysis/audits/s5-phone-architecture-constraint-matrix-2026-12-01.md)：三个主场景的工程约束、观测量和比较门槛已建立，正在补充归一化对照。
+- [S5 WP1 手机热管理系统问题地图](analysis/audits/s5-phone-thermal-system-problem-map-2026-12-01.md)：第一轮场景地图已完成。Q06/Q08仍在推进；内部产品参数未知，不作假设。
+
+## S5 研究工作流
 
 - [S5 WP1 手机热管理系统问题地图](analysis/audits/s5-phone-thermal-system-problem-map-2026-12-01.md)：第一轮热源/负载/系统目标和七类手机场景映射完成。
 - 新增6个手机相关公开来源及10Q深读，涵盖超薄VC、手机堆叠、电池发热、用户表面舒适、柔性LHP和主动TEC。
