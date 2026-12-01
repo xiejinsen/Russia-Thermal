@@ -1,3 +1,4 @@
+# S4 evidence ingestion (2026-12-01): trigger one deterministic regeneration of canonical indexes.
 name: Refresh canonical generated views
 
 on:
