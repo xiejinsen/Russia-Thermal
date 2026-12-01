@@ -42,3 +42,7 @@ reopen to STAGE0_CHALLENGER only if direct evidence shows a process-specific inc
 
 Hold / kill gate:
 remain HOLD / reference-only if TPU evidence continues to show process competence without incremental phone-system value.
+
+## WP3 decision audit — 2026-12-01
+
+[TPU decision audit](../../analysis/audits/s5-wp3-tpu-capability-to-decision-audit-2026-12-01.md). HOLD unchanged. Reopening requires matched process advantage, sealed compatibility and a concrete qualification/manufacturing decision change. No experiment or engagement authorized.
