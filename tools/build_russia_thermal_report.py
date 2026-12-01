@@ -410,9 +410,16 @@ def inline(p,node,base):
         return
     for ch in node.children: inline(p,ch,base)
 
+def set_east_asia(rpr, name="Microsoft YaHei"):
+    fonts=rpr.rFonts
+    if fonts is None:
+        fonts=OxmlElement("w:rFonts")
+        rpr.append(fonts)
+    fonts.set(qn("w:eastAsia"),name)
+
 def font_run(r,size=None,color=None,bold=None):
     r.font.name="Microsoft YaHei"
-    r._element.get_or_add_rPr().rFonts.set(qn("w:eastAsia"),"Microsoft YaHei")
+    set_east_asia(r._element.get_or_add_rPr())
     if size: r.font.size=Pt(size)
     if color: r.font.color.rgb=RGBColor.from_string(color.lstrip("#"))
     if bold is not None: r.bold=bold
@@ -422,11 +429,11 @@ def configure(doc):
     sec.top_margin=Inches(.72); sec.bottom_margin=Inches(.70); sec.left_margin=Inches(.78); sec.right_margin=Inches(.78)
     sec.header_distance=Inches(.32); sec.footer_distance=Inches(.32)
     st=doc.styles["Normal"]; st.font.name="Microsoft YaHei"; st.font.size=Pt(9.3); st.font.color.rgb=RGBColor.from_string(INK.lstrip("#"))
-    st._element.get_or_add_rPr().rFonts.set(qn("w:eastAsia"),"Microsoft YaHei")
+    set_east_asia(st._element.get_or_add_rPr())
     st.paragraph_format.space_after=Pt(4.5); st.paragraph_format.line_spacing=1.16
     for name,size,color in [("Title",25,NAVY),("Subtitle",11.5,GREY),("Heading 1",16,NAVY),("Heading 2",11.5,BLUE),("Heading 3",10,MID)]:
         s=doc.styles[name]; s.font.name="Microsoft YaHei"; s.font.size=Pt(size); s.font.bold=name!="Subtitle"
-        s.font.color.rgb=RGBColor.from_string(color.lstrip("#")); s._element.get_or_add_rPr().rFonts.set(qn("w:eastAsia"),"Microsoft YaHei")
+        s.font.color.rgb=RGBColor.from_string(color.lstrip("#")); set_east_asia(s._element.get_or_add_rPr())
         s.paragraph_format.space_before=Pt(12 if name=="Heading 1" else 7); s.paragraph_format.space_after=Pt(4); s.paragraph_format.keep_with_next=True
     for name,sz,col in [("Report Note",7.5,GREY),("Report Quote",9,BLUE)]:
         if name not in doc.styles:
@@ -507,7 +514,7 @@ def add_table(doc,tag,base):
             for ch in ct.children: inline(p,ch,base)
             for run in p.runs:
                 run.font.name="Microsoft YaHei"; run.font.size=Pt(7.0 if n>=4 else 7.6)
-                run._element.get_or_add_rPr().rFonts.set(qn("w:eastAsia"),"Microsoft YaHei")
+                set_east_asia(run._element.get_or_add_rPr())
             if ri==0:
                 set_shading(cell,NAVY)
                 for run in p.runs: run.font.bold=True; run.font.color.rgb=RGBColor(255,255,255)
