@@ -18,8 +18,14 @@ from docx.oxml.ns import qn
 from docx.enum.style import WD_STYLE_TYPE
 import markdown
 from bs4 import BeautifulSoup, NavigableString, Tag
+from docx.opc.part import Part
+from docx.opc.constants import RELATIONSHIP_TYPE as RT
+from docx.oxml import parse_xml
 
 ROOT=Path(__file__).resolve().parents[1]
+OFFICE_FONT="Microsoft YaHei"
+SVG_NS="http://schemas.microsoft.com/office/drawing/2016/SVG/main"
+R_NS="http://schemas.openxmlformats.org/officeDocument/2006/relationships"
 REPORT=ROOT/"reports/russia-thermal-final-research-report-2026-12-01.md"
 OUT_DOCX=ROOT/"reports/russia-thermal-final-research-report-2026-12-01-v1.1.docx"
 FIG_DIR=ROOT/"reports/figures/russia-thermal-v1.1"
@@ -32,7 +38,9 @@ LIGHT="#D8E0E8"; AMBER="#C58A2B"; RED="#B85C5C"; GREEN="#4E8A78"; WHITE="#FFFFFF
 
 def setup_plotting():
     names={f.name for f in font_manager.fontManager.ttflist}
-    family=next((n for n in ["WenQuanYi Micro Hei","WenQuanYi Zen Hei","Noto Sans CJK SC","Microsoft YaHei","SimHei","Arial Unicode MS"] if n in names),"DejaVu Sans")
+    # Use Microsoft YaHei when installed; on Linux CI, use a CJK renderer only for
+    # the PNG compatibility preview. SVG text is normalized to Microsoft YaHei below.
+    family=next((n for n in [OFFICE_FONT,"WenQuanYi Micro Hei","WenQuanYi Zen Hei","Noto Sans CJK SC","SimHei","Arial Unicode MS"] if n in names),"DejaVu Sans")
     plt.rcParams.update({"font.family":family,"font.size":9,"axes.titlesize":17,"axes.labelsize":10,
         "xtick.labelsize":9,"ytick.labelsize":9,"figure.facecolor":WHITE,"axes.facecolor":WHITE,
         "savefig.facecolor":WHITE,"axes.edgecolor":LIGHT,"text.color":INK,"axes.labelcolor":INK,
@@ -51,7 +59,12 @@ def arrow(ax,a,b,color=MID,lw=1.6,rad=0):
 def save_fig(fig,fid,title,kind,source,caveat,reuse):
     FIG_DIR.mkdir(parents=True,exist_ok=True)
     fig.savefig(FIG_DIR/f"{fid}.png",dpi=220,bbox_inches="tight",pad_inches=0.18)
-    fig.savefig(FIG_DIR/f"{fid}.svg",format="svg",bbox_inches="tight",pad_inches=0.18)
+    svg_path=FIG_DIR/f"{fid}.svg"
+    fig.savefig(svg_path,format="svg",bbox_inches="tight",pad_inches=0.18)
+    # SVG is the editable Office source: force its text family to Microsoft YaHei.
+    svg_text=svg_path.read_text(encoding="utf-8")
+    svg_text=re.sub(r"font-family:\s*[^;]+;", "font-family: 'Microsoft YaHei';", svg_text)
+    svg_path.write_text(svg_text,encoding="utf-8")
     plt.close(fig)
     FIGURES.append({"id":fid,"title":title,"kind":kind,"png":f"{fid}.png","svg":f"{fid}.svg",
         "source_basis":source,"caveat":caveat,"ppt_reuse":reuse})
@@ -412,12 +425,85 @@ def inline(p,node,base):
         return
     for ch in node.children: inline(p,ch,base)
 
-def set_east_asia(rpr, name="Microsoft YaHei"):
+def set_east_asia(rpr, name=OFFICE_FONT):
     fonts=rpr.rFonts
     if fonts is None:
         fonts=OxmlElement("w:rFonts")
-        rpr.append(fonts)
-    fonts.set(qn("w:eastAsia"),name)
+        rpr.insert(0,fonts)
+    for key in ("ascii","hAnsi","eastAsia","cs"):
+        fonts.set(qn(f"w:{key}"),name)
+    for key in ("asciiTheme","hAnsiTheme","eastAsiaTheme","cstheme"):
+        attr=qn(f"w:{key}")
+        if fonts.get(attr) is not None:
+            del fonts.attrib[attr]
+
+def apply_document_fonts(doc):
+    # Explicitly set all four Word font slots on every run, including hyperlinks,
+    # fields, table content, headers and footers; remove theme-based overrides.
+    def apply_root(root):
+        for run in root.iter(qn("w:r")):
+            rpr=run.find(qn("w:rPr"))
+            if rpr is None:
+                rpr=OxmlElement("w:rPr")
+                run.insert(0,rpr)
+            set_east_asia(rpr)
+        for rpr in root.iter(qn("w:rPr")):
+            set_east_asia(rpr)
+
+    apply_root(doc.part._element)
+    for section in doc.sections:
+        for part in (section.header,section.footer,section.first_page_header,
+                     section.first_page_footer,section.even_page_header,section.even_page_footer):
+            apply_root(part._element)
+
+    # Set all named styles, including list, hyperlink and built-in character styles.
+    styles_root=doc.styles.element
+    defaults=styles_root.find(qn("w:docDefaults"))
+    if defaults is None:
+        defaults=OxmlElement("w:docDefaults")
+        styles_root.insert(0,defaults)
+    rpr_default=defaults.find(qn("w:rPrDefault"))
+    if rpr_default is None:
+        rpr_default=OxmlElement("w:rPrDefault")
+        defaults.append(rpr_default)
+    default_rpr=rpr_default.find(qn("w:rPr"))
+    if default_rpr is None:
+        default_rpr=OxmlElement("w:rPr")
+        rpr_default.append(default_rpr)
+    set_east_asia(default_rpr)
+    for style in styles_root.iter(qn("w:style")):
+        rpr=style.find(qn("w:rPr"))
+        if rpr is None:
+            rpr=OxmlElement("w:rPr")
+            style.append(rpr)
+        set_east_asia(rpr)
+
+    # Numbering labels (bullets and ordered-list counters) may carry their own run properties.
+    try:
+        for rpr in doc.part.numbering_part.element.iter(qn("w:rPr")):
+            set_east_asia(rpr)
+    except (AttributeError, KeyError):
+        pass
+
+def add_svg_picture(doc, paragraph, png_path, svg_path, width):
+    # PNG remains the Office compatibility fallback; modern Word/PowerPoint uses
+    # the SVG extension whose text explicitly requests Microsoft YaHei.
+    shape=paragraph.add_run().add_picture(str(png_path),width=width)
+    package=doc.part.package
+    partname=package.next_partname("/word/media/image%d.svg")
+    svg_part=Part(partname,"image/svg+xml",svg_path.read_bytes(),package)
+    svg_rid=doc.part.relate_to(svg_part,RT.IMAGE)
+    blip=shape._inline.graphic.graphicData.pic.blipFill.blip
+    ext_list=OxmlElement("a:extLst")
+    ext=parse_xml(
+        f'<a:ext xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" '
+        f'xmlns:asvg="{SVG_NS}" xmlns:r="{R_NS}" '
+        f'uri="{{96DAC541-7B7A-43D3-8B79-37D633B846F1}}">'
+        f'<asvg:svgBlip r:embed="{svg_rid}"/></a:ext>'
+    )
+    ext_list.append(ext)
+    blip.append(ext_list)
+    return shape
 
 def font_run(r,size=None,color=None,bold=None):
     r.font.name="Microsoft YaHei"
@@ -494,7 +580,7 @@ def add_figure(doc,f):
     p=doc.add_paragraph(); p.paragraph_format.keep_with_next=True; p.paragraph_format.space_before=Pt(7)
     font_run(p.add_run(f"图 {f['id'].split('-')[1]}  {f['title'].split('｜')[-1]}"),9.3,NAVY,True)
     p=doc.add_paragraph(); p.alignment=WD_ALIGN_PARAGRAPH.CENTER; p.paragraph_format.space_after=Pt(1)
-    p.add_run().add_picture(str(FIG_DIR/f["png"]),width=Inches(6.65))
+    add_svg_picture(doc,p,FIG_DIR/f["png"],FIG_DIR/f["svg"],Inches(6.65))
     p=doc.add_paragraph(style="Report Note"); font_run(p.add_run("来源："),7.2,GREY,True); p.add_run(f["source_basis"]+"。")
     p=doc.add_paragraph(style="Report Note"); font_run(p.add_run("边界："),7.2,RED,True); p.add_run(f["caveat"])
 
@@ -597,6 +683,7 @@ def build_docx():
     doc.core_properties.subject="面向智能手机及紧凑型移动终端的公开证据研究、技术比较与合作决策"
     doc.core_properties.author="Russia-Thermal Research"
     doc.core_properties.keywords="Russia-Thermal; UTVC; thermal management; mobile SoC; evidence audit"
+    apply_document_fonts(doc)
     OUT_DOCX.parent.mkdir(parents=True,exist_ok=True); doc.save(OUT_DOCX)
 
 def make_zip():
