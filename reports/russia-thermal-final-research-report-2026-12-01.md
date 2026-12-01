@@ -214,7 +214,7 @@ P1不能以“首次使用机器学习识别干斑”“首次观测dryout”或
 
 中国公开研究已涉及双蒸发器和多蒸发器LHP、压降/毛细极限、移动尺度mLHP以及柔性LHP：
 
-- **多蒸发器LHP：** 双补偿腔多蒸发器LHP实验研究报告约75%最优充液比、约8–10分钟启动区间、约270 W稳定总热负载及特定级的失效阈值。它是多源压降和毛细驱动极限的对照，但仍是实验台/笔记本类尺度，不是手机器件。[PAPER-CN-LHP-002](../01-evidence/papers/PAPER-CN-LHP-002/README.md)，[DOI](https://doi.org/10.3390/eng7020084)。
+- **多蒸发器LHP：** 双补偿腔多蒸发器LHP实验研究报告约75%最优充液比、约8–10分钟启动区间、约270 W稳定总热负载；约70 W/级的失效阈值来自项目历史技术审阅摘要，正式对外引用前仍需回到论文原文复核。它是多源压降和毛细驱动极限的对照，但仍是实验台/笔记本类尺度，不是手机器件。[PAPER-CN-LHP-002](../01-evidence/papers/PAPER-CN-LHP-002/README.md)，[DOI](https://doi.org/10.3390/eng7020084)。
 - **移动尺度mLHP：** 一项明确面向移动电子设备的微型LHP报告0.7 mm厚度、3.95 g质量，并在90°C加速条件下报告30天性能稳定。它证明中国已有移动形态器件及加速老化证据，但不是手机VC，也不是多年日历寿命。[PAPER-CN-AGE-004](../01-evidence/papers/PAPER-CN-AGE-004/README.md)，[DOI](https://doi.org/10.1016/j.device.2025.100783)。
 - **柔性LHP：** 2026年公开的0.7 mm柔性LHP原型报告在90°弯曲时最高处理5 W，特定测试热阻约2.22 K/W。它对可穿戴/折叠电子形态有参考价值，但不是折叠手机铰链集成，也没有反复折叠寿命资格验证。[PAPER-CN-FLEX-LHP-2026-001](../01-evidence/papers/PAPER-CN-FLEX-LHP-2026-001/README.md)，[DOI](https://doi.org/10.1016/j.icheatmasstransfer.2025.110353)。
 
@@ -606,6 +606,9 @@ P1机制标签是否提供样本外增量信息；P2是否存在非氧化长期�
 | 俄罗斯P1沸腾危机与干斑 | [PAPER-RU-DRY-001](../01-evidence/papers/PAPER-RU-DRY-001/README.md) | [10.1016/j.ijheatmasstransfer.2025.127855](https://doi.org/10.1016/j.ijheatmasstransfer.2025.127855) | ITP Lab 1.3；HFE-7100/Novec 649；IR+LED反射+CNN；开放沸腾实验 |
 | 俄罗斯P1液层高度机制 | [PAPER-RU-DRY-002](../01-evidence/papers/PAPER-RU-DRY-002/README.md) | [10.32604/fhmt.2024.056779](https://doi.org/10.32604/fhmt.2024.056779) | 液层高度与危机模式；非手机密封VC |
 | 俄罗斯P1结构表面干燥前沿 | [PAPER-RU-DRY-003](../01-evidence/papers/PAPER-RU-DRY-003/README.md) | [10.1134/S0018151X25700439](https://doi.org/10.1134/S0018151X25700439) | HFE-7100薄层、毛细多孔涂层、定向干燥前沿 |
+| 俄罗斯Lab 6.6气剪切液膜 | [PAPER-RU-FILM-001](../01-evidence/papers/PAPER-RU-FILM-001/README.md) | [10.1615/InterfacPhenomHeatTransfer.2022045099](https://doi.org/10.1615/InterfacPhenomHeatTransfer.2022045099) | 俄中共同作者；极限局部加热方法学，不等于手机闭环系统 |
+| 俄罗斯Lab 6.6狭缝两相流 | [PAPER-RU-FILM-002](../01-evidence/papers/PAPER-RU-FILM-002/README.md) | [10.1016/j.expthermflusci.2024.111153](https://doi.org/10.1016/j.expthermflusci.2024.111153) | 12.5 μm狭缝、流型图谱；绝热流型不是热移除验证 |
+| ICM航天电子热管集成线 | [PAPER-RU-ICM-ELECTRONICS-001](../01-evidence/papers/PAPER-RU-ICM-ELECTRONICS-001/README.md) | [10.17516/1999-494X-0317](https://doi.org/10.17516/1999-494X-0317) | 航天电子平板热管/多级热管系统比较；非手机VC |
 | 俄罗斯P2长期运行 | [PAPER-RU-AGE-001](../01-evidence/papers/PAPER-RU-AGE-001/README.md) | [10.1016/j.pes.2026.100314](https://doi.org/10.1016/j.pes.2026.100314) | 42个月R410A热虹吸；积分热阻轨迹与运行后毛细状态分开理解 |
 | 俄罗斯有序吸液芯模型 | [PAPER-RU-MPEI-ORDERED-WICK-2026-001](../01-evidence/papers/PAPER-RU-MPEI-ORDERED-WICK-2026-001/README.md) | [10.30724/1998-9903-2026-28-4-193-205](https://doi.org/10.30724/1998-9903-2026-28-4-193-205) | MPEI解析模型；原文公式/几何需澄清；无原型 |
 | 中国0.39 mm UTVC | [PAPER-CN-UTVC-GEOM-001](../01-evidence/papers/PAPER-CN-UTVC-GEOM-001/README.md) | [10.3390/mi15050627](https://doi.org/10.3390/mi15050627) | 82 × 58 × 0.39 mm；复合网芯；26 W报告值 |
@@ -620,11 +623,13 @@ P1机制标签是否提供样本外增量信息；P2是否存在非氧化长期�
 | 中国有序铜纤维芯 | [PAPER-CN-WUT-ORDERED-WICK-2026-001](../01-evidence/papers/PAPER-CN-WUT-ORDERED-WICK-2026-001/README.md) | [10.1016/j.ijheatfluidflow.2026.110785](https://doi.org/10.1016/j.ijheatfluidflow.2026.110785) | CFD+瞬态模型+VOF+放大样品可视化；微尺度相似性未建立 |
 | 全球瞬态dryout模型 | [PAPER-GLOBAL-DRY-TRANSIENT-001](../01-evidence/papers/PAPER-GLOBAL-DRY-TRANSIENT-001/README.md) | [10.1016/j.ijheatmasstransfer.2025.126837](https://doi.org/10.1016/j.ijheatmasstransfer.2025.126837) | 饱和度时空状态、dryout/rewet/hysteresis模型 |
 | 全球内部温度/压力观测 | [PAPER-GLOBAL-INTERNAL-DRYOUT-001](../01-evidence/papers/PAPER-GLOBAL-INTERNAL-DRYOUT-001/README.md) | [10.1016/j.ijheatmasstransfer.2025.127222](https://doi.org/10.1016/j.ijheatmasstransfer.2025.127222) | 内部蒸汽温度/压力真值；非手机UTVC |
+| 全球机器学习干斑分割 | 2023年红外+U-Net沸腾干斑识别研究 | [10.1016/j.expthermflusci.2023.110879](https://doi.org/10.1016/j.expthermflusci.2023.110879) | 说明机器学习干斑分割本身不是P1独有创新 |
 | 全球dryout恢复 | [PAPER-GLOBAL-DRY-RECOVERY-001](../01-evidence/papers/PAPER-GLOBAL-DRY-RECOVERY-001/README.md) | [10.1016/j.ijheatmasstransfer.2023.125104](https://doi.org/10.1016/j.ijheatmasstransfer.2023.125104) | 降功率恢复与热滞回 |
 | 中国铜水VC氧化失效 | [PAPER-CN-AGE-001](../01-evidence/papers/PAPER-CN-AGE-001/README.md) | [10.1016/j.applthermaleng.2025.125619](https://doi.org/10.1016/j.applthermaleng.2025.125619) | 氧化、润湿性与毛细压力变化 |
 | 中国氧足迹寿命估计 | [PAPER-CN-AGE-002](../01-evidence/papers/PAPER-CN-AGE-002/README.md) | [10.1016/j.applthermaleng.2026.131067](https://doi.org/10.1016/j.applthermaleng.2026.131067) | 作者报告的加速寿命估计；非真实13年日历验证 |
 | 俄罗斯基础建模 | 项目ICM模型来源组 | [10.1016/j.ijheatmasstransfer.2026.128594](https://doi.org/10.1016/j.ijheatmasstransfer.2026.128594) | 特定两层蒸发对流解析方法；不直接等于手机失效预测 |
 | 中国非线性界面稳定性 | 项目中国模型对照来源 | [10.3390/fluids9060143](https://doi.org/10.3390/fluids9060143) | 中国独立界面稳定性理论对照 |
+| 全球移动相关UTVC半解析模型 | 项目全球模型对照来源 | [10.1016/j.applthermaleng.2026.130498](https://doi.org/10.1016/j.applthermaleng.2026.130498) | 压降、蒸汽密度和吸液芯参数的半解析模型；模型成本优势不等于通用精度 |
 
 **来源使用提醒：** DOI链接指向原始出版入口。引用中的数字、测试边界和作者主张应以原文及仓库对应SOURCE/CLAIM记录为准；本报告不把不同装置数值合并排名。
 
