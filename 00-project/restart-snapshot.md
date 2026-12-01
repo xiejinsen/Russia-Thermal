@@ -4,8 +4,8 @@ DO NOT EDIT - GENERATED FROM CANONICAL OBJECTS
 
 - authority: AUTHORITATIVE_V2_1_MAIN
 - mode: PHASE1_PUBLIC_EVIDENCE_RESEARCH
-- phase: PUBLIC_EVIDENCE_RESEARCH_CLOSEOUT_Q01_Q10_ACCEPTED_WITH_LIMITATIONS / PHASE1_FROZEN / PRE_PPT_ARCHIVE_QA
-- next: Finish WP5 research-only repository reconciliation and traceability checks; prepare PPT evidence handoff only after recording unresolved mechanical full-tree validation as OPEN. No new broad research, Q08 repetition, or website/PPT implementation in this phase.
+- phase: S5_PHONE_TRANSFER_WP2_NORMALIZATION_IN_PROGRESS
+- next: Complete WP2 source-field extraction and P1 lab-truth-to-phone-observable bridge; close WP2 before WP3.
 
 ## Directions
 
