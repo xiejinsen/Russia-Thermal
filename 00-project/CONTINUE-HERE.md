@@ -1,5 +1,7 @@
 # 当前接续入口（2026-12-01）｜S5 WP1 第一轮完成 / WP2 待执行
 
+> S5新增SOURCE/CLAIM后，Evidence Index、ID Registry和Restart Snapshot已由 [Refresh canonical generated views](https://github.com/xiejinsen/Russia-Thermal/actions/runs/46606519446) 成功重建；生成视图HEAD：`dee09ebce4f8c06cf71835751d39acc7ad1ff2ac`。初始Repository Health针对刷新前提交运行，不能代表刷新后状态；后续提交会触发正式复验。
+
 先读 [S5 手机热管理系统问题地图](../analysis/audits/s5-phone-thermal-system-problem-map-2026-12-01.md)，再参考 [S4 中俄科研能力比较](../analysis/audits/s4-russia-china-capability-comparison-2026-12-01.md)、冻结的平台迁移分类和十问验收合同。
 
 - S5不是从零开始：沿用34项俄罗斯能力平台迁移分类、Q07趋势报告、smartphone-transfer页面和P1/P2迁移门槛。
