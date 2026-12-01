@@ -477,6 +477,9 @@ def apply_document_fonts(doc):
             rpr=OxmlElement("w:rPr")
             style.append(rpr)
         set_east_asia(rpr)
+    # Some built-in styles keep run properties nested under paragraph properties.
+    for rpr in styles_root.iter(qn("w:rPr")):
+        set_east_asia(rpr)
 
     # Numbering labels (bullets and ordered-list counters) may carry their own run properties.
     try:
