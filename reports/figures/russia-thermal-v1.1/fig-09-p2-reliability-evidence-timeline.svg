@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="807.12pt" height="462.51pt" viewBox="0 0 807.12 462.51" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T13:16:24.801193</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 462.51 
+L 807.12 462.51 
+L 807.12 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 605.1096 258.32358 
+L 748.8504 258.32358 
+Q 764.4744 258.32358 764.4744 249.59178 
+L 764.4744 204.18642 
+Q 764.4744 195.45462 748.8504 195.45462 
+L 605.1096 195.45462 
+Q 589.4856 195.45462 589.4856 204.18642 
+L 589.4856 249.59178 
+Q 589.4856 258.32358 605.1096 258.32358 
+z
+" clip-path="url(#pd52b0bf198)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 401.9976 258.32358 
+L 561.3624 258.32358 
+Q 576.9864 258.32358 576.9864 249.59178 
+L 576.9864 204.18642 
+Q 576.9864 195.45462 561.3624 195.45462 
+L 401.9976 195.45462 
+Q 386.3736 195.45462 386.3736 204.18642 
+L 386.3736 249.59178 
+Q 386.3736 258.32358 401.9976 258.32358 
+z
+" clip-path="url(#pd52b0bf198)" style="fill: #fff7e8; stroke: #c58a2b; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 639.165419 158.600764 
+Q 653.545013 176.682524 666.811175 193.364187 
+" clip-path="url(#pd52b0bf198)" style="fill: none; stroke: #2473b6; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 665.609513 187.675953 
+L 666.811175 193.364187 
+L 661.53959 190.912576 
+z
+" clip-path="url(#pd52b0bf198)" style="fill: #2473b6; stroke: #2473b6; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 466.79505 158.893352 
+Q 473.867764 176.680655 480.279515 192.805692 
+" clip-path="url(#pd52b0bf198)" style="fill: none; stroke: #c58a2b; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 480.774183 187.012998 
+L 480.279515 192.805692 
+L 475.942161 188.934341 
+z
+" clip-path="url(#pd52b0bf198)" style="fill: #c58a2b; stroke: #c58a2b; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 50.4576 367.47108 
+L 194.1984 367.47108 
+Q 209.8224 367.47108 209.8224 358.73928 
+L 209.8224 308.96802 
+Q 209.8224 300.23622 194.1984 300.23622 
+L 50.4576 300.23622 
+Q 34.8336 300.23622 34.8336 308.96802 
+L 34.8336 358.73928 
+Q 34.8336 367.47108 50.4576 367.47108 
+z
+" clip-path="url(#pd52b0bf198)" style="fill: #f4f7fa; stroke: #174478; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 202.44725 333.85365 
+Q 214.117846 333.85365 224.558605 333.85365 
+" clip-path="url(#pd52b0bf198)" style="fill: none; stroke: #78a9d6; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 219.358605 331.25365 
+L 224.558605 333.85365 
+L 219.358605 336.45365 
+z
+" clip-path="url(#pd52b0bf198)" style="fill: #78a9d6; stroke: #78a9d6; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 241.8516 367.47108 
+L 385.5924 367.47108 
+Q 401.2164 367.47108 401.2164 358.73928 
+L 401.2164 308.96802 
+Q 401.2164 300.23622 385.5924 300.23622 
+L 241.8516 300.23622 
+Q 226.2276 300.23622 226.2276 308.96802 
+L 226.2276 358.73928 
+Q 226.2276 367.47108 241.8516 367.47108 
+z
+" clip-path="url(#pd52b0bf198)" style="fill: #f4f7fa; stroke: #174478; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 393.84125 333.85365 
+Q 405.511846 333.85365 415.952605 333.85365 
+" clip-path="url(#pd52b0bf198)" style="fill: none; stroke: #78a9d6; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 410.752605 331.25365 
+L 415.952605 333.85365 
+L 410.752605 336.45365 
+z
+" clip-path="url(#pd52b0bf198)" style="fill: #78a9d6; stroke: #78a9d6; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 433.2456 367.47108 
+L 576.9864 367.47108 
+Q 592.6104 367.47108 592.6104 358.73928 
+L 592.6104 308.96802 
+Q 592.6104 300.23622 576.9864 300.23622 
+L 433.2456 300.23622 
+Q 417.6216 300.23622 417.6216 308.96802 
+L 417.6216 358.73928 
+Q 417.6216 367.47108 433.2456 367.47108 
+z
+" clip-path="url(#pd52b0bf198)" style="fill: #f4f7fa; stroke: #174478; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 585.23525 333.85365 
+Q 596.905846 333.85365 607.346605 333.85365 
+" clip-path="url(#pd52b0bf198)" style="fill: none; stroke: #78a9d6; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 602.146605 331.25365 
+L 607.346605 333.85365 
+L 602.146605 336.45365 
+z
+" clip-path="url(#pd52b0bf198)" style="fill: #78a9d6; stroke: #78a9d6; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 624.6396 367.47108 
+L 768.3804 367.47108 
+Q 784.0044 367.47108 784.0044 358.73928 
+L 784.0044 308.96802 
+Q 784.0044 300.23622 768.3804 300.23622 
+L 624.6396 300.23622 
+Q 609.0156 300.23622 609.0156 308.96802 
+L 609.0156 358.73928 
+Q 609.0156 367.47108 624.6396 367.47108 
+z
+" clip-path="url(#pd52b0bf198)" style="fill: #f4f7fa; stroke: #174478; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 50.4576 435.14253 
+L 748.8504 435.14253 
+Q 764.4744 435.14253 764.4744 426.41073 
+L 764.4744 394.10307 
+Q 764.4744 385.37127 748.8504 385.37127 
+L 50.4576 385.37127 
+Q 34.8336 385.37127 34.8336 394.10307 
+L 34.8336 426.41073 
+Q 34.8336 435.14253 50.4576 435.14253 
+z
+" clip-path="url(#pd52b0bf198)" style="fill: #fff7e8; stroke: #c58a2b; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 75.456 148.3029 
+L 716.04 148.3029 
+" clip-path="url(#pd52b0bf198)" style="fill: none; stroke: #174478; stroke-width: 3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 75.456 159.21765 
+L 75.456 137.38815 
+" clip-path="url(#pd52b0bf198)" style="fill: none; stroke: #174478; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 166.968 159.21765 
+L 166.968 137.38815 
+" clip-path="url(#pd52b0bf198)" style="fill: none; stroke: #174478; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 258.48 159.21765 
+L 258.48 137.38815 
+" clip-path="url(#pd52b0bf198)" style="fill: none; stroke: #174478; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 349.992 159.21765 
+L 349.992 137.38815 
+" clip-path="url(#pd52b0bf198)" style="fill: none; stroke: #174478; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 441.504 159.21765 
+L 441.504 137.38815 
+" clip-path="url(#pd52b0bf198)" style="fill: none; stroke: #174478; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 533.016 159.21765 
+L 533.016 137.38815 
+" clip-path="url(#pd52b0bf198)" style="fill: none; stroke: #174478; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 624.528 159.21765 
+L 624.528 137.38815 
+" clip-path="url(#pd52b0bf198)" style="fill: none; stroke: #174478; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 716.04 159.21765 
+L 716.04 137.38815 
+" clip-path="url(#pd52b0bf198)" style="fill: none; stroke: #174478; stroke-width: 1.3; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'WenQuanYi Micro Hei'; text-anchor: start; fill: #102c55" x="36.396" y="39.1554" transform="rotate(-0 36.396 39.1554)">P2：长期运行记录 ≠ 毛细状态前兆时间序列</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'WenQuanYi Micro Hei'; text-anchor: start; fill: #174478" x="36.396" y="69.7167" transform="rotate(-0 36.396 69.7167)">俄罗斯 MPEI：R410A 两相热虹吸，42个月周期运行</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #65758b" x="75.456" y="174.4983" transform="rotate(-0 75.456 174.4983)">0</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #65758b" x="166.968" y="174.4983" transform="rotate(-0 166.968 174.4983)">6</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #65758b" x="258.48" y="174.4983" transform="rotate(-0 258.48 174.4983)">12</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #65758b" x="349.992" y="174.4983" transform="rotate(-0 349.992 174.4983)">18</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #65758b" x="441.504" y="174.4983" transform="rotate(-0 441.504 174.4983)">24</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #65758b" x="533.016" y="174.4983" transform="rotate(-0 533.016 174.4983)">30</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #65758b" x="624.528" y="174.4983" transform="rotate(-0 624.528 174.4983)">36</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #65758b" x="716.04" y="174.4983" transform="rotate(-0 716.04 174.4983)">42</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.7px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #243447" x="395.748" y="122.1075" transform="rotate(-0 395.748 122.1075)">按月/周期稳态热阻测量汇总（每点为当月测试平均值）</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.1px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(647.418797 224.666346)">运行后 SEM/EDX</text>
+    <text style="font-size: 8.1px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(634.968844 233.715565)">未见明显涂层侵蚀/污染</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.1px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(445.23 224.697987)">运行后毛细吸液速率</text>
+    <text style="font-size: 8.1px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(453.33 233.747205)">较初始状态下降</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'WenQuanYi Micro Hei'; text-anchor: start; fill: #102c55" x="52.02" y="266.1822" transform="rotate(-0 52.02 266.1822)">中国更接近产品路径的对照</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7.9px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(106.528 331.65492)">失效机理</text>
+    <text style="font-size: 7.9px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(73.454156 340.54242)">氧导致润湿性/毛细压力变化</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7.9px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(297.922 331.701209)">寿命估计</text>
+    <text style="font-size: 7.9px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(273.943648 340.588709)">氧足迹 + 加速老化模型</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7.9px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(490.860203 331.685779)">生产 QA</text>
+    <text style="font-size: 7.9px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(469.566 340.51156)">预封装老化测试专利</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7.9px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(680.71 331.888294)">移动尺度</text>
+    <text style="font-size: 7.9px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(647.241156 340.339905)">0.7 mm mLHP；90°C / 30天</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #243447" x="399.654" y="412.751236" transform="rotate(-0 399.654 412.751236)">未建立：毛细吸液状态的中间时间序列、变化起点、预测提前量或在线健康指标。42个月运行不能外推为手机 VC 寿命。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd52b0bf198">
+   <rect x="12.96" y="12.96" width="781.2" height="436.59"/>
+  </clipPath>
+ </defs>
+</svg>

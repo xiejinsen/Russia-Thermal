@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="807.12pt" height="462.51pt" viewBox="0 0 807.12 462.51" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T13:16:23.500477</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 462.51 
+L 807.12 462.51 
+L 807.12 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 34.8336 105.51708 
+L 278.568 105.51708 
+Q 294.192 105.51708 294.192 96.78528 
+L 294.192 71.02647 
+Q 294.192 62.29467 278.568 62.29467 
+L 34.8336 62.29467 
+Q 19.2096 62.29467 19.2096 71.02647 
+L 19.2096 96.78528 
+Q 19.2096 105.51708 34.8336 105.51708 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #102c55; stroke: #102c55; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 300.4416 105.51708 
+L 434.808 105.51708 
+Q 450.432 105.51708 450.432 96.78528 
+L 450.432 71.02647 
+Q 450.432 62.29467 434.808 62.29467 
+L 300.4416 62.29467 
+Q 284.8176 62.29467 284.8176 71.02647 
+L 284.8176 96.78528 
+Q 284.8176 105.51708 300.4416 105.51708 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #102c55; stroke: #102c55; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 456.6816 105.51708 
+L 591.048 105.51708 
+Q 606.672 105.51708 606.672 96.78528 
+L 606.672 71.02647 
+Q 606.672 62.29467 591.048 62.29467 
+L 456.6816 62.29467 
+Q 441.0576 62.29467 441.0576 71.02647 
+L 441.0576 96.78528 
+Q 441.0576 105.51708 456.6816 105.51708 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #102c55; stroke: #102c55; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 612.9216 105.51708 
+L 747.288 105.51708 
+Q 762.912 105.51708 762.912 96.78528 
+L 762.912 71.02647 
+Q 762.912 62.29467 747.288 62.29467 
+L 612.9216 62.29467 
+Q 597.2976 62.29467 597.2976 71.02647 
+L 597.2976 96.78528 
+Q 597.2976 105.51708 612.9216 105.51708 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #102c55; stroke: #102c55; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 34.8336 145.68336 
+L 278.568 145.68336 
+Q 294.192 145.68336 294.192 136.95156 
+L 294.192 108.13662 
+Q 294.192 99.40482 278.568 99.40482 
+L 34.8336 99.40482 
+Q 19.2096 99.40482 19.2096 108.13662 
+L 19.2096 136.95156 
+Q 19.2096 145.68336 34.8336 145.68336 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #f4f7fa; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 300.4416 145.68336 
+L 434.808 145.68336 
+Q 450.432 145.68336 450.432 136.95156 
+L 450.432 108.13662 
+Q 450.432 99.40482 434.808 99.40482 
+L 300.4416 99.40482 
+Q 284.8176 99.40482 284.8176 108.13662 
+L 284.8176 136.95156 
+Q 284.8176 145.68336 300.4416 145.68336 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 456.6816 145.68336 
+L 591.048 145.68336 
+Q 606.672 145.68336 606.672 136.95156 
+L 606.672 108.13662 
+Q 606.672 99.40482 591.048 99.40482 
+L 456.6816 99.40482 
+Q 441.0576 99.40482 441.0576 108.13662 
+L 441.0576 136.95156 
+Q 441.0576 145.68336 456.6816 145.68336 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #ffffff; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 612.9216 145.68336 
+L 747.288 145.68336 
+Q 762.912 145.68336 762.912 136.95156 
+L 762.912 108.13662 
+Q 762.912 99.40482 747.288 99.40482 
+L 612.9216 99.40482 
+Q 597.2976 99.40482 597.2976 108.13662 
+L 597.2976 136.95156 
+Q 597.2976 145.68336 612.9216 145.68336 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 34.8336 185.84964 
+L 278.568 185.84964 
+Q 294.192 185.84964 294.192 177.11784 
+L 294.192 148.3029 
+Q 294.192 139.5711 278.568 139.5711 
+L 34.8336 139.5711 
+Q 19.2096 139.5711 19.2096 148.3029 
+L 19.2096 177.11784 
+Q 19.2096 185.84964 34.8336 185.84964 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #f4f7fa; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 300.4416 185.84964 
+L 434.808 185.84964 
+Q 450.432 185.84964 450.432 177.11784 
+L 450.432 148.3029 
+Q 450.432 139.5711 434.808 139.5711 
+L 300.4416 139.5711 
+Q 284.8176 139.5711 284.8176 148.3029 
+L 284.8176 177.11784 
+Q 284.8176 185.84964 300.4416 185.84964 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 456.6816 185.84964 
+L 591.048 185.84964 
+Q 606.672 185.84964 606.672 177.11784 
+L 606.672 148.3029 
+Q 606.672 139.5711 591.048 139.5711 
+L 456.6816 139.5711 
+Q 441.0576 139.5711 441.0576 148.3029 
+L 441.0576 177.11784 
+Q 441.0576 185.84964 456.6816 185.84964 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #ffffff; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 612.9216 185.84964 
+L 747.288 185.84964 
+Q 762.912 185.84964 762.912 177.11784 
+L 762.912 148.3029 
+Q 762.912 139.5711 747.288 139.5711 
+L 612.9216 139.5711 
+Q 597.2976 139.5711 597.2976 148.3029 
+L 597.2976 177.11784 
+Q 597.2976 185.84964 612.9216 185.84964 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #ffffff; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 34.8336 226.01592 
+L 278.568 226.01592 
+Q 294.192 226.01592 294.192 217.28412 
+L 294.192 188.46918 
+Q 294.192 179.73738 278.568 179.73738 
+L 34.8336 179.73738 
+Q 19.2096 179.73738 19.2096 188.46918 
+L 19.2096 217.28412 
+Q 19.2096 226.01592 34.8336 226.01592 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #f4f7fa; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 300.4416 226.01592 
+L 434.808 226.01592 
+Q 450.432 226.01592 450.432 217.28412 
+L 450.432 188.46918 
+Q 450.432 179.73738 434.808 179.73738 
+L 300.4416 179.73738 
+Q 284.8176 179.73738 284.8176 188.46918 
+L 284.8176 217.28412 
+Q 284.8176 226.01592 300.4416 226.01592 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 456.6816 226.01592 
+L 591.048 226.01592 
+Q 606.672 226.01592 606.672 217.28412 
+L 606.672 188.46918 
+Q 606.672 179.73738 591.048 179.73738 
+L 456.6816 179.73738 
+Q 441.0576 179.73738 441.0576 188.46918 
+L 441.0576 217.28412 
+Q 441.0576 226.01592 456.6816 226.01592 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #ffffff; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 612.9216 226.01592 
+L 747.288 226.01592 
+Q 762.912 226.01592 762.912 217.28412 
+L 762.912 188.46918 
+Q 762.912 179.73738 747.288 179.73738 
+L 612.9216 179.73738 
+Q 597.2976 179.73738 597.2976 188.46918 
+L 597.2976 217.28412 
+Q 597.2976 226.01592 612.9216 226.01592 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #ffffff; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 34.8336 266.1822 
+L 278.568 266.1822 
+Q 294.192 266.1822 294.192 257.4504 
+L 294.192 228.63546 
+Q 294.192 219.90366 278.568 219.90366 
+L 34.8336 219.90366 
+Q 19.2096 219.90366 19.2096 228.63546 
+L 19.2096 257.4504 
+Q 19.2096 266.1822 34.8336 266.1822 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #f4f7fa; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 300.4416 266.1822 
+L 434.808 266.1822 
+Q 450.432 266.1822 450.432 257.4504 
+L 450.432 228.63546 
+Q 450.432 219.90366 434.808 219.90366 
+L 300.4416 219.90366 
+Q 284.8176 219.90366 284.8176 228.63546 
+L 284.8176 257.4504 
+Q 284.8176 266.1822 300.4416 266.1822 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 456.6816 266.1822 
+L 591.048 266.1822 
+Q 606.672 266.1822 606.672 257.4504 
+L 606.672 228.63546 
+Q 606.672 219.90366 591.048 219.90366 
+L 456.6816 219.90366 
+Q 441.0576 219.90366 441.0576 228.63546 
+L 441.0576 257.4504 
+Q 441.0576 266.1822 456.6816 266.1822 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #ffffff; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 612.9216 266.1822 
+L 747.288 266.1822 
+Q 762.912 266.1822 762.912 257.4504 
+L 762.912 228.63546 
+Q 762.912 219.90366 747.288 219.90366 
+L 612.9216 219.90366 
+Q 597.2976 219.90366 597.2976 228.63546 
+L 597.2976 257.4504 
+Q 597.2976 266.1822 612.9216 266.1822 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #ffffff; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 34.8336 306.34848 
+L 278.568 306.34848 
+Q 294.192 306.34848 294.192 297.61668 
+L 294.192 268.80174 
+Q 294.192 260.06994 278.568 260.06994 
+L 34.8336 260.06994 
+Q 19.2096 260.06994 19.2096 268.80174 
+L 19.2096 297.61668 
+Q 19.2096 306.34848 34.8336 306.34848 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #f4f7fa; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 300.4416 306.34848 
+L 434.808 306.34848 
+Q 450.432 306.34848 450.432 297.61668 
+L 450.432 268.80174 
+Q 450.432 260.06994 434.808 260.06994 
+L 300.4416 260.06994 
+Q 284.8176 260.06994 284.8176 268.80174 
+L 284.8176 297.61668 
+Q 284.8176 306.34848 300.4416 306.34848 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #ffffff; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 456.6816 306.34848 
+L 591.048 306.34848 
+Q 606.672 306.34848 606.672 297.61668 
+L 606.672 268.80174 
+Q 606.672 260.06994 591.048 260.06994 
+L 456.6816 260.06994 
+Q 441.0576 260.06994 441.0576 268.80174 
+L 441.0576 297.61668 
+Q 441.0576 306.34848 456.6816 306.34848 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #ffffff; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 612.9216 306.34848 
+L 747.288 306.34848 
+Q 762.912 306.34848 762.912 297.61668 
+L 762.912 268.80174 
+Q 762.912 260.06994 747.288 260.06994 
+L 612.9216 260.06994 
+Q 597.2976 260.06994 597.2976 268.80174 
+L 597.2976 297.61668 
+Q 597.2976 306.34848 612.9216 306.34848 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 34.8336 346.51476 
+L 278.568 346.51476 
+Q 294.192 346.51476 294.192 337.78296 
+L 294.192 308.96802 
+Q 294.192 300.23622 278.568 300.23622 
+L 34.8336 300.23622 
+Q 19.2096 300.23622 19.2096 308.96802 
+L 19.2096 337.78296 
+Q 19.2096 346.51476 34.8336 346.51476 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #f4f7fa; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 300.4416 346.51476 
+L 434.808 346.51476 
+Q 450.432 346.51476 450.432 337.78296 
+L 450.432 308.96802 
+Q 450.432 300.23622 434.808 300.23622 
+L 300.4416 300.23622 
+Q 284.8176 300.23622 284.8176 308.96802 
+L 284.8176 337.78296 
+Q 284.8176 346.51476 300.4416 346.51476 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #ffffff; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 456.6816 346.51476 
+L 591.048 346.51476 
+Q 606.672 346.51476 606.672 337.78296 
+L 606.672 308.96802 
+Q 606.672 300.23622 591.048 300.23622 
+L 456.6816 300.23622 
+Q 441.0576 300.23622 441.0576 308.96802 
+L 441.0576 337.78296 
+Q 441.0576 346.51476 456.6816 346.51476 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #ffffff; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 612.9216 346.51476 
+L 747.288 346.51476 
+Q 762.912 346.51476 762.912 337.78296 
+L 762.912 308.96802 
+Q 762.912 300.23622 747.288 300.23622 
+L 612.9216 300.23622 
+Q 597.2976 300.23622 597.2976 308.96802 
+L 597.2976 337.78296 
+Q 597.2976 346.51476 612.9216 346.51476 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 34.8336 386.68104 
+L 278.568 386.68104 
+Q 294.192 386.68104 294.192 377.94924 
+L 294.192 349.1343 
+Q 294.192 340.4025 278.568 340.4025 
+L 34.8336 340.4025 
+Q 19.2096 340.4025 19.2096 349.1343 
+L 19.2096 377.94924 
+Q 19.2096 386.68104 34.8336 386.68104 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #f4f7fa; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 300.4416 386.68104 
+L 434.808 386.68104 
+Q 450.432 386.68104 450.432 377.94924 
+L 450.432 349.1343 
+Q 450.432 340.4025 434.808 340.4025 
+L 300.4416 340.4025 
+Q 284.8176 340.4025 284.8176 349.1343 
+L 284.8176 377.94924 
+Q 284.8176 386.68104 300.4416 386.68104 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #ffffff; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 456.6816 386.68104 
+L 591.048 386.68104 
+Q 606.672 386.68104 606.672 377.94924 
+L 606.672 349.1343 
+Q 606.672 340.4025 591.048 340.4025 
+L 456.6816 340.4025 
+Q 441.0576 340.4025 441.0576 349.1343 
+L 441.0576 377.94924 
+Q 441.0576 386.68104 456.6816 386.68104 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 612.9216 386.68104 
+L 747.288 386.68104 
+Q 762.912 386.68104 762.912 377.94924 
+L 762.912 349.1343 
+Q 762.912 340.4025 747.288 340.4025 
+L 612.9216 340.4025 
+Q 597.2976 340.4025 597.2976 349.1343 
+L 597.2976 377.94924 
+Q 597.2976 386.68104 612.9216 386.68104 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #ffffff; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 34.8336 439.50843 
+L 764.4744 439.50843 
+Q 780.0984 439.50843 780.0984 430.77663 
+L 780.0984 405.01782 
+Q 780.0984 396.28602 764.4744 396.28602 
+L 34.8336 396.28602 
+Q 19.2096 396.28602 19.2096 405.01782 
+L 19.2096 430.77663 
+Q 19.2096 439.50843 34.8336 439.50843 
+z
+" clip-path="url(#pdf4508b674)" style="fill: #fff7e8; stroke: #c58a2b; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 20px; font-family: 'WenQuanYi Micro Hei'; text-anchor: start; fill: #102c55" x="28.584" y="30.4236" transform="rotate(-0 28.584 30.4236)">P1必须面对的最强替代与剩余差异</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'WenQuanYi Micro Hei'; text-anchor: start; fill: #65758b" x="28.584" y="52.2531" transform="rotate(-0 28.584 52.2531)">按已审阅项目语料列出代表性来源；“—”表示本轮证据集未将其作为该列锚点。</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #ffffff" x="156.7008" y="86.48107" transform="rotate(-0 156.7008 86.48107)">能力/观测维度</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #ffffff" x="367.6248" y="86.463492" transform="rotate(-0 367.6248 86.463492)">国际公开基线</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #ffffff" x="523.8648" y="86.48107" transform="rotate(-0 523.8648 86.48107)">中国公开基线</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #ffffff" x="680.1048" y="86.463492" transform="rotate(-0 680.1048 86.463492)">俄罗斯公开证据</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #243447" x="156.7008" y="124.99282" transform="rotate(-0 156.7008 124.99282)">IR / ML 干斑分割</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.1px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="367.6248" y="124.751024" transform="rotate(-0 367.6248 124.751024)">✓ 2023 U-Net / IR</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.1px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #65758b" x="523.8648" y="124.861766" transform="rotate(-0 523.8648 124.861766)">— 本轮非核心锚点</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.1px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="680.1048" y="124.751024" transform="rotate(-0 680.1048 124.751024)">✓ 2026 IR + LED + ML</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #243447" x="156.7008" y="165.142499" transform="rotate(-0 156.7008 165.142499)">内部蒸汽温度/压力</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.1px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="367.6248" y="165.043866" transform="rotate(-0 367.6248 165.043866)">✓ 同步 T/P 实验</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.1px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #65758b" x="523.8648" y="165.028046" transform="rotate(-0 523.8648 165.028046)">— 本轮非核心锚点</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.1px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #65758b" x="680.1048" y="164.836224" transform="rotate(-0 680.1048 164.836224)">—</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #243447" x="156.7008" y="205.32538" transform="rotate(-0 156.7008 205.32538)">吸液芯饱和度瞬态模型</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.1px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="367.6248" y="205.083267" transform="rotate(-0 367.6248 205.083267)">✓ dryout / rewet / hysteresis</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.1px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #65758b" x="523.8648" y="205.194326" transform="rotate(-0 523.8648 205.194326)">△ 微柱/局部模型</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.1px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #65758b" x="680.1048" y="205.002504" transform="rotate(-0 680.1048 205.002504)">—</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #243447" x="156.7008" y="245.50793" transform="rotate(-0 156.7008 245.50793)">功率 + 温差 dryout observer</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.1px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="367.6248" y="245.249864" transform="rotate(-0 367.6248 245.249864)">✓ US10788847B2</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.1px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #65758b" x="523.8648" y="245.168784" transform="rotate(-0 523.8648 245.168784)">—</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8.1px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #65758b" x="680.1048" y="245.168784" transform="rotate(-0 680.1048 245.168784)">—</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #243447" x="156.7008" y="285.674542" transform="rotate(-0 156.7008 285.674542)">空间危机形态/可逆-不可逆标签</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8.1px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #65758b" x="367.6248" y="285.558526" transform="rotate(-0 367.6248 285.558526)">△ 相关危机/沸腾研究</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8.1px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #65758b" x="523.8648" y="285.335064" transform="rotate(-0 523.8648 285.335064)">—</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8.1px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="680.1048" y="285.542706" transform="rotate(-0 680.1048 285.542706)">✓ Lab 1.3 机制标签</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #243447" x="156.7008" y="325.840822" transform="rotate(-0 156.7008 325.840822)">定向干燥前沿演化</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 8.1px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #65758b" x="367.6248" y="325.501344" transform="rotate(-0 367.6248 325.501344)">—</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 8.1px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #65758b" x="523.8648" y="325.501344" transform="rotate(-0 523.8648 325.501344)">—</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 8.1px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="680.1048" y="325.724806" transform="rotate(-0 680.1048 325.724806)">✓ 毛细多孔涂层研究</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 8.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #243447" x="156.7008" y="365.973567" transform="rotate(-0 156.7008 365.973567)">微柱孔隙尺度 dryout 模型</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 8.1px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #65758b" x="367.6248" y="365.667624" transform="rotate(-0 367.6248 365.667624)">—</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 8.1px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="523.8648" y="365.875266" transform="rotate(-0 523.8648 365.875266)">✓ 微柱吸液芯模型</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 8.1px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #65758b" x="680.1048" y="365.667624" transform="rotate(-0 680.1048 365.667624)">—</text>
+   </g>
+   <g id="text_35">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #243447" x="399.654" y="420.6211" transform="rotate(-0 399.654 420.6211)">P1剩余命题不是“俄罗斯能检测 dryout”，而是：空间危机形态、可逆/不可逆状态与干燥前沿，能否在强物理模型和可观测遥测之外提供可复现的增量信息？</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pdf4508b674">
+   <rect x="12.96" y="12.96" width="781.2" height="436.59"/>
+  </clipPath>
+ </defs>
+</svg>

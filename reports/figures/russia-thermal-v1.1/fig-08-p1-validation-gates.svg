@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="807.12pt" height="462.51pt" viewBox="0 0 807.12 462.51" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T13:16:24.486631</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 462.51 
+L 807.12 462.51 
+L 807.12 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 42.6456 175.37148 
+L 131.7024 175.37148 
+Q 147.3264 175.37148 147.3264 166.63968 
+L 147.3264 103.77072 
+Q 147.3264 95.03892 131.7024 95.03892 
+L 42.6456 95.03892 
+Q 27.0216 95.03892 27.0216 103.77072 
+L 27.0216 166.63968 
+Q 27.0216 175.37148 42.6456 175.37148 
+z
+" clip-path="url(#p733f99dbba)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 141.51222 135.2052 
+Q 149.278856 135.2052 155.480244 135.2052 
+" clip-path="url(#p733f99dbba)" style="fill: none; stroke: #174478; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 150.280244 132.6052 
+L 155.480244 135.2052 
+L 150.280244 137.8052 
+z
+" clip-path="url(#p733f99dbba)" style="fill: #174478; stroke: #174478; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 171.5436 175.37148 
+L 260.6004 175.37148 
+Q 276.2244 175.37148 276.2244 166.63968 
+L 276.2244 103.77072 
+Q 276.2244 95.03892 260.6004 95.03892 
+L 171.5436 95.03892 
+Q 155.9196 95.03892 155.9196 103.77072 
+L 155.9196 166.63968 
+Q 155.9196 175.37148 171.5436 175.37148 
+z
+" clip-path="url(#p733f99dbba)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 270.41022 135.2052 
+Q 278.176856 135.2052 284.378244 135.2052 
+" clip-path="url(#p733f99dbba)" style="fill: none; stroke: #174478; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 279.178244 132.6052 
+L 284.378244 135.2052 
+L 279.178244 137.8052 
+z
+" clip-path="url(#p733f99dbba)" style="fill: #174478; stroke: #174478; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 300.4416 175.37148 
+L 389.4984 175.37148 
+Q 405.1224 175.37148 405.1224 166.63968 
+L 405.1224 103.77072 
+Q 405.1224 95.03892 389.4984 95.03892 
+L 300.4416 95.03892 
+Q 284.8176 95.03892 284.8176 103.77072 
+L 284.8176 166.63968 
+Q 284.8176 175.37148 300.4416 175.37148 
+z
+" clip-path="url(#p733f99dbba)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 399.30822 135.2052 
+Q 407.074856 135.2052 413.276244 135.2052 
+" clip-path="url(#p733f99dbba)" style="fill: none; stroke: #174478; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 408.076244 132.6052 
+L 413.276244 135.2052 
+L 408.076244 137.8052 
+z
+" clip-path="url(#p733f99dbba)" style="fill: #174478; stroke: #174478; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 429.3396 175.37148 
+L 518.3964 175.37148 
+Q 534.0204 175.37148 534.0204 166.63968 
+L 534.0204 103.77072 
+Q 534.0204 95.03892 518.3964 95.03892 
+L 429.3396 95.03892 
+Q 413.7156 95.03892 413.7156 103.77072 
+L 413.7156 166.63968 
+Q 413.7156 175.37148 429.3396 175.37148 
+z
+" clip-path="url(#p733f99dbba)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 528.20622 135.2052 
+Q 535.972856 135.2052 542.174244 135.2052 
+" clip-path="url(#p733f99dbba)" style="fill: none; stroke: #174478; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 536.974244 132.6052 
+L 542.174244 135.2052 
+L 536.974244 137.8052 
+z
+" clip-path="url(#p733f99dbba)" style="fill: #174478; stroke: #174478; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 558.2376 175.37148 
+L 647.2944 175.37148 
+Q 662.9184 175.37148 662.9184 166.63968 
+L 662.9184 103.77072 
+Q 662.9184 95.03892 647.2944 95.03892 
+L 558.2376 95.03892 
+Q 542.6136 95.03892 542.6136 103.77072 
+L 542.6136 166.63968 
+Q 542.6136 175.37148 558.2376 175.37148 
+z
+" clip-path="url(#p733f99dbba)" style="fill: #fff7e8; stroke: #c58a2b; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 657.10422 135.2052 
+Q 664.870856 135.2052 671.072244 135.2052 
+" clip-path="url(#p733f99dbba)" style="fill: none; stroke: #174478; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 665.872244 132.6052 
+L 671.072244 135.2052 
+L 665.872244 137.8052 
+z
+" clip-path="url(#p733f99dbba)" style="fill: #174478; stroke: #174478; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 687.1356 175.37148 
+L 776.1924 175.37148 
+Q 791.8164 175.37148 791.8164 166.63968 
+L 791.8164 103.77072 
+Q 791.8164 95.03892 776.1924 95.03892 
+L 687.1356 95.03892 
+Q 671.5116 95.03892 671.5116 103.77072 
+L 671.5116 166.63968 
+Q 671.5116 175.37148 687.1356 175.37148 
+z
+" clip-path="url(#p733f99dbba)" style="fill: #fff7e8; stroke: #c58a2b; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 58.2696 328.17798 
+L 194.1984 328.17798 
+Q 209.8224 328.17798 209.8224 319.44618 
+L 209.8224 265.30902 
+Q 209.8224 256.57722 194.1984 256.57722 
+L 58.2696 256.57722 
+Q 42.6456 256.57722 42.6456 265.30902 
+L 42.6456 319.44618 
+Q 42.6456 328.17798 58.2696 328.17798 
+z
+" clip-path="url(#p733f99dbba)" style="fill: #f4f7fa; stroke: #174478; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 202.448585 292.3776 
+Q 214.900467 292.3776 226.010708 292.3776 
+" clip-path="url(#p733f99dbba)" style="fill: none; stroke: #78a9d6; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 220.810708 289.7776 
+L 226.010708 292.3776 
+L 220.810708 294.9776 
+z
+" clip-path="url(#p733f99dbba)" style="fill: #78a9d6; stroke: #78a9d6; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 241.8516 328.17798 
+L 377.7804 328.17798 
+Q 393.4044 328.17798 393.4044 319.44618 
+L 393.4044 265.30902 
+Q 393.4044 256.57722 377.7804 256.57722 
+L 241.8516 256.57722 
+Q 226.2276 256.57722 226.2276 265.30902 
+L 226.2276 319.44618 
+Q 226.2276 328.17798 241.8516 328.17798 
+z
+" clip-path="url(#p733f99dbba)" style="fill: #f4f7fa; stroke: #174478; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 386.030585 292.3776 
+Q 398.482467 292.3776 409.592708 292.3776 
+" clip-path="url(#p733f99dbba)" style="fill: none; stroke: #78a9d6; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 404.392708 289.7776 
+L 409.592708 292.3776 
+L 404.392708 294.9776 
+z
+" clip-path="url(#p733f99dbba)" style="fill: #78a9d6; stroke: #78a9d6; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 425.4336 328.17798 
+L 561.3624 328.17798 
+Q 576.9864 328.17798 576.9864 319.44618 
+L 576.9864 265.30902 
+Q 576.9864 256.57722 561.3624 256.57722 
+L 425.4336 256.57722 
+Q 409.8096 256.57722 409.8096 265.30902 
+L 409.8096 319.44618 
+Q 409.8096 328.17798 425.4336 328.17798 
+z
+" clip-path="url(#p733f99dbba)" style="fill: #f4f7fa; stroke: #174478; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 569.612585 292.3776 
+Q 582.064467 292.3776 593.174708 292.3776 
+" clip-path="url(#p733f99dbba)" style="fill: none; stroke: #78a9d6; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 587.974708 289.7776 
+L 593.174708 292.3776 
+L 587.974708 294.9776 
+z
+" clip-path="url(#p733f99dbba)" style="fill: #78a9d6; stroke: #78a9d6; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 609.0156 328.17798 
+L 744.9444 328.17798 
+Q 760.5684 328.17798 760.5684 319.44618 
+L 760.5684 265.30902 
+Q 760.5684 256.57722 744.9444 256.57722 
+L 609.0156 256.57722 
+Q 593.3916 256.57722 593.3916 265.30902 
+L 593.3916 319.44618 
+Q 593.3916 328.17798 609.0156 328.17798 
+z
+" clip-path="url(#p733f99dbba)" style="fill: #f4f7fa; stroke: #174478; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 58.2696 419.86188 
+L 748.8504 419.86188 
+Q 764.4744 419.86188 764.4744 411.13008 
+L 764.4744 370.09062 
+Q 764.4744 361.35882 748.8504 361.35882 
+L 58.2696 361.35882 
+Q 42.6456 361.35882 42.6456 370.09062 
+L 42.6456 411.13008 
+Q 42.6456 419.86188 58.2696 419.86188 
+z
+" clip-path="url(#p733f99dbba)" style="fill: #fff7e8; stroke: #c58a2b; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 19px; font-family: 'WenQuanYi Micro Hei'; text-anchor: start; fill: #102c55" x="36.396" y="39.1554" transform="rotate(-0 36.396 39.1554)">P1：从实验室真值到手机可观测增量的分阶段验证</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(82.086797 128.148315)">G0</text>
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(74.874 137.373315)">窄假设</text>
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(50.274 146.566284)">定义增量与停止条件</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(210.984797 128.148315)">G1</text>
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(187.372 137.373315)">授权与数据合同</text>
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(175.950938 146.566284)">数据范围 / 权利 / 标签</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(339.882797 128.180346)">G2</text>
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(328.57 137.373315)">数据审计</text>
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(308.948937 146.534253)">同步 / 重复 / 元数据</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(468.780797 128.212378)">G3</text>
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(453.368 137.373315)">样本外比较</text>
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(446.800953 146.502221)">M0–M3 强基线</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(597.678797 128.180346)">G4</text>
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(574.066 137.341284)">手机可观测桥接</text>
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(563.735281 146.534253)">实验真值 → 产品遥测</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(726.576797 128.196042)">G5</text>
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(708.809062 137.389011)">Stage-0 审批</text>
+    <text style="font-weight: 700; font-size: 8.2px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(699.303469 146.518557)">预登记指标 / 资源</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: start; fill: #102c55" x="36.396" y="222.5232" transform="rotate(-0 36.396 222.5232)">同一产品推理输入下的对照模型</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.4px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(120.266063 285.197815)">M0</text>
+    <text style="font-size: 8.4px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(99.466875 294.58219)">常规温度/功率</text>
+    <text style="font-size: 8.4px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(93.8415 303.966565)">遥测或热 RC 基线</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.4px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(303.848062 285.181409)">M1</text>
+    <text style="font-size: 8.4px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(288.816 294.598596)">瞬态吸液芯</text>
+    <text style="font-size: 8.4px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(288.816 303.982971)">饱和度模型</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.4px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(487.430063 285.214221)">M2</text>
+    <text style="font-size: 8.4px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(475.030875 294.598596)">沸腾/拓扑</text>
+    <text style="font-size: 8.4px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(476.598 303.950159)">物理模型</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.4px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(671.012063 285.148596)">M3</text>
+    <text style="font-size: 8.4px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(651.78 294.598596)">离线监督加入</text>
+    <text style="font-size: 8.4px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(651.78 304.015784)">机制分辨标签</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #243447" x="403.56" y="393.145506" transform="rotate(-0 403.56 393.145506)">通过条件：独立样本/批次上的可重复增量 + 明确改变验证决策；实验室 IR/光学/内部压力不得泄漏为假定的手机在线输入。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p733f99dbba">
+   <rect x="12.96" y="12.96" width="781.2" height="436.59"/>
+  </clipPath>
+ </defs>
+</svg>

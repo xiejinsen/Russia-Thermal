@@ -1,0 +1,848 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="902.88pt" height="572.722492pt" viewBox="0 0 902.88 572.722492" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T13:16:24.174525</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 572.722492 
+L 902.88 572.722492 
+L 902.88 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 108.72 506.9245 
+L 889.92 506.9245 
+L 889.92 46.7725 
+L 108.72 46.7725 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 133.7184 61.15225 
+L 239.9616 61.15225 
+L 239.9616 77.12975 
+L 133.7184 77.12975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 289.9584 61.15225 
+L 396.2016 61.15225 
+L 396.2016 77.12975 
+L 289.9584 77.12975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 446.1984 61.15225 
+L 552.4416 61.15225 
+L 552.4416 77.12975 
+L 446.1984 77.12975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 602.4384 61.15225 
+L 708.6816 61.15225 
+L 708.6816 77.12975 
+L 602.4384 77.12975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 758.6784 61.15225 
+L 864.9216 61.15225 
+L 864.9216 77.12975 
+L 758.6784 77.12975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 133.7184 93.10725 
+L 239.9616 93.10725 
+L 239.9616 109.08475 
+L 133.7184 109.08475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 289.9584 93.10725 
+L 396.2016 93.10725 
+L 396.2016 109.08475 
+L 289.9584 109.08475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 446.1984 93.10725 
+L 552.4416 93.10725 
+L 552.4416 109.08475 
+L 446.1984 109.08475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 602.4384 93.10725 
+L 708.6816 93.10725 
+L 708.6816 109.08475 
+L 602.4384 109.08475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 758.6784 93.10725 
+L 864.9216 93.10725 
+L 864.9216 109.08475 
+L 758.6784 109.08475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 133.7184 125.06225 
+L 239.9616 125.06225 
+L 239.9616 141.03975 
+L 133.7184 141.03975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 289.9584 125.06225 
+L 396.2016 125.06225 
+L 396.2016 141.03975 
+L 289.9584 141.03975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 446.1984 125.06225 
+L 552.4416 125.06225 
+L 552.4416 141.03975 
+L 446.1984 141.03975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 602.4384 125.06225 
+L 708.6816 125.06225 
+L 708.6816 141.03975 
+L 602.4384 141.03975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 758.6784 125.06225 
+L 864.9216 125.06225 
+L 864.9216 141.03975 
+L 758.6784 141.03975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 133.7184 157.01725 
+L 239.9616 157.01725 
+L 239.9616 172.99475 
+L 133.7184 172.99475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 289.9584 157.01725 
+L 396.2016 157.01725 
+L 396.2016 172.99475 
+L 289.9584 172.99475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 446.1984 157.01725 
+L 552.4416 157.01725 
+L 552.4416 172.99475 
+L 446.1984 172.99475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 602.4384 157.01725 
+L 708.6816 157.01725 
+L 708.6816 172.99475 
+L 602.4384 172.99475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 758.6784 157.01725 
+L 864.9216 157.01725 
+L 864.9216 172.99475 
+L 758.6784 172.99475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 133.7184 188.97225 
+L 239.9616 188.97225 
+L 239.9616 204.94975 
+L 133.7184 204.94975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 289.9584 188.97225 
+L 396.2016 188.97225 
+L 396.2016 204.94975 
+L 289.9584 204.94975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 446.1984 188.97225 
+L 552.4416 188.97225 
+L 552.4416 204.94975 
+L 446.1984 204.94975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 602.4384 188.97225 
+L 708.6816 188.97225 
+L 708.6816 204.94975 
+L 602.4384 204.94975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 758.6784 188.97225 
+L 864.9216 188.97225 
+L 864.9216 204.94975 
+L 758.6784 204.94975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 133.7184 220.92725 
+L 239.9616 220.92725 
+L 239.9616 236.90475 
+L 133.7184 236.90475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 289.9584 220.92725 
+L 396.2016 220.92725 
+L 396.2016 236.90475 
+L 289.9584 236.90475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 446.1984 220.92725 
+L 552.4416 220.92725 
+L 552.4416 236.90475 
+L 446.1984 236.90475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 602.4384 220.92725 
+L 708.6816 220.92725 
+L 708.6816 236.90475 
+L 602.4384 236.90475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 758.6784 220.92725 
+L 864.9216 220.92725 
+L 864.9216 236.90475 
+L 758.6784 236.90475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 133.7184 252.88225 
+L 239.9616 252.88225 
+L 239.9616 268.85975 
+L 133.7184 268.85975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 289.9584 252.88225 
+L 396.2016 252.88225 
+L 396.2016 268.85975 
+L 289.9584 268.85975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 446.1984 252.88225 
+L 552.4416 252.88225 
+L 552.4416 268.85975 
+L 446.1984 268.85975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 602.4384 252.88225 
+L 708.6816 252.88225 
+L 708.6816 268.85975 
+L 602.4384 268.85975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_37">
+    <path d="M 758.6784 252.88225 
+L 864.9216 252.88225 
+L 864.9216 268.85975 
+L 758.6784 268.85975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_38">
+    <path d="M 133.7184 284.83725 
+L 239.9616 284.83725 
+L 239.9616 300.81475 
+L 133.7184 300.81475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_39">
+    <path d="M 289.9584 284.83725 
+L 396.2016 284.83725 
+L 396.2016 300.81475 
+L 289.9584 300.81475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_40">
+    <path d="M 446.1984 284.83725 
+L 552.4416 284.83725 
+L 552.4416 300.81475 
+L 446.1984 300.81475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_41">
+    <path d="M 602.4384 284.83725 
+L 708.6816 284.83725 
+L 708.6816 300.81475 
+L 602.4384 300.81475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_42">
+    <path d="M 758.6784 284.83725 
+L 864.9216 284.83725 
+L 864.9216 300.81475 
+L 758.6784 300.81475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_43">
+    <path d="M 133.7184 316.79225 
+L 239.9616 316.79225 
+L 239.9616 332.76975 
+L 133.7184 332.76975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_44">
+    <path d="M 289.9584 316.79225 
+L 396.2016 316.79225 
+L 396.2016 332.76975 
+L 289.9584 332.76975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_45">
+    <path d="M 446.1984 316.79225 
+L 552.4416 316.79225 
+L 552.4416 332.76975 
+L 446.1984 332.76975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_46">
+    <path d="M 602.4384 316.79225 
+L 708.6816 316.79225 
+L 708.6816 332.76975 
+L 602.4384 332.76975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_47">
+    <path d="M 758.6784 316.79225 
+L 864.9216 316.79225 
+L 864.9216 332.76975 
+L 758.6784 332.76975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_48">
+    <path d="M 133.7184 348.74725 
+L 239.9616 348.74725 
+L 239.9616 364.72475 
+L 133.7184 364.72475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_49">
+    <path d="M 289.9584 348.74725 
+L 396.2016 348.74725 
+L 396.2016 364.72475 
+L 289.9584 364.72475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_50">
+    <path d="M 446.1984 348.74725 
+L 552.4416 348.74725 
+L 552.4416 364.72475 
+L 446.1984 364.72475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_51">
+    <path d="M 602.4384 348.74725 
+L 708.6816 348.74725 
+L 708.6816 364.72475 
+L 602.4384 364.72475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_52">
+    <path d="M 758.6784 348.74725 
+L 864.9216 348.74725 
+L 864.9216 364.72475 
+L 758.6784 364.72475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_53">
+    <path d="M 133.7184 380.70225 
+L 239.9616 380.70225 
+L 239.9616 396.67975 
+L 133.7184 396.67975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_54">
+    <path d="M 289.9584 380.70225 
+L 396.2016 380.70225 
+L 396.2016 396.67975 
+L 289.9584 396.67975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_55">
+    <path d="M 446.1984 380.70225 
+L 552.4416 380.70225 
+L 552.4416 396.67975 
+L 446.1984 396.67975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_56">
+    <path d="M 602.4384 380.70225 
+L 708.6816 380.70225 
+L 708.6816 396.67975 
+L 602.4384 396.67975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_57">
+    <path d="M 758.6784 380.70225 
+L 864.9216 380.70225 
+L 864.9216 396.67975 
+L 758.6784 396.67975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_58">
+    <path d="M 133.7184 412.65725 
+L 239.9616 412.65725 
+L 239.9616 428.63475 
+L 133.7184 428.63475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_59">
+    <path d="M 289.9584 412.65725 
+L 396.2016 412.65725 
+L 396.2016 428.63475 
+L 289.9584 428.63475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_60">
+    <path d="M 446.1984 412.65725 
+L 552.4416 412.65725 
+L 552.4416 428.63475 
+L 446.1984 428.63475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_61">
+    <path d="M 602.4384 412.65725 
+L 708.6816 412.65725 
+L 708.6816 428.63475 
+L 602.4384 428.63475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_62">
+    <path d="M 758.6784 412.65725 
+L 864.9216 412.65725 
+L 864.9216 428.63475 
+L 758.6784 428.63475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_63">
+    <path d="M 133.7184 444.61225 
+L 239.9616 444.61225 
+L 239.9616 460.58975 
+L 133.7184 460.58975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_64">
+    <path d="M 289.9584 444.61225 
+L 396.2016 444.61225 
+L 396.2016 460.58975 
+L 289.9584 460.58975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_65">
+    <path d="M 446.1984 444.61225 
+L 552.4416 444.61225 
+L 552.4416 460.58975 
+L 446.1984 460.58975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_66">
+    <path d="M 602.4384 444.61225 
+L 708.6816 444.61225 
+L 708.6816 460.58975 
+L 602.4384 460.58975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_67">
+    <path d="M 758.6784 444.61225 
+L 864.9216 444.61225 
+L 864.9216 460.58975 
+L 758.6784 460.58975 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_68">
+    <path d="M 133.7184 476.56725 
+L 239.9616 476.56725 
+L 239.9616 492.54475 
+L 133.7184 492.54475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_69">
+    <path d="M 289.9584 476.56725 
+L 396.2016 476.56725 
+L 396.2016 492.54475 
+L 289.9584 492.54475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_70">
+    <path d="M 446.1984 476.56725 
+L 552.4416 476.56725 
+L 552.4416 492.54475 
+L 446.1984 492.54475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_71">
+    <path d="M 602.4384 476.56725 
+L 708.6816 476.56725 
+L 708.6816 492.54475 
+L 602.4384 492.54475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #eaf2f9; stroke: #2473b6; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_72">
+    <path d="M 758.6784 476.56725 
+L 864.9216 476.56725 
+L 864.9216 492.54475 
+L 758.6784 492.54475 
+z
+" clip-path="url(#p637c59f9ab)" style="fill: #ffffff; stroke: #eef1f4; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 9px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #65758b" x="186.84" y="521.272156" transform="rotate(-0 186.84 521.272156)">机理实验</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 9px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #65758b" x="343.08" y="521.237" transform="rotate(-0 343.08 521.237)">模型/方法</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 9px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #65758b" x="499.32" y="521.237" transform="rotate(-0 499.32 521.237)">器件/集成</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 9px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #65758b" x="655.56" y="521.237" transform="rotate(-0 655.56 521.237)">工艺/材料</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 9px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #65758b" x="811.8" y="521.201844" transform="rotate(-0 811.8 521.201844)">系统/测试</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 8.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: end; fill: #65758b" x="101.72" y="72.392831" transform="rotate(-0 101.72 72.392831)">ITP SB RAS / Lab 1.3</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 8.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: end; fill: #65758b" x="101.72" y="104.347831" transform="rotate(-0 101.72 104.347831)">ITP SB RAS / Lab 6.6</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 8.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: end; fill: #65758b" x="101.72" y="136.302831" transform="rotate(-0 101.72 136.302831)">MPEI / N.S. Ivanov</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="font-size: 8.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: end; fill: #65758b" x="101.72" y="168.475727" transform="rotate(-0 101.72 168.475727)">ICM 数学建模线</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_10"/>
+     <g id="text_10">
+      <text style="font-size: 8.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: end; fill: #65758b" x="101.72" y="200.430727" transform="rotate(-0 101.72 200.430727)">ICM 电子热管理线</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_11"/>
+     <g id="text_11">
+      <text style="font-size: 8.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: end; fill: #65758b" x="101.72" y="232.167831" transform="rotate(-0 101.72 232.167831)">ITP-Ural LHP</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_12"/>
+     <g id="text_12">
+      <text style="font-size: 8.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: end; fill: #65758b" x="101.72" y="264.324125" transform="rotate(-0 101.72 264.324125)">NovSU 电渗泵</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_13"/>
+     <g id="text_13">
+      <text style="font-size: 8.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: end; fill: #65758b" x="101.72" y="296.279125" transform="rotate(-0 101.72 296.279125)">TPU 表面工艺</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_14"/>
+     <g id="text_14">
+      <text style="font-size: 8.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: end; fill: #65758b" x="101.72" y="328.234125" transform="rotate(-0 101.72 328.234125)">TSU PCM/局部通道</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_15"/>
+     <g id="text_15">
+      <text style="font-size: 8.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: end; fill: #65758b" x="101.72" y="359.987831" transform="rotate(-0 101.72 359.987831)">TsAGI / PNRPU</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_16"/>
+     <g id="text_16">
+      <text style="font-size: 8.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: end; fill: #65758b" x="101.72" y="392.127523" transform="rotate(-0 101.72 392.127523)">UUST 微通道</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_17"/>
+     <g id="text_17">
+      <text style="font-size: 8.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: end; fill: #65758b" x="101.72" y="424.082523" transform="rotate(-0 101.72 424.082523)">ITMO 毛细冷却</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_18"/>
+     <g id="text_18">
+      <text style="font-size: 8.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: end; fill: #65758b" x="101.72" y="456.070727" transform="rotate(-0 101.72 456.070727)">BMSTU 多孔铜芯</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_19"/>
+     <g id="text_19">
+      <text style="font-size: 8.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: end; fill: #65758b" x="101.72" y="488.009125" transform="rotate(-0 101.72 488.009125)">MISIS 热电/磁制冷</text>
+     </g>
+    </g>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="186.84" y="72.552865" transform="rotate(-0 186.84 72.552865)">●</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="811.8" y="72.552865" transform="rotate(-0 811.8 72.552865)">●</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="186.84" y="104.507865" transform="rotate(-0 186.84 104.507865)">●</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="811.8" y="104.507865" transform="rotate(-0 811.8 104.507865)">●</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="186.84" y="136.462865" transform="rotate(-0 186.84 136.462865)">●</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="343.08" y="136.462865" transform="rotate(-0 343.08 136.462865)">●</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="499.32" y="136.462865" transform="rotate(-0 499.32 136.462865)">●</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="655.56" y="136.462865" transform="rotate(-0 655.56 136.462865)">●</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="811.8" y="136.462865" transform="rotate(-0 811.8 136.462865)">●</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="343.08" y="168.417865" transform="rotate(-0 343.08 168.417865)">●</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="811.8" y="168.417865" transform="rotate(-0 811.8 168.417865)">●</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="343.08" y="200.372865" transform="rotate(-0 343.08 200.372865)">●</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="499.32" y="200.372865" transform="rotate(-0 499.32 200.372865)">●</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="811.8" y="200.372865" transform="rotate(-0 811.8 200.372865)">●</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="343.08" y="232.327865" transform="rotate(-0 343.08 232.327865)">●</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="499.32" y="232.327865" transform="rotate(-0 499.32 232.327865)">●</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="811.8" y="232.327865" transform="rotate(-0 811.8 232.327865)">●</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="186.84" y="264.282865" transform="rotate(-0 186.84 264.282865)">●</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="499.32" y="264.282865" transform="rotate(-0 499.32 264.282865)">●</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="811.8" y="264.282865" transform="rotate(-0 811.8 264.282865)">●</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="186.84" y="296.237865" transform="rotate(-0 186.84 296.237865)">●</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="655.56" y="296.237865" transform="rotate(-0 655.56 296.237865)">●</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="811.8" y="296.237865" transform="rotate(-0 811.8 296.237865)">●</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="343.08" y="328.192865" transform="rotate(-0 343.08 328.192865)">●</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="811.8" y="328.192865" transform="rotate(-0 811.8 328.192865)">●</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="186.84" y="360.147865" transform="rotate(-0 186.84 360.147865)">●</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="811.8" y="360.147865" transform="rotate(-0 811.8 360.147865)">●</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="186.84" y="392.102865" transform="rotate(-0 186.84 392.102865)">●</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="499.32" y="392.102865" transform="rotate(-0 499.32 392.102865)">●</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="655.56" y="392.102865" transform="rotate(-0 655.56 392.102865)">●</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="811.8" y="392.102865" transform="rotate(-0 811.8 392.102865)">●</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="186.84" y="424.057865" transform="rotate(-0 186.84 424.057865)">●</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="811.8" y="424.057865" transform="rotate(-0 811.8 424.057865)">●</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="186.84" y="456.012865" transform="rotate(-0 186.84 456.012865)">●</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="343.08" y="456.012865" transform="rotate(-0 343.08 456.012865)">●</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="655.56" y="456.012865" transform="rotate(-0 655.56 456.012865)">●</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="811.8" y="456.012865" transform="rotate(-0 811.8 456.012865)">●</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="343.08" y="487.967865" transform="rotate(-0 343.08 487.967865)">●</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #174478" x="655.56" y="487.967865" transform="rotate(-0 655.56 487.967865)">●</text>
+   </g>
+   <g id="text_59">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'WenQuanYi Micro Hei'; text-anchor: start; fill: #102c55" x="108.72" y="26.7725" transform="rotate(-0 108.72 26.7725)">俄罗斯相关团队的公开能力覆盖图</text>
+   </g>
+  </g>
+  <g id="text_60">
+   <text style="font-size: 8.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: start; fill: #65758b" x="12.96" y="557.7205" transform="rotate(-0 12.96 557.7205)">● 表示项目来源支持该类能力存在；不代表能力强度、当前团队规模、设备先进程度或手机迁移成熟度。</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p637c59f9ab">
+   <rect x="108.72" y="46.7725" width="781.2" height="460.152"/>
+  </clipPath>
+ </defs>
+</svg>
