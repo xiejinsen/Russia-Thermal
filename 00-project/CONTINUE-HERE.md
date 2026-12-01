@@ -1,4 +1,4 @@
-# 当前接续入口（2026-12-01）｜WP4组合价值与反证审计完成
+# 当前接续入口（2026-12-01）｜S6最终研究报告内容审计完成
 
 优先阅读：
 1. [S5 WP2 手机热管理公开基线归一化矩阵 v0.1](../analysis/audits/s5-phone-baseline-normalization-matrix-2026-12-01.md)
@@ -19,7 +19,7 @@ WP2公开证据阶段已关闭：[S5 WP2 public-evidence closure audit v0.1](../
 
 WP3 P1已完成：[P1 capability-to-decision audit v0.1](../analysis/audits/s5-wp3-p1-capability-to-decision-audit-2026-12-01.md)。目前P1唯一可能改变的是验证方案：是否增加机制分辨的重复突发/恢复测试及持续空间失效端点；尚不能据此改变手机硬件、吸液芯/充液率/几何、传感器或固件策略。其增量价值仍未测量，保持P1_KEEP_NARROW / NO_PORTFOLIO_PROMOTION。
 
-WP3 P2已完成：[P2 MPEI capability-to-decision audit v0.1](../analysis/audits/s5-wp3-p2-capability-to-decision-audit-2026-12-01.md)。目前MPEI 42个月R410A热虹吸实验仅支持运行后的毛细吸液变化，未证明时间序列前兆、预测提前量、独立重复性或手机迁移。唯一可能改变的是手机UTVC可靠性验证中是否增加非氧化毛细状态测量/长期老化角点。中国氧化失效机理、oxygen-footprint寿命预测、氧化QA及移动级加速老化是必须对照的替代路线。P2维持RESERVE，数据请求和物理POC继续DEFERRED。
+WP3 P2已完成：[P2 MPEI capability-to-decision audit v0.1](../analysis/audits/s5-wp3-p2-capability-to-decision-audit-2026-12-01.md)。目前MPEI 42个月R410A热虹吸实验有按月汇总的积分热阻记录，但毛细吸液状态主要为运行后评估；未证明毛细状态时间序列前兆、预测提前量、独立重复性或手机迁移。唯一可能改变的是手机UTVC可靠性验证中是否增加非氧化毛细状态测量/长期老化角点。中国氧化失效机理、oxygen-footprint寿命预测、氧化QA及移动级加速老化是必须对照的替代路线。P2维持RESERVE，数据请求和物理POC继续DEFERRED。
 
 WP3 TPU已完成：[TPU decision audit](../analysis/audits/s5-wp3-tpu-capability-to-decision-audit-2026-12-01.md)。维持HOLD，未证明密封兼容性、同条件工艺增量或量产收益。
 
@@ -29,7 +29,7 @@ WP3 剩余四方向已完成：[WP3 remaining four directions audit](../analysis
 
 WP4已完成：[WP4 cross-portfolio audit](../analysis/audits/s5-wp4-cross-portfolio-value-and-kill-audit-2026-12-01.md)。结论：俄罗斯应作为选择性科研补充，而非并行手机散热产品研发体系。P1仅为唯一有条件的可行性候选，尚未测量增量价值，且未授权外联；P2为数据条件储备；ICM/Lab6.6为储备；LHP/NovSU、气动声学为观察；TPU、有序吸液芯为HOLD。没有方向具备仅凭公开证据启动手机硬件PoC的依据。
 
-S6文档版报告v1.0已形成：[俄罗斯热管理技术与科研能力综合研究报告](../reports/russia-thermal-final-research-report-2026-12-01.md)。下一步：审阅技术事实与来源引用，生成DOCX并运行链接/仓库检查；随后再决定是否需要面向外部发布的精修版本。
+S6文档版报告v1.1已完成内容审计与实质性修订：[俄罗斯热管理技术与科研能力综合研究报告](../reports/russia-thermal-final-research-report-2026-12-01.md)；[本轮审计记录](../analysis/audits/s6-final-report-content-audit-2026-12-01.md)。下一步：以v1.1为内容基线生成正式DOCX，完成排版、目录、链接和仓库检查；如需对外发布，再单独做逐条引用/页码审计。
 
 ---
 
