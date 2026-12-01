@@ -3,7 +3,7 @@
 authority: AUTHORITATIVE_V2_1_MAIN
 research_mode: PHASE1_PUBLIC_EVIDENCE_RESEARCH
 current_phase: S5_WP4_CROSS_PORTFOLIO_AUDIT_COMPLETE
-next_action: Begin S6 final research report: consolidate WP1-WP4, refresh evidence/source traceability, reconcile leadership brief, then run repository and generated-view audits before declaring closeout.
+next_action: Review final report v1.0 for technical/source accuracy; generate DOCX; run link/reference and CI checks; then decide whether a separate publication-ready revision is needed.
 
 - [S5 WP2 phone baseline normalization matrix v0.1](../analysis/audits/s5-phone-baseline-normalization-matrix-2026-12-01.md): source-level first pass completed for (A) sustained hotspot / UTVC, (B) burst-dryout-rewet-recovery, and (C) multi-source LHP. Numeric claims remain attached to their own apparatus; no cross-device leaderboard created.
 - Main normalization findings: China has the most phone-proximate public UTVC/device-stack evidence (0.31/0.41 mm micromembrane UTVC, 0.39/0.4 mm sealed UTVC and smartphone-display stack); global internal T/P instrumentation plus saturation-aware transient models already provide strong dryout/rewet ground truth and prediction baselines; China dual/multi-evaporator LHP work refutes broad Russian uniqueness in operating-limit physics but remains laptop/bench scale.
