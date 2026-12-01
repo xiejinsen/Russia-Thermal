@@ -192,7 +192,7 @@
 项目恢复的公开证据已经覆盖封装器件、吸液芯结构和代表性手机堆叠，不能再把“超薄毛细芯结构”或“图案化润湿性”作为俄罗斯独有的技术空白。
 
 - **0.39 mm复合吸液芯UTVC：** 中国研究制备了82 × 58 × 0.39 mm密封器件，采用两层铜网与多层螺旋编织网（SWM）；3层SWM结构报告最高极限传输功率26 W，在30%充液率和3层SWM条件下报告ETC 3837 W/(m·K)。这是器件级公开结果，不等于手机结温收益。[PAPER-CN-UTVC-GEOM-001](../01-evidence/papers/PAPER-CN-UTVC-GEOM-001/README.md)，[DOI](https://doi.org/10.3390/mi15050627)。
-- **0.4 mm复合/润湿图案UTVC：** 五种SWM结构被集成进约0.4 mm密封UTVC，比较普通、润湿性图案化和复合吸液芯；论文报告最大热流密度3.58 W/cm²，并指出SWM-WP与SWM-SM结构可降低特定测试下的等效热阻。该论文DOI含2025，但出版商记录为2026年1月刊期。[PAPER-CN-UTVC-WP-001](../01-evidence/papers/PAPER-CN-UTVC-WP-001/README.md)，[DOI](https://doi.org/10.1016/j.ijheatfluidflow.2025.110148)。
+- **0.4 mm复合/润湿图案UTVC：** 五种SWM结构被集成进约0.4 mm密封UTVC，比较普通、润湿性图案化和复合吸液芯。当前可访问的出版商文本未提供足以安全引用的完整分支性能表，因此本报告不列出单一Qmax或热阻数字；但其在密封0.4 mm器件内实现润湿性图案化这一事实已经足以构成TPU的概念级对照。该论文DOI含2025，但出版商记录为2026年1月刊期。[PAPER-CN-UTVC-WP-001](../01-evidence/papers/PAPER-CN-UTVC-WP-001/README.md)，[DOI](https://doi.org/10.1016/j.ijheatfluidflow.2025.110148)。
 - **0.31/0.41 mm微膜UTVC：** 2026年研究将仿生微膜与微通道/网状吸液芯组合为准封闭毛细结构；0.31 mm和0.41 mm器件在逆重力条件下报告7 W/cm²运行，最大扩散温差分别低于1.2°C和0.9°C。另一个独立的1 × 1 cm²毛细蒸发小样测试报告CHF由7提高至13 W/cm²。必须把小样CHF与密封UTVC器件结果分开，不可将13 W/cm²写成该手机尺寸器件的性能。[PAPER-CN-UTVC-MICROMEMBRANE-2026-001](../01-evidence/papers/PAPER-CN-UTVC-MICROMEMBRANE-2026-001/README.md)，[DOI](https://doi.org/10.1016/j.applthermaleng.2026.133601)。
 - **手机显示堆叠对照：** 2026年SEMI-THERM研究用激光加热器和红外测温，在智能手机显示堆叠上比较UTVC与石墨，并测试稳态/瞬态加热；出版商摘要报告该测试堆叠中UTVC的结温低于石墨，UTVC叠加两层石墨又进一步改善。它是代表性手机堆叠证据，不是完整手机原生SoC/PMIC/RF负载，也没有在摘要中披露全部层厚、接触压力、热源尺寸和误差矩阵。[PAPER-GLOBAL-SMARTPHONE-UTVC-DISPLAY-2026-001](../01-evidence/papers/PAPER-GLOBAL-SMARTPHONE-UTVC-DISPLAY-2026-001/README.md)，[DOI](https://doi.org/10.23919/SEMI-THERM71268.2026.11573026)。
 
@@ -331,7 +331,7 @@ NovSU电渗泵已列入LHP/主动毛细WATCH，不与ITP-Ural被误合并成一�
 
 ### 已有直接证据
 
-核心论文为Surtaev、Malakhov、Perminov、Polovnikov与Pavlenko发表于2026年2月的研究，使用HFE-7100和Novec 649介电液体，结合高速红外热像与LED反射光学成像，利用CNN模型定量分析干斑密度、接触线长度和面积分布，观察到CHF附近干斑面积呈双峰分布，指向不可逆干斑形成前的大尺度、长寿命干燥区域；论文还测量不可逆干斑传播速率并与物理模型比较。[PAPER-RU-DRY-001](../01-evidence/papers/PAPER-RU-DRY-001/README.md)，[DOI](https://doi.org/10.1016/j.ijheatmasstransfer.2025.127855)。
+核心论文为Surtaev、Malakhov、Perminov、Polovnikov与Pavlenko发表于2026年2月的研究，使用HFE-7100和Novec 649介电液体，结合高速红外热像与LED反射光学成像，利用机器学习辅助分割定量分析干斑统计与面积分布，观察到CHF附近干斑面积呈双峰分布，指向不可逆干斑形成前的大尺度、长寿命干燥区域；论文还测量不可逆干斑传播速率并与物理模型比较。[PAPER-RU-DRY-001](../01-evidence/papers/PAPER-RU-DRY-001/README.md)，[DOI](https://doi.org/10.1016/j.ijheatmasstransfer.2025.127855)。
 
 P1并非孤立的一篇论文：2024年薄层介电液体研究讨论液层高度对沸腾危机模式的影响；2025年毛细多孔涂层研究报告二维表面拓扑相关的定向干燥前沿传播。[PAPER-RU-DRY-002](../01-evidence/papers/PAPER-RU-DRY-002/README.md)、[PAPER-RU-DRY-003](../01-evidence/papers/PAPER-RU-DRY-003/README.md)。这条研究谱系支持“机理诊断能力”判断，但仍属于开放液层/介电工质实验，不是密封亚毫米铜水手机VC。
 
