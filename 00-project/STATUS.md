@@ -1,5 +1,7 @@
 # CURRENT UPDATE — 2026-12-01 S4 Russia-China capability comparison
 
+- Generated evidence index and ID registry were refreshed successfully by [Refresh canonical generated views](https://github.com/xiejinsen/Russia-Thermal/actions/runs/46602704127); resulting generated-view HEAD: ce8bed8e19bc9e5150456a191e60f4951ad97460. Repository Health on the pre-refresh commit failed because those generated views were stale; post-refresh validation is being triggered.
+
 - [S4 report](../analysis/audits/s4-russia-china-capability-comparison-2026-12-01.md) complete: eight capability dimensions × eight current directions; direct China/device/global comparator and internal ownership boundaries.
 - China has more direct public evidence in compact/mobile device design, manufacturing and system integration. Russia's potential complementarity remains narrow: ITP Lab1.3 crisis/dry-spot diagnostics, MPEI long-duration surface-state observation, and ICM exact/stability methods. National superiority is not established.
 - New evidence: MPEI 2026 ordered porous wick paper; WUT 2024 inverse-opal wick and 2026-12-01 ordered copper-fiber wick paper. New source records and deep reads added; CLM-WICK-001/002 updated. MPEI paper has printed geometry/porosity/wetting consistency questions requiring clarification; WUT 2026 enlarged-sample validation is not dynamically similar micro-scale proof.
