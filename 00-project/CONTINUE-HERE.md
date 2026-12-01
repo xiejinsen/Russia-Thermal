@@ -15,7 +15,9 @@
 
 新增：[P1 Lab-truth→Phone-observable桥接与可证伪合同 v0.1](../analysis/audits/s5-p1-lab-truth-phone-observability-bridge-2026-12-01.md)。已定义L0实验室真值、L1物理状态模型、L2手机可观测输入，M0–M3基线、同步数据合同、标签本体、按样本/批次留出验证及降级条件。它是验证设计，不是已验证结果；信息增益仍NOT MEASURED。既有2026-10-08 P1公开数据stop gate继续有效：公开渠道未核实可独立复用的同步run-level数据及强基线对照，不重复同一轮宽泛搜索。
 
-下一步：进入WP2 closure audit，只补充会改变DIRECT/APPROXIMATE/NON-COMPARABLE判定的字段；若公开全文无法支持同条件比较，明确关闭为NON-COMPARABLE/NOT MEASURABLE，不再无限扩展文献。WP2关闭后再进入WP3，逐项检查俄罗斯能力是否改变手机设计/验证决策。不要扩大高校清单，不联系研究者。
+WP2公开证据阶段已关闭：[S5 WP2 public-evidence closure audit v0.1](../analysis/audits/s5-wp2-public-evidence-closure-audit-2026-12-01.md)。当前资料足以建立机制/器件基线，但无法形成跨UTVC、dryout rig和LHP的同条件定量排名；未知字段保持UNKNOWN，不做归一化猜测。P1仍KEEP_NARROW / INFORMATION_GAIN_NOT_MEASURED，既有公开数据stop gate有效。
+
+下一步进入WP3 capability-to-decision audit：从P1开始，明确它可能改变哪一个手机设计/验证决策、最强替代路线是什么、最低证据门槛是什么、何时应kill/downgrade。随后才审视其他保留方向。不要扩大高校清单，不联系研究者。
 
 ---
 
