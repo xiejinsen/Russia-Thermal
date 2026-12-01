@@ -5,7 +5,7 @@ DO NOT EDIT - GENERATED FROM CANONICAL OBJECTS
 - authority: AUTHORITATIVE_V2_1_MAIN
 - mode: PHASE1_PUBLIC_EVIDENCE_RESEARCH
 - phase: S5_WP4_CROSS_PORTFOLIO_AUDIT_COMPLETE
-- next: Begin S6 final research report: consolidate WP1-WP4, refresh evidence/source traceability, reconcile leadership brief, then run repository and generated-view audits before declaring closeout.
+- next: Review final report v1.0 for technical/source accuracy; generate DOCX; run link/reference and CI checks; then decide whether a separate publication-ready revision is needed.
 
 ## Directions
 
