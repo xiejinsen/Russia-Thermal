@@ -6,6 +6,8 @@ on:
     paths:
       - 'web/**'
       - '00-project/**'
+      - 'reports/**'
+      - 'analysis/audits/s6-final-report-content-audit-2026-12-01.md'
       - 'analysis/audits/research-closeout-wp3-q01-q10-final-matrix-2026-10-09.md'
       - '01-evidence/**'
       - '02-claims/**'
