@@ -4,8 +4,8 @@ DO NOT EDIT - GENERATED FROM CANONICAL OBJECTS
 
 - authority: AUTHORITATIVE_V2_1_MAIN
 - mode: PHASE1_PUBLIC_EVIDENCE_RESEARCH
-- phase: S5_WP3_P1_P2_TPU_MODELING_DECISION_AUDITS_COMPLETE
-- next: Continue WP3 with ITP-Ural LHP / NovSU active-capillary decision audit; then ordered wick, extreme film and aeroacoustic coverage before WP3 closure.
+- phase: S5_WP3_DESK_DECISION_AUDIT_COMPLETE
+- next: Start WP4 cross-portfolio counterfactual value and kill audit; compare overlap, resource burden, evidence gaps and internal alternatives before S6.
 
 ## Directions
 
