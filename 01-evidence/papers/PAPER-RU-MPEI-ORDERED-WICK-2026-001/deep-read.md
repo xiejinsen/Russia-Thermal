@@ -1,7 +1,7 @@
 # PAPER-RU-MPEI-ORDERED-WICK-2026-001 — Deep Read
 
 paper_id: PAPER-RU-MPEI-ORDERED-WICK-2026-001
-deep_read_level: TIER_A_PUBLIC_FULLTEXT_SCREEN
+deep_read_level: TIER_A
 review_status: PRIMARY_PDF_READ / EQUATION_AND_GEOMETRY_REPRODUCIBILITY_FLAGS
 reviewed_at: 2026-12-01
 why_it_matters: This is a current MPEI paper directly relevant to the existing ordered-wick capability and HOLD direction; it must be compared against the same-date Chinese ordered copper-fiber wick paper.
@@ -44,6 +44,29 @@ The paper strengthens the existence of MPEI's modeling activity, but the direct 
 
 ## Q10 — Next action
 No collaboration reopening. Reopen only after authors clarify geometry/overlap, pore-volume calculation and wetting assumptions, and a reproducible model or prototype result demonstrates a nonredundant frontier against the Chinese comparator and OEM prior art.
+
+## Evidence boundary
+
+### Source facts
+
+- The paper is by three MPEI-affiliated authors and concerns a CAD-parameterized ordered porous wick for spacecraft heat pipes.
+- It reports analytical/Darcy calculations, water at 50°C, H=0.1–1.4 mm, porosity approximately 0.63, Re approximately 89, and modeled maximum pipe length 4.6–640 mm.
+- The paper states prototype experimental validation remains future work.
+- The printed cell geometry lists six main cylindrical channels, ten connector channels and eight spherical cavities; the printed wetting assumptions include cosθ=1 and later cosθ=0.0071.
+
+### Analyst inference
+
+- This source confirms an active MPEI ordered-wick analytical modeling line, not a validated device capability.
+- Literal reading of the printed geometry/volume equations does not permit independent reproduction of the reported porosity without overlap correction or clarification.
+- The MPEI model currently has a weaker validation chain than the Chinese ordered copper-fiber comparator.
+
+### Unknown / request
+
+- Author clarification of pore/solid volume definitions and overlapping-channel geometry.
+- Reproducible derivation of permeability and hydraulic diameter, including empirical constants.
+- Reconciliation of ideal wetting and later contact-angle assumptions.
+- Prototype capillary-rise and heat-pipe measurements under relevant fluid, orientation and geometry.
+- Any sealed sub-0.5 mm electronics device result.
 
 ## 10Q footer
 Evidence maturity: STRUCTURAL_SIGNAL
