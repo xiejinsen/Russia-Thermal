@@ -1,9 +1,9 @@
-# CURRENT UPDATE — 2026-12-01 S6 final report content audit complete
+# CURRENT UPDATE — 2026-12-01 S7 DOCX and figure asset build complete
 
 authority: AUTHORITATIVE_V2_1_MAIN
 research_mode: PHASE1_PUBLIC_EVIDENCE_RESEARCH
-current_phase: S6_REPORT_CONTENT_AUDIT_COMPLETE
-next_action: Generate formal DOCX from audited report v1.1; validate headings, tables, fonts, hyperlinks and TOC; then decide whether a separate publication-ready revision is needed.
+current_phase: S7_DOCX_AND_FIGURE_BANK_COMPLETE
+next_action: User review of the generated DOCX and figure asset bank; after acceptance, reuse the SVG/CSV/source assets for the leadership PPT.
 
 - [S5 WP2 phone baseline normalization matrix v0.1](../analysis/audits/s5-phone-baseline-normalization-matrix-2026-12-01.md): source-level first pass completed for (A) sustained hotspot / UTVC, (B) burst-dryout-rewet-recovery, and (C) multi-source LHP. Numeric claims remain attached to their own apparatus; no cross-device leaderboard created.
 - Main normalization findings: China has the most phone-proximate public UTVC/device-stack evidence (0.31/0.41 mm micromembrane UTVC, 0.39/0.4 mm sealed UTVC and smartphone-display stack); global internal T/P instrumentation plus saturation-aware transient models already provide strong dryout/rewet ground truth and prediction baselines; China dual/multi-evaporator LHP work refutes broad Russian uniqueness in operating-limit physics but remains laptop/bench scale.
@@ -16,6 +16,7 @@ next_action: Generate formal DOCX from audited report v1.1; validate headings, t
 - [WP3 remaining four directions audit](../analysis/audits/s5-wp3-remaining-directions-decision-audit-2026-12-01.md): LHP WATCH, ordered wick HOLD, extreme film RESERVE, aeroacoustics WATCH unchanged. All eight canonical directions covered; empirical transfer and incremental-value gates remain open.
 - [WP4 cross-portfolio audit](../analysis/audits/s5-wp4-cross-portfolio-value-and-kill-audit-2026-12-01.md): portfolio remains selective scientific complement, not parallel product-development programme. P1 is conditional lead feasibility thesis only; no external contact authorized. P2 data-dependent reserve; ICM/Lab 6.6 reserves; LHP/NovSU and aeroacoustics watches; TPU/ordered wick holds. No funded phone hardware PoC justified.
 - S6 report v1.1 content audit is complete: DOI corrected, P1/P2 source-level interpretation tightened, patent boundaries and supporting actors added, and the evidence-corpus coverage stated. No portfolio transition.
+- S7 DOCX and figure bank are complete: [formal Word report](../reports/russia-thermal-final-research-report-2026-12-01-v1.1.docx), [13-figure SVG/PNG asset bundle](../reports/russia-thermal-report-figure-assets-v1.1.zip), [figure register and previews](../reports/figures/russia-thermal-v1.1/README.md), [S7 build audit](../analysis/audits/s7-final-report-docx-and-figure-asset-build-2026-12-01.md). DOCX embeds 13 high-resolution figures; the asset bundle contains 13 SVG and 13 PNG sources. CI structural validation passed. Word TOC must be updated on first open.
 - Next: generate and inspect the formal DOCX from v1.1; then decide whether a separate external-publication review is required.
 - [P1 lab-truth to phone-observable bridge & falsification contract v0.1](../analysis/audits/s5-p1-lab-truth-phone-observability-bridge-2026-12-01.md): model ladder M0–M3, L0/L1/L2 information boundary, synchronized data contract, label ontology, specimen-held-out evaluation and explicit downgrade gates. This is a design contract only; information gain remains NOT MEASURED.
 - Existing 2026-10-08 P1 public-data stop gate remains controlling: no independently verified synchronized run-level public dataset / strong-baseline head-to-head evidence was found. Do not repeat the same broad public search without a new decision-changing lead.
