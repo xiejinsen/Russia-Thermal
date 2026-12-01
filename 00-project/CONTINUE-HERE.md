@@ -1,4 +1,4 @@
-# 当前接续入口（2026-12-01）｜S5 WP2公开证据关闭 / WP3 P1决策审计完成
+# 当前接续入口（2026-12-01）｜WP3 P1/P2/TPU 已完成
 
 优先阅读：
 1. [S5 WP2 手机热管理公开基线归一化矩阵 v0.1](../analysis/audits/s5-phone-baseline-normalization-matrix-2026-12-01.md)
@@ -10,7 +10,7 @@
 - WP2第一轮来源级归一化已完成：A持续SoC热点/UTVC；B重复突发/dryout/rewet/recovery；C多热源/多蒸发器LHP。已把不同论文的热流、总功率、热阻、等效热导率、温差和恢复行为分开，不进行跨装置排行榜。
 - 当前证据判断：中国0.31/0.41 mm微膜UTVC、0.39/0.4 mm封装UTVC和手机显示堆叠研究构成最直接的公开器件/手机堆叠基线；全球内部蒸汽温度+压力测量和饱和度瞬态模型已覆盖重要dryout/rewet真值与预测；中国多蒸发器LHP已覆盖多源压降/毛细极限，但仍是笔记本/实验台尺度。
 - P1收窄为“俄罗斯空间危机形态/可逆-不可逆标签是否提供额外信息”，必须超过内部T/P、饱和度模型及稀疏手机遥测基线；不能再以通用dryout识别或吸液芯优化作为差异化主张。P2条件储备、TPU HOLD、MPEI有序芯HOLD、ICM/TSU RESERVE/WATCH、ITP-Ural LHP WATCH均不变。
-- WP2仍未关闭：需要继续从可访问全文提取热源面积/功率、几何、充液率、姿态、冷端边界、测点、样本量和不确定度；完成P1 lab-truth→phone-observable桥接及可证伪比较合同。
+- WP2公开证据比较已关闭，产品迁移与实验验证仍开放。
 - 若公开证据无法建立同条件比较，必须明确标记NON-COMPARABLE/UNKNOWN，不得填造归一化分数。内部产品参数保持UNKNOWN；无实验、外联、数据授权或合作意愿推断。
 
 新增：[P1 Lab-truth→Phone-observable桥接与可证伪合同 v0.1](../analysis/audits/s5-p1-lab-truth-phone-observability-bridge-2026-12-01.md)。已定义L0实验室真值、L1物理状态模型、L2手机可观测输入，M0–M3基线、同步数据合同、标签本体、按样本/批次留出验证及降级条件。它是验证设计，不是已验证结果；信息增益仍NOT MEASURED。既有2026-10-08 P1公开数据stop gate继续有效：公开渠道未核实可独立复用的同步run-level数据及强基线对照，不重复同一轮宽泛搜索。
@@ -21,7 +21,9 @@ WP3 P1已完成：[P1 capability-to-decision audit v0.1](../analysis/audits/s5-w
 
 WP3 P2已完成：[P2 MPEI capability-to-decision audit v0.1](../analysis/audits/s5-wp3-p2-capability-to-decision-audit-2026-12-01.md)。目前MPEI 42个月R410A热虹吸实验仅支持运行后的毛细吸液变化，未证明时间序列前兆、预测提前量、独立重复性或手机迁移。唯一可能改变的是手机UTVC可靠性验证中是否增加非氧化毛细状态测量/长期老化角点。中国氧化失效机理、oxygen-footprint寿命预测、氧化QA及移动级加速老化是必须对照的替代路线。P2维持RESERVE，数据请求和物理POC继续DEFERRED。
 
-下一步进入WP3 TPU表面/工艺能力决策审计：对照中国0.4 mm润湿图案化UTVC，判断是否存在能够改变手机制造或可靠性验证决策的工艺增量。不要重开P1/P2通用文献搜索，不联系研究者。
+WP3 TPU已完成：[TPU decision audit](../analysis/audits/s5-wp3-tpu-capability-to-decision-audit-2026-12-01.md)。维持HOLD，未证明密封兼容性、同条件工艺增量或量产收益。
+
+下一步：ICM/TSU基础建模决策审计，随后LHP及其他储备方向覆盖审计。
 
 ---
 
