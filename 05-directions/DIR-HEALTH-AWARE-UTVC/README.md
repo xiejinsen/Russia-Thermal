@@ -49,3 +49,14 @@ promote back toward STRATEGIC_CANDIDATE only if accessible long-duration data or
 
 Kill / downgrade gate:
 move to WATCH / reference-only if the 42-month evidence is only a terminal R410A/large-groove endpoint, if no precursor signal can be recovered, or if strong domestic chemistry/process metrics explain the relevant degradation equally well.
+
+## WP3 capability-to-decision audit — 2026-12-01
+
+See [S5-WP3 P2 MPEI capability-to-decision audit v0.1](../../analysis/audits/s5-wp3-p2-capability-to-decision-audit-2026-12-01.md).
+
+The only plausible decision is whether to add a non-oxidation capillary-state measurement / calendar-aging corner to phone copper-water UTVC reliability qualification. The current 42-month R410A thermosyphon paper supports a post-operation capillary-state change, but does not establish a time-resolved precursor, prediction lead time, independent repeatability or phone transfer.
+
+China already has copper-water oxidation failure physics, oxygen-footprint life prediction, wick oxidation QA and mobile-scale accelerated-aging evidence. P2 must therefore show a non-oxidation residual beyond these routes.
+
+Current judgement: P2_RESERVE / INCREMENTAL_VALUE_NOT_DEMONSTRATED. EXP-MPEI-DATA-001 and EXP-MPEI-POC-001 remain DEFERRED. No external contact or experiment is authorized.
+
