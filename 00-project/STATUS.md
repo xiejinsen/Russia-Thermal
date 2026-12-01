@@ -1,3 +1,15 @@
+# CURRENT UPDATE — 2026-12-01 S5 WP1 complete / WP2 v0.1 started
+
+- [S5 WP1 phone thermal system problem map](../analysis/audits/s5-phone-thermal-system-problem-map-2026-12-01.md): first-pass heat-source/time-profile/outcome inventory and seven phone scenarios complete.
+- [S5 WP2 phone architecture and constraint matrix v0.1](../analysis/audits/s5-phone-architecture-constraint-matrix-2026-12-01.md): three primary scenarios drafted — sustained localized SoC hotspot; repeated burst/recovery/dryout-rewet; concurrent SoC+PMIC/RF/charging. Package, capillary/vapor, observability, active overhead, surface comfort and reliability gates defined. Normalized baseline population remains in progress.
+- Six new canonical phone-related source records, six bounded 10Q reads and six claims added. Tsinghua thermal claim/capability and P1/LHP baseline references updated. Three context claims assigned BACKGROUND visibility roles; no orphan claims remain.
+- No Russian direction upgraded; no P1/P2/TPU/hold/watch lane change; no experiments, external outreach or internal product values inferred.
+- Q06 remains IN_PROGRESS; Q08 remains IN_PROGRESS. No Russian source rig is phone-qualified.
+- Validation: Repository Health and Web Data Check passed on the current S5 evidence/claim set; canonical generated views refreshed successfully. Web Report deployment was still running at the last check.
+- Next: finish WP2 normalization sheet for the strongest UTVC, transient dryout and multi-source LHP baselines; then map each Russian capability to a measurable control variable and product-observable proxy. Internal product values remain UNKNOWN.
+
+---
+
 # CURRENT UPDATE — 2026-12-01 S5 WP1 phone thermal system map opened
 
 - Canonical Evidence Index, ID Registry and Restart Snapshot were regenerated successfully after S5 ingestion: [Refresh canonical generated views](https://github.com/xiejinsen/Russia-Thermal/actions/runs/46606519446). Generated-view HEAD: `dee09ebce4f8c06cf71835751d39acc7ad1ff2ac`. The initial health check ran against the pre-refresh commit and is not the post-refresh validation; a new validation commit follows.
