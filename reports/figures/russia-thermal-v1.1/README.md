@@ -1,6 +1,6 @@
 # Russia-Thermal v1.1 Figure Asset Bank
 
-13张独立图表/技术示意图；每张均提供高分辨率PNG（Word预览）和SVG矢量源文件（后续PPT拆分/重绘）。
+13张独立图表/技术示意图；每张均提供高分辨率PNG兼容预览和SVG矢量源文件。Office正式使用时优先采用SVG：其全部文本显式指定Microsoft YaHei（微软雅黑）；Word生成器将SVG作为主图层嵌入，PNG仅作旧版Office兼容回退。项目字体硬约束见[OFFICE-FONT-STANDARD.md](../../presentation/OFFICE-FONT-STANDARD.md)。
 所有数字来自报告v1.1及项目审计记录；定性矩阵明确标注为关联/证据映射，不是性能评分。
 
 ## fig-01-evidence-corpus-coverage｜图01｜项目证据库覆盖与深读状态
