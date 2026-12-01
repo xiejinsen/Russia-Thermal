@@ -1,4 +1,4 @@
-# 当前接续入口（2026-12-01）｜S5 WP2 第一轮归一化完成 / WP2 closure audit next
+# 当前接续入口（2026-12-01）｜S5 WP2公开证据关闭 / WP3 P1决策审计完成
 
 优先阅读：
 1. [S5 WP2 手机热管理公开基线归一化矩阵 v0.1](../analysis/audits/s5-phone-baseline-normalization-matrix-2026-12-01.md)
@@ -17,7 +17,9 @@
 
 WP2公开证据阶段已关闭：[S5 WP2 public-evidence closure audit v0.1](../analysis/audits/s5-wp2-public-evidence-closure-audit-2026-12-01.md)。当前资料足以建立机制/器件基线，但无法形成跨UTVC、dryout rig和LHP的同条件定量排名；未知字段保持UNKNOWN，不做归一化猜测。P1仍KEEP_NARROW / INFORMATION_GAIN_NOT_MEASURED，既有公开数据stop gate有效。
 
-下一步进入WP3 capability-to-decision audit：从P1开始，明确它可能改变哪一个手机设计/验证决策、最强替代路线是什么、最低证据门槛是什么、何时应kill/downgrade。随后才审视其他保留方向。不要扩大高校清单，不联系研究者。
+WP3 P1已完成：[P1 capability-to-decision audit v0.1](../analysis/audits/s5-wp3-p1-capability-to-decision-audit-2026-12-01.md)。目前P1唯一可能改变的是验证方案：是否增加机制分辨的重复突发/恢复测试及持续空间失效端点；尚不能据此改变手机硬件、吸液芯/充液率/几何、传感器或固件策略。其增量价值仍未测量，保持P1_KEEP_NARROW / NO_PORTFOLIO_PROMOTION。
+
+下一步进入WP3 P2 MPEI决策审计：判断长期毛细老化能力是否能改变手机寿命/可靠性验证决策，并与现有加速老化、吸液芯耐久性路线比较。不要重新展开P1通用文献搜索，不联系研究者。
 
 ---
 
