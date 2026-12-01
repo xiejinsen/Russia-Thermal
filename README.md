@@ -6,7 +6,8 @@
 - [正式 Word 报告 v1.1](reports/russia-thermal-final-research-report-2026-12-01-v1.1.docx)：完整正文，嵌入13张高分辨率图表。
 - [图表资产包](reports/russia-thermal-report-figure-assets-v1.1.zip)：13张SVG矢量源、13张PNG预览、CSV图表注册表及生成脚本，供后续PPT复用。
 - [图表资产目录与逐图说明](reports/figures/russia-thermal-v1.1/README.md)；[S7构建审计](analysis/audits/s7-final-report-docx-and-figure-asset-build-2026-12-01.md)。
-- 下一步：审阅DOCX分页、长表跨页和目录字段；确认后进入领导汇报PPT制作。
+- **Office字体硬性规范**：[Word/PPT全部使用微软雅黑（Microsoft YaHei）](reports/presentation/OFFICE-FONT-STANDARD.md)，禁止混用或依赖主题默认字体。
+- 下一步：在安装微软雅黑的Word环境检查分页、长表跨页和字体渲染；确认后进入领导汇报PPT制作，并逐个文本对象执行同一字体规范。
 
 ## 历史阶段记录：S5 WP1/WP2（已完成）
 
