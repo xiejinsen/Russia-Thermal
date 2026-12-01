@@ -5,7 +5,7 @@ DO NOT EDIT - GENERATED FROM CANONICAL OBJECTS
 - authority: AUTHORITATIVE_V2_1_MAIN
 - mode: PHASE1_PUBLIC_EVIDENCE_RESEARCH
 - phase: S7_DOCX_AND_FIGURE_BANK_COMPLETE
-- next: User review of generated DOCX and figure bank; after acceptance, reuse SVG/CSV/source assets for leadership PPT.
+- next: User review of the generated DOCX and figure asset bank; after acceptance, reuse the SVG/CSV/source assets for the leadership PPT.
 
 ## Directions
 
