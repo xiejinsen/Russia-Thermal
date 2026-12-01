@@ -33,7 +33,7 @@ S6文档版报告v1.1已完成内容审计与实质性修订：[俄罗斯热管�
 
 ---
 
-# 当前接续入口（2026-12-01）｜S5 WP1完成 / WP2 v0.1已启动
+# 历史接续记录（2026-12-01）｜S5 WP1完成 / WP2 v0.1已启动
 
 先读 [S5 WP2 手机架构与约束矩阵 v0.1](../analysis/audits/s5-phone-architecture-constraint-matrix-2026-12-01.md)，再读 [S5 WP1 手机热管理系统问题地图](../analysis/audits/s5-phone-thermal-system-problem-map-2026-12-01.md) 和 [S4 中俄科研能力比较](../analysis/audits/s4-russia-china-capability-comparison-2026-12-01.md)。
 
