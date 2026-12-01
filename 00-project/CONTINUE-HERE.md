@@ -1,4 +1,15 @@
-# 当前接续入口（2026-12-01）｜S6最终研究报告内容审计完成
+# 当前接续入口（2026-12-01）｜S7正式报告与图表资产完成
+
+## S7 当前交付（2026-12-01）
+
+- [正式 Word 报告 v1.1](../reports/russia-thermal-final-research-report-2026-12-01-v1.1.docx)：以审计通过的 Markdown v1.1 为唯一内容基线，包含13张高分辨率图表。
+- [图表资产 ZIP](../reports/russia-thermal-report-figure-assets-v1.1.zip)：13张PNG预览、13张SVG矢量源、图表注册表和生成脚本。
+- [图表资产目录](../reports/figures/russia-thermal-v1.1/README.md)：逐图说明来源、边界和PPT复用建议。
+- [S7构建审计](../analysis/audits/s7-final-report-docx-and-figure-asset-build-2026-12-01.md)：DOCX结构、嵌入图片和资产包校验均通过；代表性图表已做视觉检查。
+- 首次用Word打开时，右键目录并选择“更新域 → 更新整个目录”。仍需在目标Word版本检查最终分页、长表跨页和字体替换。
+- 研究结论和组合状态没有变化；没有外联、数据请求或手机硬件PoC授权。下一步先审阅DOCX和图表包，接受后再基于SVG/CSV/源脚本制作领导汇报PPT。
+
+## S6研究基线与历史审计记录
 
 优先阅读：
 1. [S5 WP2 手机热管理公开基线归一化矩阵 v0.1](../analysis/audits/s5-phone-baseline-normalization-matrix-2026-12-01.md)
