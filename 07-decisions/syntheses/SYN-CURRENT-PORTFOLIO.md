@@ -4,10 +4,10 @@ record_state: CURRENT
 synthesis_scope: CURRENT_PORTFOLIO_THESIS
 
 Conclusion:
-Russia is a selective complement, not a broad smartphone-thermal leader.
+Russia is a selective scientific complement, not a broad smartphone-thermal product-development alternative.
 
 Implication:
-Prioritize one current primary collaboration thesis around Kutateladze mechanism-resolved failure ground truth / crisis taxonomy only. Retain MPEI long-duration reliability knowledge and other mechanism/modeling lines as reserves; TPU is now HOLD process capability rather than an active Stage-0 thesis. Strong China/global device, manufacturing, reliability-QA, modeling and smartphone-integration baselines remain mandatory comparators.
+Retain one conditional lead feasibility thesis around Kutateladze mechanism-resolved laboratory ground truth / model falsification; this is not an approved external project or authorization to contact. Keep MPEI long-duration reliability as a data-dependent reserve; foundational modeling and extreme-film mechanisms as scientific reserves; LHP and aeroacoustics as demand-triggered watches; TPU and ordered wick on HOLD. No direction currently merits a funded phone hardware PoC on public evidence alone. Strong China/global device, manufacturing, reliability-QA, modeling and smartphone-integration baselines remain mandatory comparators.
 
 Coverage-closure refresh:
 The completed Russia anti-omission scan added current NovSU electroosmotic heat-pipe, UUST microchannel and MISIS solid-state thermal-material capabilities without changing P1/P2/P3. NovSU is absorbed into the existing LHP/active-capillary WATCH rather than promoted to a new Direction because established global electroosmotic electronics-cooling / micro-heat-pipe prior art removes principle-level uniqueness. UUST remains a supporting capability because stronger and more integrated current China microchannel baselines exist. MISIS confirms a real materials-side capability but does not reopen the killed broad Russian thermal-material advantage thesis. China Top-20 comparator closure further strengthens this pressure by canonically adding Fudan wafer-level embedded microfluidic packaging and BIT ultra-thin VC / microchannel / capillary capability.
@@ -122,3 +122,8 @@ Reopen condition:
 Reassess if new matched phone-scale device/process evidence materially changes the China/global comparator baseline, demonstrates a new Russian control point, or invalidates one of the current residual collaboration theses. For NovSU/UUST specifically, promotion requires matched system-level advantage in phone-relevant thickness, parasitic power, reliability/integration or another demonstrably distinct control point.
 
 assessed_at: 2026-10-07
+
+
+## WP4 cross-portfolio decision refresh — 2026-12-01
+
+The S5-WP4 audit compared residual differentiation, overlap, strongest substitutes, unresolved gates and qualitative resource burden across the eight canonical directions plus TSU supporting capability. It found no basis for parallel Russian product-development investment. P1 remains the sole conditional lead feasibility thesis, but information gain is NOT MEASURED and external contact remains unauthorized. PRI-01 readiness and the OPP-01 contact-first wording are preparation metadata, not permission. P2 remains data-dependent reserve; ICM and Lab 6.6 remain reserves; LHP/NovSU and aeroacoustics remain watches; TPU and ordered wick remain holds. No numerical budget allocation is justified. See [S5-WP4 cross-portfolio value and kill audit](../../analysis/audits/s5-wp4-cross-portfolio-value-and-kill-audit-2026-12-01.md).
