@@ -1,3 +1,14 @@
+# CURRENT UPDATE — 2026-12-01 S4 Russia-China capability comparison
+
+- [S4 report](../analysis/audits/s4-russia-china-capability-comparison-2026-12-01.md) complete: eight capability dimensions × eight current directions; direct China/device/global comparator and internal ownership boundaries.
+- China has more direct public evidence in compact/mobile device design, manufacturing and system integration. Russia's potential complementarity remains narrow: ITP Lab1.3 crisis/dry-spot diagnostics, MPEI long-duration surface-state observation, and ICM exact/stability methods. National superiority is not established.
+- New evidence: MPEI 2026 ordered porous wick paper; WUT 2024 inverse-opal wick and 2026-12-01 ordered copper-fiber wick paper. New source records and deep reads added; CLM-WICK-001/002 updated. MPEI paper has printed geometry/porosity/wetting consistency questions requiring clarification; WUT 2026 enlarged-sample validation is not dynamically similar micro-scale proof.
+- No formal portfolio transition. P1 remains primary candidate; P2 conditional reserve; TPU HOLD; MPEI ordered wick HOLD reinforced; ICM/TSU RESERVE/WATCH; Lab6.6 RESERVE; Ural LHP and aeroacoustics WATCH.
+- Q01–Q10 public acceptance 3 direct / 7 with boundaries unchanged. No experiments, external outreach, partner willingness, data rights or product validation.
+- Next S5: phone-transfer/system-value gate with explicit package, load, fluid, reliability, active-power/noise and observability constraints. Internal values remain UNKNOWN unless authorized.
+
+---
+
 # CURRENT UPDATE — 2026-11-28 S3 research-capability formation
 
 - [S3 report](../analysis/audits/s3-research-capability-formation-2026-11-28.md): direct institutional training, personnel overlap, cross-institution paper affiliations and supervisor-method lineage, plus China counterexamples. CLOSED_WITH_BOUNDARY: national superiority and counterfactual causality not established.
