@@ -1,17 +1,17 @@
 # S7｜最终研究报告 DOCX 与图表资产建设审计（2026-12-01）
 
-status: DOCX_BUILD_COMPLETE / 13_FIGURES_COMPLETE / STRUCTURAL_QA_PASS / VISUAL_FIGURE_REVIEW_PASS
+status: DOCX_BUILD_COMPLETE / 13_FIGURES_COMPLETE / STRUCTURAL_QA_PASS / MICROSOFT_YAHEI_FONT_QA_PASS / VISUAL_FIGURE_REVIEW_PASS
 source_baseline: reports/russia-thermal-final-research-report-2026-12-01.md (v1.1)
 generator: tools/build_russia_thermal_report.py
 workflow: .github/workflows/build-russia-thermal-report.yml
-workflow_run: https://github.com/xiejinsen/Russia-Thermal/actions/runs/46654811069
+workflow_run: https://github.com/xiejinsen/Russia-Thermal/actions/runs/46662811238
 
 ## 1. Deliverables
 
 | Artifact | Path | Result |
 |---|---|---|
-| Formal Word report | ../reports/russia-thermal-final-research-report-2026-12-01-v1.1.docx | 2,731,679 bytes; includes all 13 figures |
-| Figure asset bundle | ../reports/russia-thermal-report-figure-assets-v1.1.zip | 2,714,770 bytes |
+| Formal Word report | ../reports/russia-thermal-final-research-report-2026-12-01-v1.1.docx | 2,781,642 bytes; includes 13 SVG primary figures + 13 PNG compatibility fallbacks |
+| Figure asset bundle | ../reports/russia-thermal-report-figure-assets-v1.1.zip | 2,716,173 bytes |
 | Figure source bank | ../reports/figures/russia-thermal-v1.1/ | 13 PNG + 13 SVG + README + CSV register |
 | Reproducible builder | ../tools/build_russia_thermal_report.py | Reads canonical Markdown; generates DOCX and figure assets |
 | CI workflow | ../.github/workflows/build-russia-thermal-report.yml | Build, validate, commit and upload artifacts |
@@ -43,12 +43,15 @@ The asset ZIP contains the 13 SVG vector sources, 13 high-resolution PNG preview
 - P2 timeline separates monthly/periodic integral thermal-resistance measurements from post-operation capillary imbibition assessment; it does not invent an intermediate wick-state time series.
 - The 2027–2029 figure is a list of questions to observe, not a market or product prediction.
 - Each figure has source basis, caveat and PPT reuse note in figure-register.csv and README.md.
-- SVG is retained as vector source; PNG is embedded in DOCX for compatibility. CSV and source script preserve the data/logic needed to revise or redraw figures.
+- SVG is retained as the authoritative editable Office figure source; the DOCX embeds each SVG as the primary image layer and a PNG compatibility fallback. CSV and source script preserve the data/logic needed to revise or redraw figures.
+- All SVG text explicitly declares `font-family: 'Microsoft YaHei'`; fallback font declarations are removed from SVG source. The DOCX uses SVG as its primary figure layer so modern Word renders chart labels using Microsoft YaHei when the font is installed.
 
 ## 4. Validation and review
 
 - GitHub Actions build run completed successfully.
 - DOCX ZIP package integrity passed.
+- DOCX font QA passed: every explicit text run and every style/default font slot sets `ascii`, `hAnsi`, `eastAsia` and `cs` to `Microsoft YaHei`; theme-font overrides are removed.
+- All 13 embedded SVG figures and all 13 SVGs in the asset ZIP passed Microsoft YaHei family checks; the DOCX contains 13 SVG primary layers plus 13 PNG compatibility fallbacks.
 - DOCX contains 13 embedded media figures.
 - Figure ZIP package integrity passed.
 - ZIP contains exactly 13 SVG and 13 PNG assets.
@@ -59,7 +62,8 @@ The asset ZIP contains the 13 SVG vector sources, 13 high-resolution PNG preview
 ## 5. Word opening instructions and remaining review boundary
 
 - On first opening in Microsoft Word, update the automatic table of contents (right-click the TOC → Update Field → Update entire table).
-- Check the document in the target Word version for final pagination, long-table page breaks and font substitution. The CI check validates package structure and embedded assets; it is not a full Word rendering/pagination engine.
+- Check the document in a Microsoft Word environment with Microsoft YaHei installed for final pagination, long-table page breaks and actual glyph rendering. CI validates explicit font metadata and embedded SVG layers; it is not a full Word rendering/pagination engine.
+- For PowerPoint, use the SVG files as chart assets, not PNG previews. All slide themes and every text run, including chart labels, tables, notes and masters, must follow [OFFICE-FONT-STANDARD.md](../../reports/presentation/OFFICE-FONT-STANDARD.md).
 - No technical conclusion or portfolio status changed during document production.
 - No external outreach, data request, hardware PoC or product decision was authorized.
 
@@ -67,4 +71,4 @@ The asset ZIP contains the 13 SVG vector sources, 13 high-resolution PNG preview
 
 S7 document and chart-asset production is complete. The report baseline remains v1.1 and the research portfolio remains unchanged: P1 is a narrow conditional feasibility thesis with value not demonstrated; P2 remains a data-dependent reserve; ICM/Lab 6.6 remain scientific reserves; LHP/NovSU and aeroacoustics remain WATCH; TPU and MPEI ordered wick remain HOLD. No phone hardware PoC is justified by current public evidence.
 
-Next action: user review of the DOCX and figure bank; after acceptance, reuse the SVG/CSV/source assets for the leadership PPT rather than redrawing charts from scratch.
+Next action: user review of the regenerated DOCX in Word with Microsoft YaHei installed; after acceptance, reuse the SVG/CSV/source assets for the leadership PPT. The project-wide font rule is mandatory for every future Word/PPT artifact.
