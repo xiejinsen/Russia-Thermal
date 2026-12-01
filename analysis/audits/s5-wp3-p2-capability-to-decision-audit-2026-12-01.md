@@ -27,12 +27,13 @@ Current recommendation: **KEEP P2 as conditional reserve; no promotion and no ne
 The MPEI / Ivanov 2026 paper reports:
 - one stainless-steel R410A thermosyphon with microgroove + Al2O3 hierarchical evaporator surface;
 - 42 months of periodic real-calendar operation;
-- integral thermal resistance around 0.015 K/W and approximately threefold lower than the smoother comparison under the reported conditions;
+- integral thermal resistance around 0.015 K/W and approximately threefold lower than the smoother comparison under the reported conditions; the full-text figure shows monthly averaged steady-state measurements over the 42-month period (each point averages a series of tests in that calendar month);
 - reduced capillary imbibition rate after operation;
 - SEM/EDX did not show pronounced coating erosion / contamination.
 
 Important limitations:
-- the accessible publisher record does not establish a time-resolved imbibition trajectory or when the change began;
+- the paper has a monthly/periodic integral thermal-resistance record, but this is not a continuous sensor stream and is not a time-resolved capillary-state trajectory;
+- capillary imbibition was assessed post-operation; the record does not establish when the change began;
 - independent specimen count / repeatability and intermediate capillary measurements are not verified in the project record;
 - no proven predictive lead time exists;
 - no direct phone-scale sealed copper-water UTVC experiment is reported;
