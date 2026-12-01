@@ -14,3 +14,7 @@
 | CLM-COLLAB-005 | PORTFOLIO_RATIONALE | Cross-partner rationale behind P1/P2/P3 versus reserve treatment. |
 | CLM-PAV-006 | PARTNER_READINESS | Huawei collaboration chain supports Pavlenko/Lab 1.3 readiness context. |
 | CLM-VENUE-001 | FRONTIER_DISCOVERY | Supports the recurring Russian heat-transfer discovery surface, not a product Direction. |
+
+| CLM-CN-SMARTPHONE-ITEC-001 | BACKGROUND | External-water-loop TEC phone demo is an active-cooling boundary case, not a Russia collaboration direction. |
+| CLM-GLOBAL-SMARTPHONE-BATTERY-HEAT-001 | BACKGROUND | Battery electrochemical heat is a phone-system context input, not a VC/LHP collaboration claim. |
+| CLM-GLOBAL-SMARTPHONE-THERMAL-COMFORT-001 | BACKGROUND | User-contact temperature is a system-outcome context; study thresholds are not universal product limits. |
