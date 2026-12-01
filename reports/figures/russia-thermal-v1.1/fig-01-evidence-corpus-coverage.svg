@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-01T13:18:08.911843</dc:date>
+    <dc:date>2026-12-01T14:02:47.944279</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 34.8336 95.03892 34.8336 103.77072
 L 34.8336 184.10328 
 Q 34.8336 192.83508 50.4576 192.83508 
 z
-" clip-path="url(#pdde2b63ed0)" style="fill: #f4f7fa; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
+" clip-path="url(#pbdef56fb2a)" style="fill: #f4f7fa; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 300.4416 192.83508 
@@ -53,7 +53,7 @@ Q 284.8176 95.03892 284.8176 103.77072
 L 284.8176 184.10328 
 Q 284.8176 192.83508 300.4416 192.83508 
 z
-" clip-path="url(#pdde2b63ed0)" style="fill: #f4f7fa; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
+" clip-path="url(#pbdef56fb2a)" style="fill: #f4f7fa; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 550.4256 192.83508 
@@ -66,7 +66,7 @@ Q 534.8016 95.03892 534.8016 103.77072
 L 534.8016 184.10328 
 Q 534.8016 192.83508 550.4256 192.83508 
 z
-" clip-path="url(#pdde2b63ed0)" style="fill: #f4f7fa; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
+" clip-path="url(#pbdef56fb2a)" style="fill: #f4f7fa; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 130.14 281.46285 
@@ -74,7 +74,7 @@ L 523.8648 281.46285
 L 523.8648 257.4504 
 L 130.14 257.4504 
 z
-" clip-path="url(#pdde2b63ed0)" style="fill: #174478; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#pbdef56fb2a)" style="fill: #174478; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 523.8648 281.46285 
@@ -82,7 +82,7 @@ L 644.1696 281.46285
 L 644.1696 257.4504 
 L 523.8648 257.4504 
 z
-" clip-path="url(#pdde2b63ed0)" style="fill: #78a9d6; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#pbdef56fb2a)" style="fill: #78a9d6; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
     <path d="M 644.1696 281.46285 
@@ -90,7 +90,7 @@ L 676.98 281.46285
 L 676.98 257.4504 
 L 644.1696 257.4504 
 z
-" clip-path="url(#pdde2b63ed0)" style="fill: #c58a2b; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#pbdef56fb2a)" style="fill: #c58a2b; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_8">
     <path d="M 130.14 333.85365 
@@ -98,7 +98,7 @@ L 644.812941 333.85365
 L 644.812941 309.8412 
 L 130.14 309.8412 
 z
-" clip-path="url(#pdde2b63ed0)" style="fill: #174478; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#pbdef56fb2a)" style="fill: #174478; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_9">
     <path d="M 644.812941 333.85365 
@@ -106,7 +106,7 @@ L 676.98 333.85365
 L 676.98 309.8412 
 L 644.812941 309.8412 
 z
-" clip-path="url(#pdde2b63ed0)" style="fill: #c58a2b; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#pbdef56fb2a)" style="fill: #c58a2b; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_10">
     <path d="M 50.4576 424.22778 
@@ -119,73 +119,73 @@ Q 34.8336 370.09062 34.8336 378.82242
 L 34.8336 415.49598 
 Q 34.8336 424.22778 50.4576 424.22778 
 z
-" clip-path="url(#pdde2b63ed0)" style="fill: #eaf2f9; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
+" clip-path="url(#pbdef56fb2a)" style="fill: #eaf2f9; stroke: #d8e0e8; stroke-width: 1.3; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
-    <text style="font-weight: 700; font-size: 20px; font-family: 'WenQuanYi Micro Hei'; text-anchor: start; fill: #102c55" x="36.396" y="39.1554" transform="rotate(-0 36.396 39.1554)">项目证据库覆盖：这是知识库状态，不是领域总量</text>
+    <text style="font-weight: 700; font-size: 20px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #102c55" x="36.396" y="39.1554" transform="rotate(-0 36.396 39.1554)">项目证据库覆盖：这是知识库状态，不是领域总量</text>
    </g>
    <g id="text_2">
-    <text style="font-size: 10px; font-family: 'WenQuanYi Micro Hei'; text-anchor: start; fill: #65758b" x="36.396" y="60.9849" transform="rotate(-0 36.396 60.9849)">截至 2026-12-01 · V2.1 项目台账与当前组合记录</text>
+    <text style="font-size: 10px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #65758b" x="36.396" y="60.9849" transform="rotate(-0 36.396 60.9849)">截至 2026-12-01 · V2.1 项目台账与当前组合记录</text>
    </g>
    <g id="text_3">
-    <text style="font-weight: 700; font-size: 25px; font-family: 'WenQuanYi Micro Hei'; text-anchor: start; fill: #174478" x="59.832" y="135.2052" transform="rotate(-0 59.832 135.2052)">34</text>
+    <text style="font-weight: 700; font-size: 25px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #174478" x="59.832" y="135.2052" transform="rotate(-0 59.832 135.2052)">34</text>
    </g>
    <g id="text_4">
-    <text style="font-weight: 700; font-size: 10.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: start; fill: #243447" x="59.832" y="159.21765" transform="rotate(-0 59.832 159.21765)">俄罗斯热管理能力对象</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #243447" x="59.832" y="159.21765" transform="rotate(-0 59.832 159.21765)">俄罗斯热管理能力对象</text>
    </g>
    <g id="text_5">
-    <text style="font-size: 8px; font-family: 'WenQuanYi Micro Hei'; text-anchor: start; fill: #65758b" x="59.832" y="176.68125" transform="rotate(-0 59.832 176.68125)">已分类；非全国能力总量</text>
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #65758b" x="59.832" y="176.68125" transform="rotate(-0 59.832 176.68125)">已分类；非全国能力总量</text>
    </g>
    <g id="text_6">
-    <text style="font-weight: 700; font-size: 25px; font-family: 'WenQuanYi Micro Hei'; text-anchor: start; fill: #2473b6" x="309.816" y="135.2052" transform="rotate(-0 309.816 135.2052)">28 / 28</text>
+    <text style="font-weight: 700; font-size: 25px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #2473b6" x="309.816" y="135.2052" transform="rotate(-0 309.816 135.2052)">28 / 28</text>
    </g>
    <g id="text_7">
-    <text style="font-weight: 700; font-size: 10.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: start; fill: #243447" x="309.816" y="159.21765" transform="rotate(-0 309.816 159.21765)">能力所有者根机构</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #243447" x="309.816" y="159.21765" transform="rotate(-0 309.816 159.21765)">能力所有者根机构</text>
    </g>
    <g id="text_8">
-    <text style="font-size: 8px; font-family: 'WenQuanYi Micro Hei'; text-anchor: start; fill: #65758b" x="309.816" y="176.68125" transform="rotate(-0 309.816 176.68125)">当前已识别对象均已建档</text>
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #65758b" x="309.816" y="176.68125" transform="rotate(-0 309.816 176.68125)">当前已识别对象均已建档</text>
    </g>
    <g id="text_9">
-    <text style="font-weight: 700; font-size: 25px; font-family: 'WenQuanYi Micro Hei'; text-anchor: start; fill: #4e8a78" x="559.8" y="135.2052" transform="rotate(-0 559.8 135.2052)">25 / 25</text>
+    <text style="font-weight: 700; font-size: 25px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #4e8a78" x="559.8" y="135.2052" transform="rotate(-0 559.8 135.2052)">25 / 25</text>
    </g>
    <g id="text_10">
-    <text style="font-weight: 700; font-size: 10.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: start; fill: #243447" x="559.8" y="159.21765" transform="rotate(-0 559.8 159.21765)">优先学术根机构</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #243447" x="559.8" y="159.21765" transform="rotate(-0 559.8 159.21765)">优先学术根机构</text>
    </g>
    <g id="text_11">
-    <text style="font-size: 8px; font-family: 'WenQuanYi Micro Hei'; text-anchor: start; fill: #65758b" x="559.8" y="176.68125" transform="rotate(-0 559.8 176.68125)">当前已识别对象均已建档</text>
+    <text style="font-size: 8px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #65758b" x="559.8" y="176.68125" transform="rotate(-0 559.8 176.68125)">当前已识别对象均已建档</text>
    </g>
    <g id="text_12">
-    <text style="font-weight: 700; font-size: 13px; font-family: 'WenQuanYi Micro Hei'; text-anchor: start; fill: #102c55" x="44.208" y="235.6209" transform="rotate(-0 44.208 235.6209)">论文与专利深读覆盖</text>
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #102c55" x="44.208" y="235.6209" transform="rotate(-0 44.208 235.6209)">论文与专利深读覆盖</text>
    </g>
    <g id="text_13">
-    <text style="font-weight: 700; font-size: 10px; font-family: 'WenQuanYi Micro Hei'; text-anchor: start; fill: #243447" x="52.02" y="272.73105" transform="rotate(-0 52.02 272.73105)">论文</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #243447" x="52.02" y="272.73105" transform="rotate(-0 52.02 272.73105)">论文</text>
    </g>
    <g id="text_14">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #ffffff" x="327.0024" y="271.555922" transform="rotate(-0 327.0024 271.555922)">36 Deep Read</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #ffffff" x="327.0024" y="271.555922" transform="rotate(-0 327.0024 271.555922)">36 Deep Read</text>
    </g>
    <g id="text_15">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #ffffff" x="584.0172" y="271.556234" transform="rotate(-0 584.0172 271.556234)">11 Tier-B</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #ffffff" x="584.0172" y="271.556234" transform="rotate(-0 584.0172 271.556234)">11 Tier-B</text>
    </g>
    <g id="text_16">
-    <text style="font-weight: 700; font-size: 10.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: start; fill: #102c55" x="700.416" y="272.73105" transform="rotate(-0 700.416 272.73105)">50项</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #102c55" x="700.416" y="272.73105" transform="rotate(-0 700.416 272.73105)">50项</text>
    </g>
    <g id="text_17">
-    <text style="font-weight: 700; font-size: 10px; font-family: 'WenQuanYi Micro Hei'; text-anchor: start; fill: #243447" x="52.02" y="325.12185" transform="rotate(-0 52.02 325.12185)">专利</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #243447" x="52.02" y="325.12185" transform="rotate(-0 52.02 325.12185)">专利</text>
    </g>
    <g id="text_18">
-    <text style="font-weight: 700; font-size: 8px; font-family: 'WenQuanYi Micro Hei'; text-anchor: middle; fill: #ffffff" x="387.476471" y="323.946722" transform="rotate(-0 387.476471 323.946722)">16 Deep Read</text>
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Microsoft YaHei'; text-anchor: middle; fill: #ffffff" x="387.476471" y="323.946722" transform="rotate(-0 387.476471 323.946722)">16 Deep Read</text>
    </g>
    <g id="text_19">
-    <text style="font-weight: 700; font-size: 10.5px; font-family: 'WenQuanYi Micro Hei'; text-anchor: start; fill: #102c55" x="700.416" y="325.12185" transform="rotate(-0 700.416 325.12185)">17项</text>
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'Microsoft YaHei'; text-anchor: start; fill: #102c55" x="700.416" y="325.12185" transform="rotate(-0 700.416 325.12185)">17项</text>
    </g>
    <g id="text_20">
-    <text style="font-size: 9px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(248.527266 394.759786)">口径提醒：50篇论文 / 17项专利是项目已归档来源对象数；36 / 16 是深读数。</text>
-    <text style="font-size: 9px; font-family: 'WenQuanYi Micro Hei'; fill: #243447" transform="translate(276.715547 404.84963)">机构覆盖为有界Atlas，不代表俄罗斯或全球的全部文献与机构。</text>
+    <text style="font-size: 9px; font-family: 'Microsoft YaHei'; fill: #243447" transform="translate(248.527266 394.759786)">口径提醒：50篇论文 / 17项专利是项目已归档来源对象数；36 / 16 是深读数。</text>
+    <text style="font-size: 9px; font-family: 'Microsoft YaHei'; fill: #243447" transform="translate(276.715547 404.84963)">机构覆盖为有界Atlas，不代表俄罗斯或全球的全部文献与机构。</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pdde2b63ed0">
+  <clipPath id="pbdef56fb2a">
    <rect x="12.96" y="12.96" width="781.2" height="436.59"/>
   </clipPath>
  </defs>
