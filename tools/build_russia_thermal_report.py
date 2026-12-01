@@ -139,7 +139,9 @@ def f04():
     ax.barh(y,vals,color=colors,height=.58); ax.set_yticks(y); ax.set_yticklabels(labels,fontsize=9.5); ax.invert_yaxis()
     ax.set_xlabel("报告的器件厚度（mm）"); ax.set_xlim(0,1.45); ax.set_xticks([0,.1,.2,.3,.4,.5,.6,.7,.8])
     ax.grid(axis="x",color=PALE,linewidth=1); ax.set_axisbelow(True)
-    for i,(v,n) in enumerate(zip(vals,notes)): ax.text(v+.018,i,n,va="center",fontsize=8,color=INK)
+    for i,(v,n) in enumerate(zip(vals,notes)):
+        ax.text(v/2,i,f"{v:.2f} mm",ha="center",va="center",fontsize=8,color=WHITE,weight="bold")
+        ax.text(v+.018,i,n,va="center",fontsize=8,color=INK)
     ax.set_title("公开移动相关两相器件的厚度锚点",loc="left",pad=20,color=NAVY,weight="bold")
     for sp in ["top","right","left"]: ax.spines[sp].set_visible(False)
     fig.text(.03,.02,"重要边界：器件类型、尺寸、工质、测试条件和验证成熟度不同；本图只呈现厚度锚点，不构成热性能排名。",fontsize=8.5,color=GREY)
@@ -318,7 +320,7 @@ def f12():
     fig,ax=plt.subplots(figsize=(14,7.875)); ax.set_xlim(0,1); ax.set_ylim(0,1); ax.axis("off")
     ax.text(.03,.94,"2027–2029：持续观察的问题，而非技术发布预测",fontsize=19,weight="bold",color=NAVY)
     ax.text(.03,.89,"每条观察线都必须对应一个可证伪问题与证据门槛",fontsize=10,color=GREY)
-    y=.78
+    y=.75
     for topic,q,gate in rows:
         box(ax,.03,y,.19,.11,topic,fc=PALE,ec=BLUE,fs=9.3,weight="bold")
         box(ax,.25,y,.42,.11,q,fc=PALE2,ec=LIGHT,fs=8.7)
