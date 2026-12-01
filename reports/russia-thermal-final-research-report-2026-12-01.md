@@ -202,7 +202,7 @@
 
 P1不能以“首次使用机器学习识别干斑”“首次观测dryout”或“首次把温度/功率用于dryout判断”作为差异化主张。
 
-- 全球研究早已用红外热像和深度学习识别沸腾表面干斑，例如2019年KAIST相关工作和2023年U-Net/红外干斑分割研究（DOI: [10.1016/j.expthermflusci.2023.110879](https://doi.org/10.1016/j.expthermflusci.2023.110879)）。因此，机器学习/IR干斑分割本身不是俄罗斯独有创新。
+- 全球研究早已用红外热像和机器学习识别沸腾表面干斑，例如2023年U-Net/红外干斑分割研究（DOI: [10.1016/j.expthermflusci.2023.110879](https://doi.org/10.1016/j.expthermflusci.2023.110879)）。因此，机器学习/IR干斑分割本身不是俄罗斯独有创新。
 - 全球瞬态热管模型已将吸液芯局部饱和度作为时空状态，预测time-to-dryout、time-to-rewet和热滞回，并在多种商业热管样本上进行验证。[PAPER-GLOBAL-DRY-TRANSIENT-001](../01-evidence/papers/PAPER-GLOBAL-DRY-TRANSIENT-001/README.md)，[DOI](https://doi.org/10.1016/j.ijheatmasstransfer.2025.126837)。
 - 全球实验也已在脉冲负载下同步测量内部蒸汽温度和压力，识别蒸汽过热、局部干涸与外壁温度响应滞后。[PAPER-GLOBAL-INTERNAL-DRYOUT-001](../01-evidence/papers/PAPER-GLOBAL-INTERNAL-DRYOUT-001/README.md)，[DOI](https://doi.org/10.1016/j.ijheatmasstransfer.2025.127222)。
 - 美国专利US10788847B2的权利要求已覆盖以热源功率和热管不同位置的温差判定dryout onset/limit，并据此降低热源工作参数；这构成通用外部温度/功率dryout观测和控制的先前技术边界。[PATENT-GLOBAL-DRYOUT-OBS-001](../01-evidence/patents/PATENT-GLOBAL-DRYOUT-OBS-001/README.md)。
