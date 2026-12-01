@@ -4,8 +4,8 @@ DO NOT EDIT - GENERATED FROM CANONICAL OBJECTS
 
 - authority: AUTHORITATIVE_V2_1_MAIN
 - mode: PHASE1_PUBLIC_EVIDENCE_RESEARCH
-- phase: S5_PHONE_TRANSFER_WP2_PUBLIC_EVIDENCE_CLOSED_WITH_NONCOMPARABILITY
-- next: Start WP3 capability-to-decision audit, beginning with P1; identify the phone design/validation decision, strongest alternative, minimum evidence and kill condition.
+- phase: S5_WP3_P1_P2_DECISION_AUDITS_COMPLETE
+- next: Continue WP3 with TPU surface/process capability-to-decision audit against Chinese 0.4 mm wettability-patterned UTVC; identify any manufacturing/qualification decision change, strongest alternative and kill condition.
 
 ## Directions
 
