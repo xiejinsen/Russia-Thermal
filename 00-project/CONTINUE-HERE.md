@@ -1,4 +1,4 @@
-# 当前接续入口（2026-12-01）｜WP3 八个方向桌面审计完成
+# 当前接续入口（2026-12-01）｜WP4组合价值与反证审计完成
 
 优先阅读：
 1. [S5 WP2 手机热管理公开基线归一化矩阵 v0.1](../analysis/audits/s5-phone-baseline-normalization-matrix-2026-12-01.md)
@@ -27,7 +27,9 @@ WP3 基础建模及TSU已完成：[Foundational modeling / TSU decision audit](.
 
 WP3 剩余四方向已完成：[WP3 remaining four directions audit](../analysis/audits/s5-wp3-remaining-directions-decision-audit-2026-12-01.md)。LHP WATCH、有序芯 HOLD、极限液膜 RESERVE、气动声学 WATCH，均未升级。
 
-下一步：Start WP4 cross-portfolio counterfactual value and kill audit; compare overlap, resource burden, evidence gaps and internal alternatives before S6.
+WP4已完成：[WP4 cross-portfolio audit](../analysis/audits/s5-wp4-cross-portfolio-value-and-kill-audit-2026-12-01.md)。结论：俄罗斯应作为选择性科研补充，而非并行手机散热产品研发体系。P1仅为唯一有条件的可行性候选，尚未测量增量价值，且未授权外联；P2为数据条件储备；ICM/Lab6.6为储备；LHP/NovSU、气动声学为观察；TPU、有序吸液芯为HOLD。没有方向具备仅凭公开证据启动手机硬件PoC的依据。
+
+下一步：Begin S6 final research report: consolidate WP1-WP4, refresh evidence/source traceability, reconcile leadership brief, then run repository and generated-view audits before declaring closeout.
 
 ---
 
