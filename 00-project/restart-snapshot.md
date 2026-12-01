@@ -4,8 +4,8 @@ DO NOT EDIT - GENERATED FROM CANONICAL OBJECTS
 
 - authority: AUTHORITATIVE_V2_1_MAIN
 - mode: PHASE1_PUBLIC_EVIDENCE_RESEARCH
-- phase: S5_WP4_CROSS_PORTFOLIO_AUDIT_COMPLETE
-- next: Review final report v1.0 for technical/source accuracy; generate DOCX; run link/reference and CI checks; then decide whether a separate publication-ready revision is needed.
+- phase: S6_REPORT_CONTENT_AUDIT_COMPLETE
+- next: Generate formal DOCX from audited report v1.1; validate headings, tables, fonts, hyperlinks and TOC; then decide whether a separate publication-ready revision is needed.
 
 ## Directions
 
