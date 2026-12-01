@@ -13,7 +13,9 @@
 - WP2仍未关闭：需要继续从可访问全文提取热源面积/功率、几何、充液率、姿态、冷端边界、测点、样本量和不确定度；完成P1 lab-truth→phone-observable桥接及可证伪比较合同。
 - 若公开证据无法建立同条件比较，必须明确标记NON-COMPARABLE/UNKNOWN，不得填造归一化分数。内部产品参数保持UNKNOWN；无实验、外联、数据授权或合作意愿推断。
 
-下一步：执行WP2 closure audit，完成字段级抽取和可比性判定；之后才进入WP3逐项检查俄罗斯能力是否改变手机设计/验证决策。不要扩大高校清单，不联系研究者。
+新增：[P1 Lab-truth→Phone-observable桥接与可证伪合同 v0.1](../analysis/audits/s5-p1-lab-truth-phone-observability-bridge-2026-12-01.md)。已定义L0实验室真值、L1物理状态模型、L2手机可观测输入，M0–M3基线、同步数据合同、标签本体、按样本/批次留出验证及降级条件。它是验证设计，不是已验证结果；信息增益仍NOT MEASURED。既有2026-10-08 P1公开数据stop gate继续有效：公开渠道未核实可独立复用的同步run-level数据及强基线对照，不重复同一轮宽泛搜索。
+
+下一步：进入WP2 closure audit，只补充会改变DIRECT/APPROXIMATE/NON-COMPARABLE判定的字段；若公开全文无法支持同条件比较，明确关闭为NON-COMPARABLE/NOT MEASURABLE，不再无限扩展文献。WP2关闭后再进入WP3，逐项检查俄罗斯能力是否改变手机设计/验证决策。不要扩大高校清单，不联系研究者。
 
 ---
 
