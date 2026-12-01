@@ -4,8 +4,8 @@ DO NOT EDIT - GENERATED FROM CANONICAL OBJECTS
 
 - authority: AUTHORITATIVE_V2_1_MAIN
 - mode: PHASE1_PUBLIC_EVIDENCE_RESEARCH
-- phase: S5_WP3_P1_P2_TPU_DECISION_AUDITS_COMPLETE
-- next: Continue WP3 with foundational modeling ICM/TSU decision audit against strong UTVC semi-analytical and numerical baselines; then LHP and remaining reserve/HOLD coverage.
+- phase: S5_WP3_P1_P2_TPU_MODELING_DECISION_AUDITS_COMPLETE
+- next: Continue WP3 with ITP-Ural LHP / NovSU active-capillary decision audit; then ordered wick, extreme film and aeroacoustic coverage before WP3 closure.
 
 ## Directions
 
