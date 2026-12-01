@@ -1,0 +1,86 @@
+name: Build Russia-Thermal Final Report
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'reports/russia-thermal-final-research-report-2026-12-01.md'
+      - 'tools/build_russia_thermal_report.py'
+      - '.github/workflows/build-russia-thermal-report.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: russia-thermal-report-build
+  cancel-in-progress: true
+
+jobs:
+  build-report:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install CJK font and Python dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-cjk
+          python -m pip install --upgrade pip
+          python -m pip install python-docx markdown beautifulsoup4 matplotlib
+
+      - name: Build DOCX and figure bank
+        run: python tools/build_russia_thermal_report.py
+
+      - name: Validate generated artifacts
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          docx = Path("reports/russia-thermal-final-research-report-2026-12-01-v1.1.docx")
+          bundle = Path("reports/russia-thermal-report-figure-assets-v1.1.zip")
+          assert docx.exists() and docx.stat().st_size > 100_000, "DOCX missing or unexpectedly small"
+          assert bundle.exists() and bundle.stat().st_size > 100_000, "Figure bundle missing or unexpectedly small"
+          with ZipFile(docx) as z:
+              assert z.testzip() is None, "DOCX package integrity check failed"
+              media = [n for n in z.namelist() if n.startswith("word/media/")]
+              assert len(media) >= 13, f"Expected embedded figures, found {len(media)}"
+          with ZipFile(bundle) as z:
+              assert z.testzip() is None, "Figure asset ZIP integrity check failed"
+              names = z.namelist()
+              assert len([n for n in names if n.endswith(".svg")]) == 13
+              assert len([n for n in names if n.endswith(".png")]) == 13
+          print("Validated DOCX, 13 embedded figures, 13 SVG sources and 13 PNG assets.")
+          PY
+
+      - name: Commit generated report and figure assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/russia-thermal-final-research-report-2026-12-01-v1.1.docx
+          git add reports/russia-thermal-report-figure-assets-v1.1.zip
+          git add reports/figures/russia-thermal-v1.1
+          if git diff --cached --quiet; then
+            echo "Generated report is already up to date."
+          else
+            git commit -m "Build audited v1.1 DOCX and reusable figure assets"
+            git push
+          fi
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: russia-thermal-report-v1.1
+          path: |
+            reports/russia-thermal-final-research-report-2026-12-01-v1.1.docx
+            reports/russia-thermal-report-figure-assets-v1.1.zip
+          if-no-files-found: error
+          retention-days: 30
