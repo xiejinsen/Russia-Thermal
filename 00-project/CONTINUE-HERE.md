@@ -29,7 +29,7 @@ WP3 剩余四方向已完成：[WP3 remaining four directions audit](../analysis
 
 WP4已完成：[WP4 cross-portfolio audit](../analysis/audits/s5-wp4-cross-portfolio-value-and-kill-audit-2026-12-01.md)。结论：俄罗斯应作为选择性科研补充，而非并行手机散热产品研发体系。P1仅为唯一有条件的可行性候选，尚未测量增量价值，且未授权外联；P2为数据条件储备；ICM/Lab6.6为储备；LHP/NovSU、气动声学为观察；TPU、有序吸液芯为HOLD。没有方向具备仅凭公开证据启动手机硬件PoC的依据。
 
-下一步：Begin S6 final research report: consolidate WP1-WP4, refresh evidence/source traceability, reconcile leadership brief, then run repository and generated-view audits before declaring closeout.
+S6文档版报告v1.0已形成：[俄罗斯热管理技术与科研能力综合研究报告](../reports/russia-thermal-final-research-report-2026-12-01.md)。下一步：审阅技术事实与来源引用，生成DOCX并运行链接/仓库检查；随后再决定是否需要面向外部发布的精修版本。
 
 ---
 
