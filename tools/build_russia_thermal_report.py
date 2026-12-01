@@ -137,7 +137,7 @@ def f04():
     colors=[MID,BLUE,SKY,MID,GREEN,AMBER]
     fig,ax=plt.subplots(figsize=(14,7.875)); y=list(range(len(labels)))
     ax.barh(y,vals,color=colors,height=.58); ax.set_yticks(y); ax.set_yticklabels(labels,fontsize=9.5); ax.invert_yaxis()
-    ax.set_xlabel("报告的器件厚度（mm）"); ax.set_xlim(0,.93); ax.set_xticks([0,.1,.2,.3,.4,.5,.6,.7,.8])
+    ax.set_xlabel("报告的器件厚度（mm）"); ax.set_xlim(0,1.45); ax.set_xticks([0,.1,.2,.3,.4,.5,.6,.7,.8])
     ax.grid(axis="x",color=PALE,linewidth=1); ax.set_axisbelow(True)
     for i,(v,n) in enumerate(zip(vals,notes)): ax.text(v+.018,i,n,va="center",fontsize=8,color=INK)
     ax.set_title("公开移动相关两相器件的厚度锚点",loc="left",pad=20,color=NAVY,weight="bold")
@@ -163,7 +163,7 @@ def f05():
     ax.text(.02,.91,"按已审阅项目语料列出代表性来源；“—”表示本轮证据集未将其作为该列锚点。",fontsize=9,color=GREY)
     x0=.02; widths=[.36,.29,.29]; xs=[x0,x0+widths[0],x0+widths[0]+widths[1]]
     for j,h in enumerate(["能力/观测维度"]+cols):
-        x=x0 if j==0 else xs[j-1]; w=widths[j]
+        x=x0 if j==0 else xs[j-1]; w=widths[0] if j==0 else widths[j-1]
         box(ax,x,.80,w-.012,.075,h,fc=NAVY,ec=NAVY,fs=9,color=WHITE,weight="bold")
     row_h=.092
     for i,row in enumerate(rows):
