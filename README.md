@@ -3,7 +3,7 @@
 ## 当前阶段（2026-12-01）：S7 正式报告与图表资产完成
 
 - [俄罗斯热管理技术与科研能力综合研究报告（v1.1）](reports/russia-thermal-final-research-report-2026-12-01.md)：已完成事实/来源审计、关键基线补强、专利边界补充和技术表达修订；不代表手机级实证或合作授权。
-- [正式 Word 报告 v1.1](reports/russia-thermal-final-research-report-2026-12-01-v1.1.docx)：完整正文，嵌入13张高分辨率图表。
+- [正式 Word 报告 v1.1](reports/russia-thermal-final-research-report-2026-12-01-v1.1.docx)：完整正文，13张图表以微软雅黑字体SVG为主图层，另含PNG兼容回退；Word正文、样式和默认字体均显式指定微软雅黑。
 - [图表资产包](reports/russia-thermal-report-figure-assets-v1.1.zip)：13张SVG矢量源、13张PNG预览、CSV图表注册表及生成脚本，供后续PPT复用。
 - [图表资产目录与逐图说明](reports/figures/russia-thermal-v1.1/README.md)；[S7构建审计](analysis/audits/s7-final-report-docx-and-figure-asset-build-2026-12-01.md)。
 - **Office字体硬性规范**：[Word/PPT全部使用微软雅黑（Microsoft YaHei）](reports/presentation/OFFICE-FONT-STANDARD.md)，禁止混用或依赖主题默认字体。
