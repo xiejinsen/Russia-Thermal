@@ -1,9 +1,12 @@
 # Russia-Thermal｜俄罗斯智能手机热管理科研洞察
 
-## 当前阶段（2026-12-01）：S6 最终研究报告 v1.1 内容审计完成
+## 当前阶段（2026-12-01）：S7 正式报告与图表资产完成
 
 - [俄罗斯热管理技术与科研能力综合研究报告（v1.1）](reports/russia-thermal-final-research-report-2026-12-01.md)：已完成事实/来源审计、关键基线补强、专利边界补充和技术表达修订；不代表手机级实证或合作授权。
-- 下一步：技术/来源审阅、DOCX版生成、链接和仓库CI检查；再决定是否制作外部发布版。
+- [正式 Word 报告 v1.1](reports/russia-thermal-final-research-report-2026-12-01-v1.1.docx)：完整正文，嵌入13张高分辨率图表。
+- [图表资产包](reports/russia-thermal-report-figure-assets-v1.1.zip)：13张SVG矢量源、13张PNG预览、CSV图表注册表及生成脚本，供后续PPT复用。
+- [图表资产目录与逐图说明](reports/figures/russia-thermal-v1.1/README.md)；[S7构建审计](analysis/audits/s7-final-report-docx-and-figure-asset-build-2026-12-01.md)。
+- 下一步：审阅DOCX分页、长表跨页和目录字段；确认后进入领导汇报PPT制作。
 
 ## 历史阶段记录：S5 WP1/WP2（已完成）
 
