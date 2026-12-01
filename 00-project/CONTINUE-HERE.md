@@ -1,4 +1,4 @@
-# 当前接续入口（2026-12-01）｜WP3 P1/P2/TPU/基础建模已完成
+# 当前接续入口（2026-12-01）｜WP3 八个方向桌面审计完成
 
 优先阅读：
 1. [S5 WP2 手机热管理公开基线归一化矩阵 v0.1](../analysis/audits/s5-phone-baseline-normalization-matrix-2026-12-01.md)
@@ -25,7 +25,9 @@ WP3 TPU已完成：[TPU decision audit](../analysis/audits/s5-wp3-tpu-capability
 
 WP3 基础建模及TSU已完成：[Foundational modeling / TSU decision audit](../analysis/audits/s5-wp3-foundational-modeling-capability-to-decision-audit-2026-12-01.md)。ICM等基础建模保持RESERVE，TSU独立方法方向保持WATCH；未证明相对强基线的手机预测或实验决策增量。
 
-下一步：Continue WP3 with ITP-Ural LHP / NovSU active-capillary decision audit; then ordered wick, extreme film and aeroacoustic coverage before WP3 closure.
+WP3 剩余四方向已完成：[WP3 remaining four directions audit](../analysis/audits/s5-wp3-remaining-directions-decision-audit-2026-12-01.md)。LHP WATCH、有序芯 HOLD、极限液膜 RESERVE、气动声学 WATCH，均未升级。
+
+下一步：Start WP4 cross-portfolio counterfactual value and kill audit; compare overlap, resource burden, evidence gaps and internal alternatives before S6.
 
 ---
 
