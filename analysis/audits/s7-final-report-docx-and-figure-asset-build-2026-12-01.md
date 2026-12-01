@@ -10,8 +10,8 @@ workflow_run: https://github.com/xiejinsen/Russia-Thermal/actions/runs/466548110
 
 | Artifact | Path | Result |
 |---|---|---|
-| Formal Word report | ../reports/russia-thermal-final-research-report-2026-12-01-v1.1.docx | 2,723,540 bytes; includes all 13 figures |
-| Figure asset bundle | ../reports/russia-thermal-report-figure-assets-v1.1.zip | 2,706,454 bytes |
+| Formal Word report | ../reports/russia-thermal-final-research-report-2026-12-01-v1.1.docx | 2,731,679 bytes; includes all 13 figures |
+| Figure asset bundle | ../reports/russia-thermal-report-figure-assets-v1.1.zip | 2,714,770 bytes |
 | Figure source bank | ../reports/figures/russia-thermal-v1.1/ | 13 PNG + 13 SVG + README + CSV register |
 | Reproducible builder | ../tools/build_russia_thermal_report.py | Reads canonical Markdown; generates DOCX and figure assets |
 | CI workflow | ../.github/workflows/build-russia-thermal-report.yml | Build, validate, commit and upload artifacts |
