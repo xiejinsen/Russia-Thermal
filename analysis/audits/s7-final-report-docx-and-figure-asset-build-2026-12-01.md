@@ -1,6 +1,6 @@
 # S7｜最终研究报告 DOCX 与图表资产建设审计（2026-12-01）
 
-status: DOCX_BUILD_COMPLETE / 13_FIGURES_COMPLETE / STRUCTURAL_QA_PASS / MICROSOFT_YAHEI_FONT_QA_PASS / VISUAL_FIGURE_REVIEW_PASS
+status: DOCX_BUILD_COMPLETE / 13_FIGURES_COMPLETE / STRUCTURAL_QA_PASS / MICROSOFT_YAHEI_FONT_QA_PASS / OFFICE_RENDER_REVIEW_PENDING
 source_baseline: reports/russia-thermal-final-research-report-2026-12-01.md (v1.1)
 generator: tools/build_russia_thermal_report.py
 workflow: .github/workflows/build-russia-thermal-report.yml
@@ -55,7 +55,7 @@ The asset ZIP contains the 13 SVG vector sources, 13 high-resolution PNG preview
 - DOCX contains 13 embedded media figures.
 - Figure ZIP package integrity passed.
 - ZIP contains exactly 13 SVG and 13 PNG assets.
-- Representative figures were rendered for visual inspection. Two refinements were made before final build: explicit thickness labels on Figure 04 and spacing correction on Figure 12.
+- Representative figures were visually inspected before the font-family normalization. Two refinements were made: explicit thickness labels on Figure 04 and spacing correction on Figure 12. Because SVG text now explicitly requests Microsoft YaHei, final glyph metrics, wrapping and pagination still require a visual check in Microsoft Word on a machine with that font installed.
 - All figures use a consistent light-background navy/blue visual system and 16:9 canvas.
 - Markdown report remains the canonical content source; DOCX is a generated presentation/reading artifact.
 
