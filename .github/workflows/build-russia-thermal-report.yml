@@ -41,25 +41,60 @@ jobs:
       - name: Build DOCX and figure bank
         run: python tools/build_russia_thermal_report.py
 
-      - name: Validate generated artifacts
+      - name: Validate generated artifacts and Microsoft YaHei font contract
         run: |
           python - <<'PY'
           from pathlib import Path
           from zipfile import ZipFile
+          from xml.etree import ElementTree as ET
+          import re
+
           docx = Path("reports/russia-thermal-final-research-report-2026-12-01-v1.1.docx")
           bundle = Path("reports/russia-thermal-report-figure-assets-v1.1.zip")
           assert docx.exists() and docx.stat().st_size > 100_000, "DOCX missing or unexpectedly small"
           assert bundle.exists() and bundle.stat().st_size > 100_000, "Figure bundle missing or unexpectedly small"
+
+          W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
+          FONT = "Microsoft YaHei"
+          def validate_word_fonts(root, label):
+              runs = root.findall(".//" + W + "r")
+              for run in runs:
+                  rpr = run.find(W + "rPr")
+                  assert rpr is not None, f"{label}: run missing explicit rPr"
+                  rf = rpr.find(W + "rFonts")
+                  assert rf is not None, f"{label}: run missing explicit rFonts"
+                  for slot in ("ascii", "hAnsi", "eastAsia", "cs"):
+                      assert rf.get(W + slot) == FONT, f"{label}: {slot} is not {FONT}"
+              for rf in root.findall(".//" + W + "rFonts"):
+                  for slot in ("ascii", "hAnsi", "eastAsia", "cs"):
+                      assert rf.get(W + slot) == FONT, f"{label}: style font {slot} is not {FONT}"
+
           with ZipFile(docx) as z:
               assert z.testzip() is None, "DOCX package integrity check failed"
-              media = [n for n in z.namelist() if n.startswith("word/media/")]
-              assert len(media) >= 13, f"Expected embedded figures, found {len(media)}"
+              names = z.namelist()
+              pngs = [n for n in names if n.startswith("word/media/") and n.endswith(".png")]
+              svgs = [n for n in names if n.startswith("word/media/") and n.endswith(".svg")]
+              assert len(pngs) == 13, f"Expected 13 PNG compatibility previews, found {len(pngs)}"
+              assert len(svgs) == 13, f"Expected 13 embedded editable SVG figures, found {len(svgs)}"
+              validate_word_fonts(ET.fromstring(z.read("word/document.xml")), "document.xml")
+              validate_word_fonts(ET.fromstring(z.read("word/styles.xml")), "styles.xml")
+              for name in svgs:
+                  svg = z.read(name).decode("utf-8")
+                  assert "font-family: 'Microsoft YaHei';" in svg, f"{name}: Microsoft YaHei not specified"
+                  assert "WenQuanYi" not in svg, f"{name}: fallback font leaked into SVG"
           with ZipFile(bundle) as z:
               assert z.testzip() is None, "Figure asset ZIP integrity check failed"
               names = z.namelist()
-              assert len([n for n in names if n.endswith(".svg")]) == 13
-              assert len([n for n in names if n.endswith(".png")]) == 13
-          print("Validated DOCX, 13 embedded figures, 13 SVG sources and 13 PNG assets.")
+              svg_names = [n for n in names if n.endswith(".svg")]
+              png_names = [n for n in names if n.endswith(".png")]
+              assert len(svg_names) == 13
+              assert len(png_names) == 13
+              for name in svg_names:
+                  svg = z.read(name).decode("utf-8")
+                  assert "font-family: 'Microsoft YaHei';" in svg, f"{name}: Microsoft YaHei not specified"
+                  assert "WenQuanYi" not in svg, f"{name}: fallback font leaked into SVG"
+          print("PASS: DOCX text/styles and all 13 editable SVG figures explicitly use Microsoft YaHei.")
+          print("PASS: DOCX embeds 13 SVG figures plus 13 PNG compatibility previews; figure ZIP contains 13 SVG and 13 PNG.")
           PY
 
       - name: Commit generated report and figure assets
