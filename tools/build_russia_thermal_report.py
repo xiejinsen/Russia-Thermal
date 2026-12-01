@@ -161,16 +161,16 @@ def f05():
     fig,ax=plt.subplots(figsize=(14,7.875)); ax.set_xlim(0,1); ax.set_ylim(0,1); ax.axis("off")
     ax.text(.02,.96,"P1必须面对的最强替代与剩余差异",fontsize=20,weight="bold",color=NAVY)
     ax.text(.02,.91,"按已审阅项目语料列出代表性来源；“—”表示本轮证据集未将其作为该列锚点。",fontsize=9,color=GREY)
-    x0=.02; widths=[.36,.29,.29]; xs=[x0,x0+widths[0],x0+widths[0]+widths[1]]
+    x0=.02; widths=[.34,.20,.20,.20]; xs=[x0]
+    for w0 in widths[:-1]: xs.append(xs[-1]+w0)
     for j,h in enumerate(["能力/观测维度"]+cols):
-        x=x0 if j==0 else xs[j-1]; w=widths[0] if j==0 else widths[j-1]
-        box(ax,x,.80,w-.012,.075,h,fc=NAVY,ec=NAVY,fs=9,color=WHITE,weight="bold")
+        box(ax,xs[j],.80,widths[j]-.012,.075,h,fc=NAVY,ec=NAVY,fs=9,color=WHITE,weight="bold")
     row_h=.092
     for i,row in enumerate(rows):
-        y=.80-(i+1)*row_h; box(ax,x0,y,widths[0]-.012,row_h-.01,row,fc=PALE2,ec=LIGHT,fs=8.5)
+        y=.80-(i+1)*row_h; box(ax,xs[0],y,widths[0]-.012,row_h-.01,row,fc=PALE2,ec=LIGHT,fs=8.5)
         for j in range(3):
             txt=marks[i][j]; yes=txt.startswith("✓")
-            box(ax,xs[j],y,widths[j]-.012,row_h-.01,txt,fc=PALE if yes else WHITE,ec=MID if yes else LIGHT,fs=8.1,color=BLUE if yes else GREY)
+            box(ax,xs[j+1],y,widths[j+1]-.012,row_h-.01,txt,fc=PALE if yes else WHITE,ec=MID if yes else LIGHT,fs=8.1,color=BLUE if yes else GREY)
     box(ax,.02,.035,.95,.075,"P1剩余命题不是“俄罗斯能检测 dryout”，而是：空间危机形态、可逆/不可逆状态与干燥前沿，能否在强物理模型和可观测遥测之外提供可复现的增量信息？",fc="#FFF7E8",ec=AMBER,fs=8.8,weight="bold")
     save_fig(fig,"fig-05-p1-observability-baseline-map","图05｜P1观测能力的国际/中国基线与俄罗斯剩余差异","证据对照矩阵",
         "PAPER-RU-DRY-001/002/003、PAPER-GLOBAL-DRY-TRANSIENT-001、PAPER-GLOBAL-INTERNAL-DRYOUT-001、2023 U-Net/IR研究、PATENT-GLOBAL-DRYOUT-OBS-001、PAPER-CN-DRY-003；报告§4.2、§6.1。",
