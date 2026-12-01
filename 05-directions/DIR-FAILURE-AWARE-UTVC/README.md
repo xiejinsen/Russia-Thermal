@@ -33,12 +33,14 @@ related_claims:
 - CLM-OBS-008
 - CLM-CN-SJTU-003
 - CLM-CN-BIT-001
+- CLM-CN-UTVC-MICROMEMBRANE-001
+- CLM-GLOBAL-SMARTPHONE-UTVC-STACK-001
 
 candidate_capabilities:
 - CAP-KUT-L13-DRYOUT-DIAGNOSTICS
 
 strongest_baseline:
-External temperature-difference + power dryout characterization/control prior art; physics-informed transient time-to-dryout/time-to-rewet/hysteresis models with spatiotemporal wick saturation; internal vapor temperature/pressure ground-truth experiments; boiling-aware vapor-chamber dryout models with two-phase relative permeability; China capillary-fed dryout/rewetting and modified-mesh engineering; China 3D pore-scale wick dryout modeling; independent HFE-7100 confinement experiments down to 1 mm; SJTU short-flow counter-flow microchannels explicitly targeting premature downstream dryout with large CHF/HTC gains and lower pressure-drop/pumping-power; BIT ultra-thin VC / capillary-porous / microchannel-boiling capability; strong domestic UTVC controls.
+External temperature-difference + power dryout characterization/control prior art; physics-informed transient time-to-dryout/time-to-rewet/hysteresis models with spatiotemporal wick saturation; internal vapor temperature/pressure ground-truth experiments; boiling-aware vapor-chamber dryout models with two-phase relative permeability; China capillary-fed dryout/rewetting and modified-mesh engineering; China 3D pore-scale wick dryout modeling; independent HFE-7100 confinement experiments down to 1 mm; SJTU short-flow counter-flow microchannels explicitly targeting premature downstream dryout with large CHF/HTC gains and lower pressure-drop/pumping-power; BIT ultra-thin VC / capillary-porous / microchannel-boiling capability; Tsinghua-linked 0.31/0.41 mm micromembrane UTVC prototypes with 7 W/cm² anti-gravity operation; 2026 smartphone-display stack comparison of UTVC versus graphite under steady and transient heating; strong domestic UTVC controls.
 
 Residual differentiation:
 Mechanism-resolved laboratory ground truth only; reversible/irreversible crisis classes, confinement-dependent crisis-mode transitions and topology-linked drying-front behavior. Generic mesh/surface treatment and dryout-mitigation hardware are explicitly excluded from the differentiation thesis. The residual survives only if these mechanism labels expose repeatable state information beyond strong internal-sensing, saturation-state, boiling-aware vapor-chamber and China engineering baselines.
