@@ -1,7 +1,7 @@
 # Russia-Thermal PPT v1.1｜首批四张样板页内容合同（P02 / P04 / P08 / P17）
 
 **日期：** 2026-12-02  
-**状态：** PILOT_COPY_REFRESHED / READY_FOR_VISUAL_RENDER / NOT_VISUALLY_APPROVED  
+**状态：** PILOT_RENDERED / USER_VISUAL_REVIEW_PENDING / NOT_VISUALLY_APPROVED  
 **内容权威：** [最终研究报告 v1.1](../russia-thermal-final-research-report-2026-12-01.md)  
 **制作约束：** [PPT v1.1 总体制作契约](./Russia-Thermal-PPT-v1.1-content-reconciliation-and-production-contract-2026-12-02.md)  
 **字体：** 所有 PPT 文本对象、图表文字和 Speaker Notes 必须为 Microsoft YaHei（微软雅黑）。
@@ -271,8 +271,8 @@ P2 不复用 P1 的成功链。只有存在运行期间中间毛细/润湿状态
 - [x] 四页内容已按 2026-12-01 报告 v1.1 更新。
 - [x] P02 / P04 / P08 / P17 的双部分 Speaker Notes 已更新。
 - [x] 关键结论、方向状态、G0–G5 和授权边界已统一。
-- [ ] 四页 16:9 视觉样张尚未生成。
-- [ ] 视觉风格尚未获得用户验收。
+- [x] 四页 16:9 原生可编辑视觉样张已生成并渲染，详见[视觉样板 QA](./Russia-Thermal-PPT-v1.1-pilot-visual-QA-2026-12-02.md)。
+- [ ] 视觉风格尚未获得用户验收；Windows PowerPoint / Microsoft YaHei 环境复核待完成。
 - [ ] 未生成 PPTX / PDF / PNG 最终交付物。
 
 **下一步：** 用本文件生成四页视觉样张；先审查版式、字号、图标、箭头、信息密度和微软雅黑字体，再决定是否进入 18 页全套生产。
