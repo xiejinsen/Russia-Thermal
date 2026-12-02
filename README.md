@@ -8,7 +8,8 @@
 - [图表资产目录与逐图说明](reports/figures/russia-thermal-v1.1/README.md)；[S7构建审计](analysis/audits/s7-final-report-docx-and-figure-asset-build-2026-12-01.md)。
 - **Office字体硬性规范**：[Word/PPT全部使用微软雅黑（Microsoft YaHei）](reports/presentation/OFFICE-FONT-STANDARD.md)，禁止混用或依赖主题默认字体。
 - **PPT 当前执行契约：** [18页PPT v1.1内容对齐与制作契约](reports/presentation/Russia-Thermal-PPT-v1.1-content-reconciliation-and-production-contract-2026-12-02.md)。旧版10月逐页设计必须以12月1日最终报告v1.1校准，不能直接沿用。
-- 当前下一步：对齐18页文案、来源脚注和双部分演讲备注；制作P02/P04/P08/P17四张16:9样张验收后，再分批生成可编辑PPTX。所有文字必须使用微软雅黑。当前尚无最终PPTX。
+- [首批四页样板文案与双部分Notes](reports/presentation/Russia-Thermal-PPT-v1.1-pilot-pages-P02-P04-P08-P17-2026-12-02.md)：P02/P04/P08/P17已按v1.1更新。
+- 当前下一步：生成这四张16:9视觉样张并验收；通过后完成其余14页文案/Notes对齐，再分批生成可编辑PPTX。所有文字必须使用微软雅黑。当前尚无最终PPTX。
 
 ## 历史阶段记录：S5 WP1/WP2（已完成）
 
