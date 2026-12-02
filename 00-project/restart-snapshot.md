@@ -4,8 +4,8 @@ DO NOT EDIT - GENERATED FROM CANONICAL OBJECTS
 
 - authority: AUTHORITATIVE_V2_1_MAIN
 - mode: PHASE1_PUBLIC_EVIDENCE_RESEARCH
-- phase: S8_P02_P08_EDITORIAL_REDESIGN_V2_REVIEW
-- next: User review of the new editorial P02/P08 pages; if accepted, redesign P04/P17 in the same design language, then finish content/Notes alignment and only then begin batch production.
+- phase: S8_P02_P08_ACCEPTED_P04_P17_REVIEW
+- next: User review of P04/P17 editorial pilot; if accepted, lock the four page-role anchors, align the remaining 14 pages and their Notes, then begin batch production.
 
 ## Directions
 
