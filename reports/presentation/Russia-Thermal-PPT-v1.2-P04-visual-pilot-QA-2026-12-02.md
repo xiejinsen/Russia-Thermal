@@ -1,7 +1,7 @@
 # Russia-Thermal PPT v1.2｜P04 机构网络图视觉样板与 QA
 
 **日期：** 2026-12-02  
-**状态：** PNG_RENDERED / SVG_XML_VALID / CONTENT_REVIEW_PASS / USER_VISUAL_REVIEW_PENDING  
+**状态：** PNG_RENDERED / SVG_XML_VALID / CONTENT_REVIEW_PASS / USER_VISUAL_ACCEPTED  
 **页面：** P04 科研机构与实验室分布  
 **画布：** 1920 × 1080（16:9）  
 **内容基线：** [七页样板内容合同](./Russia-Thermal-PPT-v1.2-seven-page-pilot-content-contract-2026-12-02.md)  
@@ -61,4 +61,4 @@
 
 ## 6. 下一步
 
-先由用户审阅P04的机构层级、城市分布、信息密度和文字清晰度。通过后继续制作P06实验测量链；七页视觉样板全部通过后，再进入SlidePoise image-to-PPTX和可编辑性QA。
+用户已确认P04的机构层级、城市分布、信息密度和文字清晰度符合预期。下一步审阅P06实验诊断页；通过后继续制作P08、P09、P16和P18。七页视觉样板全部通过后，再进入SlidePoise image-to-PPTX和可编辑性QA。
