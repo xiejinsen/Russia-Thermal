@@ -1,9 +1,11 @@
+> **正式汇报语言 v2（2026-12-02，优先执行）：** 用户新增要求：领导/专家材料中的正文、图表、页脚和 Speaker Notes 不得出现 P1/P2、RESERVE/WATCH/HOLD、G0–G5、M0–M3、L0–L2、PAPER-RU / CLM 等研究过程编号和内部状态码；文字要自然、具体，避免模板化和 AI 味。本文件下方较早版本中的这些标记只用于内部研究追溯，**不得复制到正式 PPT 或 Notes**。当前投影文字与 Notes 已按新规范重写，执行 [PRESENTATION-LANGUAGE-STANDARD](./PRESENTATION-LANGUAGE-STANDARD.md)，验收记录见 [Audience Language v2 QA](./Russia-Thermal-PPT-v1.1-P02-P04-P08-P17-audience-language-v2-QA-2026-12-02.md)。
+
 > **视觉版本说明（2026-12-02）：** 本文件继续作为 P02/P04/P08/P17 的内容与双部分 Notes 合同；其中早期视觉建议不再是当前视觉规范。首轮卡片式样板已被用户拒绝。P02/P08 的当前视觉版本见 [Editorial Redesign v2 QA](./Russia-Thermal-PPT-v1.1-P02-P08-editorial-redesign-v2-QA-2026-12-02.md)；P04/P17 尚待按各自内容角色重新设计。
 
 # Russia-Thermal PPT v1.1｜首批四张样板页内容合同（P02 / P04 / P08 / P17）
 
 **日期：** 2026-12-02  
-**状态：** CONTENT_AND_NOTES_CONTRACT / INITIAL_VISUAL_LAYOUT_SUPERSEDED  
+**状态：** HISTORICAL_CONTENT_CONTRACT / AUDIENCE_LANGUAGE_V2_SUPERSEDES_FOR_PRESENTATION  
 **内容权威：** [最终研究报告 v1.1](../russia-thermal-final-research-report-2026-12-01.md)  
 **制作约束：** [PPT v1.1 总体制作契约](./Russia-Thermal-PPT-v1.1-content-reconciliation-and-production-contract-2026-12-02.md)  
 **字体：** 所有 PPT 文本对象、图表文字和 Speaker Notes 必须为 Microsoft YaHei（微软雅黑）。
