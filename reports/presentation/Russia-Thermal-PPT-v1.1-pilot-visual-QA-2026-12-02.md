@@ -1,3 +1,5 @@
+> **SUPERSEDED / NOT ACCEPTED AS VISUAL BASELINE (2026-12-02):** The user judged this first card-grid pilot to have a strong AI-generated layout feel. Do not reuse its repeated-card visual system for production. P02 and P08 have been reworked in the editorial v2 pilot; P04 and P17 still require page-specific redesign. See [P02/P08 Editorial Redesign v2 QA](./Russia-Thermal-PPT-v1.1-P02-P08-editorial-redesign-v2-QA-2026-12-02.md).
+
 # S8｜P02 / P04 / P08 / P17 视觉样板构建与 QA（2026-12-02）
 
 **状态：** PILOT_RENDERED / STRUCTURAL_QA_PASS / USER_VISUAL_ACCEPTANCE_PENDING  
