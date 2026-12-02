@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#F7F8FA"/>
+  <g font-family="Microsoft YaHei" text-rendering="geometricPrecision">
+    <text x="96" y="59" font-size="19" font-weight="600" fill="#174478">俄罗斯热管理科研能力调研</text>
+    <text x="1824" y="59" text-anchor="end" font-size="17" fill="#647386">2026.12.02  ·  公开资料整理</text>
+    <line x1="96" y1="82" x2="1824" y2="82" stroke="#CBD4DE" stroke-width="2"/>
+    <text x="96" y="181" font-size="59" font-weight="700" fill="#102C55">俄罗斯热管理科研力量</text>
+    <text x="96" y="232" font-size="43" font-weight="700" fill="#102C55">分布在多支专业团队，形成不同类型的研究积累</text>
+    <text x="96" y="278" font-size="24" fill="#5B6B7D">从实验诊断、两相流与热管研究，到表面工程和理论建模</text>
+    <line x1="1160" y1="350" x2="1160" y2="805" stroke="#C7D1DC" stroke-width="2"/>
+    <text x="96" y="374" font-size="18" font-weight="700" fill="#2473B6">总体认识</text>
+    <rect x="96" y="390" width="4" height="84" fill="#2473B6"/>
+    <text x="120" y="420" font-size="34" font-weight="700" fill="#172B45">俄罗斯相关研究不是一个统一的“热管理平台”，</text>
+    <text x="120" y="466" font-size="31" font-weight="500" fill="#34465C">而是分布在科学院研究所和高校中的多支专业团队。</text>
+    <line x1="96" y1="510" x2="1118" y2="510" stroke="#C9D3DE" stroke-width="2"/>
+    <text x="96" y="554" font-size="24" font-weight="700" fill="#174478">实验诊断</text>
+    <text x="294" y="554" font-size="22" fill="#3F5064">高速热像、光学成像，观察沸腾与局部干斑演化</text>
+    <line x1="96" y1="578" x2="1118" y2="578" stroke="#D7DEE6" stroke-width="1"/>
+    <text x="96" y="624" font-size="24" font-weight="700" fill="#174478">两相流与输运</text>
+    <text x="294" y="624" font-size="22" fill="#3F5064">气液界面、液膜流动、毛细输运与热管运行边界</text>
+    <line x1="96" y1="648" x2="1118" y2="648" stroke="#D7DEE6" stroke-width="1"/>
+    <text x="96" y="694" font-size="24" font-weight="700" fill="#174478">表面与长期运行</text>
+    <text x="294" y="694" font-size="22" fill="#3F5064">表面处理、润湿性、长期运行和吸液芯研究</text>
+    <line x1="96" y1="718" x2="1118" y2="718" stroke="#D7DEE6" stroke-width="1"/>
+    <text x="96" y="764" font-size="24" font-weight="700" fill="#174478">理论与建模</text>
+    <text x="294" y="764" font-size="22" fill="#3F5064">解析解、稳定性分析和两相传热模型</text>
+    <line x1="96" y1="790" x2="1118" y2="790" stroke="#C9D3DE" stroke-width="2"/>
+    <text x="1220" y="374" font-size="18" font-weight="700" fill="#2473B6">已建档的研究对象范围</text>
+    <text x="1220" y="477" font-size="72" font-weight="700" fill="#102C55">34</text>
+    <text x="1375" y="432" font-size="25" font-weight="700" fill="#172B45">项</text>
+    <text x="1375" y="467" font-size="20" fill="#536478">已归类的俄罗斯热管理</text>
+    <text x="1375" y="495" font-size="20" fill="#536478">相关研究能力</text>
+    <line x1="1220" y1="521" x2="1824" y2="521" stroke="#D7DEE6" stroke-width="1"/>
+    <text x="1220" y="627" font-size="72" font-weight="700" fill="#102C55">28</text>
+    <text x="1375" y="582" font-size="25" font-weight="700" fill="#172B45">家</text>
+    <text x="1375" y="617" font-size="20" fill="#536478">已识别能力所有者</text>
+    <text x="1375" y="645" font-size="20" fill="#536478">根机构，均已建立档案</text>
+    <line x1="1220" y1="671" x2="1824" y2="671" stroke="#D7DEE6" stroke-width="1"/>
+    <text x="1220" y="777" font-size="72" font-weight="700" fill="#102C55">25</text>
+    <text x="1375" y="732" font-size="25" font-weight="700" fill="#172B45">家</text>
+    <text x="1375" y="767" font-size="20" fill="#536478">已识别优先学术</text>
+    <text x="1375" y="795" font-size="20" fill="#536478">根机构，均已建立档案</text>
+    <line x1="96" y1="835" x2="1824" y2="835" stroke="#AEBBC9" stroke-width="2"/>
+    <text x="96" y="880" font-size="18" font-weight="700" fill="#2473B6">建议总部考虑的下一步</text>
+    <text x="96" y="929" font-size="34" font-weight="700" fill="#102C55">批准与选定的俄罗斯研究团队开展有限范围的初步学术交流。</text>
+    <text x="96" y="980" font-size="21" fill="#4D5E72">先了解当前研究、实验条件、人员专长和研究兴趣；具体课题、产品关联及资源投入，交流后再另行论证。</text>
+    <line x1="96" y1="1012" x2="1824" y2="1012" stroke="#D7DEE6" stroke-width="1"/>
+    <text x="96" y="1047" font-size="14" fill="#738195">资料口径：项目公开资料与机构/能力档案整理，截至 2026-12-02。34 / 28 / 25 为项目已识别对象，不代表俄罗斯全国完整统计。</text>
+    <text x="1824" y="1047" text-anchor="end" font-size="16" font-weight="600" fill="#174478">02 / 18</text>
+  </g>
+</svg>
