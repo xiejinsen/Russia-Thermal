@@ -5,7 +5,7 @@ DO NOT EDIT - GENERATED FROM CANONICAL OBJECTS
 - authority: AUTHORITATIVE_V2_1_MAIN
 - mode: PHASE1_PUBLIC_EVIDENCE_RESEARCH
 - phase: S8_P02_P08_EDITORIAL_REDESIGN_V2_REVIEW
-- next: User review of editorial P02/P08 redesign v2; if accepted, redesign P04/P17 with page-specific compositions, then complete remaining content/Notes alignment before any full-deck production.
+- next: User review of the new editorial P02/P08 pages; if accepted, redesign P04/P17 in the same design language, then finish content/Notes alignment and only then begin batch production.
 
 ## Directions
 
