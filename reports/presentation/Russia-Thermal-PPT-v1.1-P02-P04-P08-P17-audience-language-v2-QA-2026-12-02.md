@@ -1,7 +1,9 @@
+> **定位更新（2026-12-02）：** 本 QA 记录的四页样板虽已通过语言、字体、Notes 和渲染检查，但其内容仍以手机产品迁移评估和内部投入门槛为主线。用户已明确将本次汇报目标调整为“向总部介绍俄罗斯热管理研究团队及其科研能力，并申请初步学术交流授权”。因此，本 QA 仅保留技术构建与视觉检查记录，不再作为当前内容验收基线。P02/P04/P17 必须按新定位重写；P08 的实验案例可保留，但应减少产品迁移限制的篇幅。详见 [Capability-first presentation reframing](./2026-12-02-capability-first-presentation-reframing.md)。
+
 # P02 / P04 / P08 / P17｜Audience Language v2 QA
 
 **日期：** 2026-12-02  
-**状态：** RENDERED / CONTENT_AND_NOTES_REWRITTEN / USER_REVIEW_PENDING  
+**状态：** BUILD_QA_PASSED / CONTENT_FRAMING_SUPERSEDED_BY_CAPABILITY_FIRST_OBJECTIVE  
 **依据：** 用户新增要求——正式汇报文字不得有明显 AI 模板感；研究过程编号和状态码不得出现在领导、专家材料中。
 
 ## 1. 本轮修改
