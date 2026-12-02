@@ -4,8 +4,8 @@ DO NOT EDIT - GENERATED FROM CANONICAL OBJECTS
 
 - authority: AUTHORITATIVE_V2_1_MAIN
 - mode: PHASE1_PUBLIC_EVIDENCE_RESEARCH
-- phase: S8_PPT_PILOT_COPY_READY
-- next: Render P02/P04/P08/P17 as 16:9 visual pilots using Microsoft YaHei; review readability, diagrams, arrows and density before approval to produce the full 18-slide deck.
+- phase: S8_PPT_PILOT_RENDERED_WAITING_USER_REVIEW
+- next: User review of the rendered P02/P04/P08/P17 16:9 pilot pages; revise the accepted visual anchor if needed, then align the remaining 14 pages and batch-produce the editable 18-slide deck.
 
 ## Directions
 
