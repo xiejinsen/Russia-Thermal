@@ -1,9 +1,9 @@
-# CURRENT UPDATE — 2026-12-02 S8 four-page PPT visual pilot rendered
+# CURRENT UPDATE — 2026-12-02 S8 P02/P08 editorial redesign v2 rendered
 
 authority: AUTHORITATIVE_V2_1_MAIN
 research_mode: PHASE1_PUBLIC_EVIDENCE_RESEARCH
-current_phase: S8_PPT_PILOT_RENDERED_WAITING_USER_REVIEW
-next_action: User review of the rendered P02/P04/P08/P17 16:9 pilot pages; revise the accepted visual anchor if needed, then align the remaining 14 pages and batch-produce the editable 18-slide deck.
+current_phase: S8_P02_P08_EDITORIAL_REDESIGN_V2_REVIEW
+next_action: User review of the new editorial P02/P08 pages; if accepted, redesign P04/P17 in the same design language, then finish content/Notes alignment and only then begin batch production.
 
 - [S5 WP2 phone baseline normalization matrix v0.1](../analysis/audits/s5-phone-baseline-normalization-matrix-2026-12-01.md): source-level first pass completed for (A) sustained hotspot / UTVC, (B) burst-dryout-rewet-recovery, and (C) multi-source LHP. Numeric claims remain attached to their own apparatus; no cross-device leaderboard created.
 - Main normalization findings: China has the most phone-proximate public UTVC/device-stack evidence (0.31/0.41 mm micromembrane UTVC, 0.39/0.4 mm sealed UTVC and smartphone-display stack); global internal T/P instrumentation plus saturation-aware transient models already provide strong dryout/rewet ground truth and prediction baselines; China dual/multi-evaporator LHP work refutes broad Russian uniqueness in operating-limit physics but remains laptop/bench scale.
@@ -19,7 +19,8 @@ next_action: User review of the rendered P02/P04/P08/P17 16:9 pilot pages; revis
 - User has reviewed the regenerated Word report and considers it broadly acceptable; S7 Word formatting is no longer the primary workstream. The next deliverable is the leadership PPT, not another Word redesign.
 - [S8 PPT v1.1 content reconciliation and production contract](../reports/presentation/Russia-Thermal-PPT-v1.1-content-reconciliation-and-production-contract-2026-12-02.md): reconciles the legacy October 18-slide storyboard against the December 1 final report, maps all 18 pages to current claims and the 13-figure asset bank, and defines pilot/production gates.
 - [P02/P04/P08/P17 pilot page copy and dual-part Notes](../reports/presentation/Russia-Thermal-PPT-v1.1-pilot-pages-P02-P04-P08-P17-2026-12-02.md): refreshed against report v1.1.
-- [Four-page visual pilot QA](../reports/presentation/Russia-Thermal-PPT-v1.1-pilot-visual-QA-2026-12-02.md): 4-page native-editable 16:9 PPTX and PDF/PNG renders generated; structure/font/Notes/bounds checks pass; Microsoft YaHei Windows Office rendering and user visual acceptance remain pending.
+- [First four-page card-grid pilot QA](../reports/presentation/Russia-Thermal-PPT-v1.1-pilot-visual-QA-2026-12-02.md): retained as history only; user rejected this visual direction as AI-like. Do not reuse it as the production baseline.
+- [P02/P08 editorial redesign v2 QA](../reports/presentation/Russia-Thermal-PPT-v1.1-P02-P08-editorial-redesign-v2-QA-2026-12-02.md): new asymmetrical editorial P02 and scientific-evidence P08 are rendered; 228 font declarations, Notes, bounds and PDF/PNG checks pass. User review pending; P04/P17 still need redesign.
 - Project-wide Office font rule is now mandatory: [Microsoft YaHei font standard](../reports/presentation/OFFICE-FONT-STANDARD.md). All DOCX runs/styles/defaults and editable SVG text must explicitly use Microsoft YaHei; future PPTX themes, every text run, charts, tables, masters and notes must do the same.
 - S7 DOCX and figure bank are complete: [formal Word report](../reports/russia-thermal-final-research-report-2026-12-01-v1.1.docx), [13-figure SVG/PNG asset bundle](../reports/russia-thermal-report-figure-assets-v1.1.zip), [figure register and previews](../reports/figures/russia-thermal-v1.1/README.md), [S7 build audit](../analysis/audits/s7-final-report-docx-and-figure-asset-build-2026-12-01.md). The regenerated DOCX embeds 13 SVG primary figure layers plus 13 PNG compatibility fallbacks; every Word run/style/default and all SVG text passed explicit Microsoft YaHei font QA. CI build and validation passed. Word TOC must be updated on first open.
 - S7 Word report has been reviewed by the user and is broadly acceptable; no further Word redesign is on the critical path. Current next action is S8: align the 18-slide narrative and Notes to report v1.1, then render P02/P04/P08/P17 pilot slides.
