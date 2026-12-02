@@ -1,7 +1,7 @@
-# Russia-Thermal 领导汇报 PPT｜v1.1 内容对齐与制作契约
+# Russia-Thermal 领导汇报 PPT｜内容对齐与制作契约（v1.2能力优先架构）
 
 **日期：** 2026-12-02  
-**状态：** FOUR_PAGE_AUDIENCE_LANGUAGE_V2_RENDERED / USER_REVIEW_PENDING / NOT_FULL_DECK_BUILT  
+**状态：** CAPABILITY_FIRST_STORYBOARD_V1_2_DEFINED / SLIDE_COPY_REBUILD_PENDING / NOT_FULL_DECK_BUILT  
 **权威内容基线：** `reports/russia-thermal-final-research-report-2026-12-01.md`（v1.1）  
 **交付目标：** 18 页领导汇报；可编辑 PPTX、逐页双部分 Speaker Notes、PDF 审阅版、逐页 PNG、可复现源文件。  
 **字体硬约束：** 全部使用 Microsoft YaHei（微软雅黑），详见 [OFFICE-FONT-STANDARD.md](./OFFICE-FONT-STANDARD.md)。
@@ -15,7 +15,7 @@
 来源优先级：
 
 1. **研究事实、技术判断、方向状态、授权边界：** 2026-12-01 最终研究报告 v1.1 及其对应 S5/S6 审计。
-2. **PPT 的 18 页顺序、讲述节奏、原始逐页 Notes 和视觉语义：** 2026-10-09/10 Gate 0–2 设计文件；只继承仍与 v1.1 一致的部分。
+2. **PPT 的18页顺序、讲述节奏和页面职责：** [PPT v1.2科研能力优先整体设计](./Russia-Thermal-PPT-v1.2-capability-first-storyboard-2026-12-02.md)；旧版10月Gate 0–2文件只用于追溯仍可复用的来源和备注，不再决定当前叙事。
 3. **图表：** `reports/figures/russia-thermal-v1.1/` 的 13 张 SVG/PNG、CSV register 和 README；逐图使用必须遵守来源与边界。
 4. **Office 字体：** [OFFICE-FONT-STANDARD.md](./OFFICE-FONT-STANDARD.md)，优先于所有模板、主题和工具默认设置。
 
@@ -41,7 +41,7 @@
 
 本次汇报的管理请求是批准有限范围的初步学术交流。交流后再确认研究兴趣、条件和双方可能共同研究的问题；后续具体课题、产品关联、预算和合作形式另行论证、另行报批。
 
-## 3. 18 页逐页内容刷新契约
+## 3. 18 页逐页内容刷新契约（按 v1.2 Storyboard）
 
 | 页码 | 页面职责 / 建议标题 | 必须按 v1.1 更新或强调的内容 | 推荐图表 / 视觉形式 |
 |---|---|---|---|
