@@ -16,14 +16,14 @@
 
 - [Microsoft YaHei字体标准](../reports/presentation/OFFICE-FONT-STANDARD.md)：所有Word/PPT文字对象一律使用微软雅黑，禁止依赖主题默认字体或静默替换。Word生成器已增加全Run/样式/默认字体覆盖；图表SVG作为Office主资产，显式声明Microsoft YaHei。后续PPT制作必须对主题、每个文本Run、图表、母版、备注和表格执行同样约束。
 
-## S7 当前交付（2026-12-01）
+## S7 已完成交付记录（2026-12-01）
 
 - [正式 Word 报告 v1.1](../reports/russia-thermal-final-research-report-2026-12-01-v1.1.docx)：以审计通过的 Markdown v1.1 为唯一内容基线，包含13张高分辨率图表。
 - [图表资产 ZIP](../reports/russia-thermal-report-figure-assets-v1.1.zip)：13张PNG预览、13张SVG矢量源、图表注册表和生成脚本。
 - [图表资产目录](../reports/figures/russia-thermal-v1.1/README.md)：逐图说明来源、边界和PPT复用建议。
 - [S7构建审计](../analysis/audits/s7-final-report-docx-and-figure-asset-build-2026-12-01.md)：DOCX结构、嵌入图片和资产包校验均通过；代表性图表已做视觉检查。
-- 首次用Word打开时，右键目录并选择“更新域 → 更新整个目录”。仍需在安装微软雅黑的目标Word版本检查最终分页、长表跨页和实际字体渲染。
-- 研究结论和组合状态没有变化；没有外联、数据请求或手机硬件PoC授权。下一步先审阅DOCX和图表包，接受后再基于SVG/CSV/源脚本制作领导汇报PPT。
+- 用户已审阅正式 Word 报告并认为整体差不多可用；S7 Word 格式工作不再是当前关键路径。若最终归档前需要，可在安装微软雅黑的 Word 环境做一次轻量分页/字体渲染复核，但不阻塞 S8。
+- 首次打开时如目录未刷新，右键目录并选择“更新域 → 更新整个目录”。研究结论和组合状态没有变化；没有外联、数据请求或手机硬件 PoC 授权。当前按上方 S8 契约推进领导汇报 PPT。
 
 ## S6研究基线与历史审计记录
 
