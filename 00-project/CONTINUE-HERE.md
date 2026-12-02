@@ -1,20 +1,20 @@
 # 当前接续入口（2026-12-02）｜S8 科研能力优先的18页汇报整体重设计
 
-## 当前阶段：P02视觉方向已确认；P04机构网络图视觉初稿已生成，等待审阅
+## 当前阶段：P02与P04视觉方向已确认；P06实验诊断页初稿已生成，等待审阅
 
 - **用户已明确本次汇报的核心目标：** 向总部领导讲清俄罗斯有哪些热管理研究团队、他们分别研究什么、具备哪些理论/实验/测量/建模/器件研究能力，以及这些能力由哪些公开成果支撑。
 - **这不是手机产品技术转移评估，也不是研发立项。** 不预设老师现有能力必须直接应用于公司产品；没有手机器件验证也不能作为否定科研能力的理由。
 - **本次建议向总部申请的决策：** 是否同意在明确对外口径、交流范围和保密边界后，与选定的俄罗斯研究团队开展第一轮学术交流。交流后再了解老师当前研究、实验条件、人员专长和合作意愿；具体联合研究问题、产品关联、预算和合作形式另行论证、另行报批。
 - **当前权威整体设计：** [PPT v1.2 科研能力优先整体设计](../reports/presentation/Russia-Thermal-PPT-v1.2-capability-first-storyboard-2026-12-02.md)。18页分为俄罗斯研究版图、代表团队能力、学术交流建议三段；每页内容任务、视觉方式、交流候选和禁用内容均已定义。
-- **七页样板内容合同：** [P02/P04/P06/P08/P09/P16/P18](../reports/presentation/Russia-Thermal-PPT-v1.2-seven-page-pilot-content-contract-2026-12-02.md)。投影文案、图表构图、双部分Speaker Notes、正式来源和事实QA均已起草。P02管理摘要视觉方向已获用户确认；P04机构网络图视觉初稿已生成，等待用户审阅：[P02视觉QA](../reports/presentation/Russia-Thermal-PPT-v1.2-P02-visual-pilot-QA-2026-12-02.md)；[P02 SVG源文件](../reports/presentation/visual-pilots/v1.2/P02-editorial-management-brief.svg)；[P04视觉QA](../reports/presentation/Russia-Thermal-PPT-v1.2-P04-visual-pilot-QA-2026-12-02.md)；[P04 SVG源文件](../reports/presentation/visual-pilots/v1.2/P04-institution-network.svg)。
+- **七页样板内容合同：** [P02/P04/P06/P08/P09/P16/P18](../reports/presentation/Russia-Thermal-PPT-v1.2-seven-page-pilot-content-contract-2026-12-02.md)。投影文案、图表构图、双部分Speaker Notes、正式来源和事实QA均已起草。P02管理摘要视觉方向已获用户确认；P04机构网络图视觉初稿已生成，等待用户审阅：[P02视觉QA](../reports/presentation/Russia-Thermal-PPT-v1.2-P02-visual-pilot-QA-2026-12-02.md)；[P02 SVG源文件](../reports/presentation/visual-pilots/v1.2/P02-editorial-management-brief.svg)；[P04视觉QA](../reports/presentation/Russia-Thermal-PPT-v1.2-P04-visual-pilot-QA-2026-12-02.md)；[P04 SVG源文件](../reports/presentation/visual-pilots/v1.2/P04-institution-network.svg)；[P06视觉QA](../reports/presentation/Russia-Thermal-PPT-v1.2-P06-visual-pilot-QA-2026-12-02.md)；[P06 SVG源文件](../reports/presentation/visual-pilots/v1.2/P06-lab13-experimental-diagnostics.svg)。
 - **当前权威执行契约：** [PPT v1.1 内容对齐与制作契约](../reports/presentation/Russia-Thermal-PPT-v1.1-content-reconciliation-and-production-contract-2026-12-02.md)。（用于制作和验收约束；逐页结构以 v1.2 Storyboard 为准）。
 - **定位调整记录：** [从产品迁移评估转为科研能力介绍](../reports/presentation/2026-12-02-capability-first-presentation-reframing.md)。
 - **正式汇报语言规范：** [PRESENTATION-LANGUAGE-STANDARD](../reports/presentation/PRESENTATION-LANGUAGE-STANDARD.md)。正文、图表、页脚和 Speaker Notes 不得出现研究过程编号、内部状态码和来源档案号；文字自然、具体，避免 AI 模板感。
 - **原第17页“是否值得继续投入”不再适用。** 它以数据门槛、手机可观测性和阶段验证为核心，与本次目标不符。改为“下一步建议：与代表性俄罗斯研究团队开展初步学术交流”。
 - **第18页决策请求同步修改：** 申请总部批准有限范围的初步学术交流；本次不请求研发预算、硬件概念验证、联合课题立项或合同/IP安排。
 - **其他页面也需要随之调整：** P02从“手机适用性判断”改为研究能力总览；P04改为研究对象、方法、代表成果和可确认能力；减少以中国/国际基线和手机迁移为主线的页面；P08保留为实验能力案例，但不让产品迁移限制占据主导。
-- **原四页 Audience Language v2 PPTX 已被 v1.2 科研能力优先内容取代。P02已按新定位重制并获用户视觉确认；P04已按新定位完成机构网络图视觉初稿，等待审阅；P17的页面角色改为第一轮学术交流议程，后续按v1.2内容合同执行；P08保留主要实验内容并调整边界表达。不得直接以原四页版本继续批量生产。
-- **下一步执行：** P02的Editorial v2视觉方向已获用户确认。当前审阅P04机构网络图的城市分布、机构层级和团队边界；通过后继续制作P06（实验测量链）、P08（长期运行时间轴）、P09（理论建模链）、P16（人员矩阵）和P18（决策请求页）。七页视觉通过后，再进入SlidePoise image-to-PPTX转换与可编辑性QA；确认前不批量制作其余11页。
+- **原四页 Audience Language v2 PPTX 已被 v1.2 科研能力优先内容取代。P02已按新定位重制并获用户视觉确认；P04已按新定位完成机构网络图视觉样板并获用户认可；P06已按新定位完成实验诊断视觉初稿，等待审阅；P17的页面角色改为第一轮学术交流议程，后续按v1.2内容合同执行；P08保留主要实验内容并调整边界表达。不得直接以原四页版本继续批量生产。
+- **下一步执行：** P02的Editorial v2视觉方向已获用户确认。当前审阅P06实验诊断页的装置示意准确性、双通道测量表达和信息层级；通过后继续制作P08（长期运行时间轴）、P09（理论建模链）、P16（人员矩阵）和P18（决策请求页）。七页视觉通过后，再进入SlidePoise image-to-PPTX转换与可编辑性QA；确认前不批量制作其余11页。
 - 正式 Word 报告 v1.1 是研究审计底稿，保留内部方向/状态标签便于追溯；如需面向领导分发读者版，应单独制作，不覆盖审计底稿。
 
 ## 全局Office字体硬性要求
