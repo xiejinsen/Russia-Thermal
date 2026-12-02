@@ -1,13 +1,14 @@
 # Russia-Thermal｜俄罗斯智能手机热管理科研洞察
 
-## 当前阶段（2026-12-01）：S7 正式报告与图表资产完成
+## 当前阶段（2026-12-02）：S8 领导汇报 PPT 内容对齐与制作
 
 - [俄罗斯热管理技术与科研能力综合研究报告（v1.1）](reports/russia-thermal-final-research-report-2026-12-01.md)：已完成事实/来源审计、关键基线补强、专利边界补充和技术表达修订；不代表手机级实证或合作授权。
 - [正式 Word 报告 v1.1](reports/russia-thermal-final-research-report-2026-12-01-v1.1.docx)：完整正文，13张图表以微软雅黑字体SVG为主图层，另含PNG兼容回退；Word正文、样式和默认字体均显式指定微软雅黑。
 - [图表资产包](reports/russia-thermal-report-figure-assets-v1.1.zip)：13张SVG矢量源、13张PNG预览、CSV图表注册表及生成脚本，供后续PPT复用。
 - [图表资产目录与逐图说明](reports/figures/russia-thermal-v1.1/README.md)；[S7构建审计](analysis/audits/s7-final-report-docx-and-figure-asset-build-2026-12-01.md)。
 - **Office字体硬性规范**：[Word/PPT全部使用微软雅黑（Microsoft YaHei）](reports/presentation/OFFICE-FONT-STANDARD.md)，禁止混用或依赖主题默认字体。
-- 下一步：在安装微软雅黑的Word环境检查分页、长表跨页和字体渲染；确认后进入领导汇报PPT制作，并逐个文本对象执行同一字体规范。
+- **PPT 当前执行契约：** [18页PPT v1.1内容对齐与制作契约](reports/presentation/Russia-Thermal-PPT-v1.1-content-reconciliation-and-production-contract-2026-12-02.md)。旧版10月逐页设计必须以12月1日最终报告v1.1校准，不能直接沿用。
+- 当前下一步：对齐18页文案、来源脚注和双部分演讲备注；制作P02/P04/P08/P17四张16:9样张验收后，再分批生成可编辑PPTX。所有文字必须使用微软雅黑。当前尚无最终PPTX。
 
 ## 历史阶段记录：S5 WP1/WP2（已完成）
 
