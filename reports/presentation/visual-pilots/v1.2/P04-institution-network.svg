@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#F7F8FA"/>
+  <g font-family="Microsoft YaHei" text-rendering="geometricPrecision">
+    <text x="96" y="59" font-size="19" font-weight="600" fill="#174478">俄罗斯热管理科研能力调研</text>
+    <text x="1824" y="59" text-anchor="end" font-size="17" fill="#647386">2026.12.02  ·  公开资料整理</text>
+    <line x1="96" y1="82" x2="1824" y2="82" stroke="#CBD4DE" stroke-width="2"/>
+    <text x="96" y="167" font-size="49" font-weight="700" fill="#102C55">俄罗斯热管理研究力量分布在多个专业机构和实验室</text>
+    <text x="96" y="211" font-size="27" fill="#5B6B7D">机构、具体团队与研究主题需要对应起来看</text>
+    <text x="1824" y="211" text-anchor="end" font-size="18" font-weight="700" fill="#2473B6">主要研究节点</text>
+    <text x="96" y="278" font-size="17" font-weight="700" fill="#647386">西部</text>
+    <text x="1824" y="278" text-anchor="end" font-size="17" font-weight="700" fill="#647386">西伯利亚</text>
+    <text x="960" y="278" text-anchor="middle" font-size="17" fill="#647386">按城市由西向东排列 · 位置示意，非比例地图</text>
+    <line x1="232" y1="320" x2="1682" y2="320" stroke="#AEBBC9" stroke-width="3"/>
+    <g fill="#102C55" font-size="19" font-weight="700" text-anchor="middle">
+      <text x="232" y="302">大诺夫哥罗德</text><text x="522" y="302">莫斯科</text>
+      <text x="812" y="302">叶卡捷琳堡</text><text x="1102" y="302">新西伯利亚</text>
+      <text x="1392" y="302">托木斯克</text><text x="1682" y="302">克拉斯诺亚尔斯克</text>
+    </g>
+    <g fill="#2473B6" stroke="#FFFFFF" stroke-width="3">
+      <circle cx="232" cy="320" r="9"/><circle cx="522" cy="320" r="9"/>
+      <circle cx="812" cy="320" r="9"/><circle cx="1102" cy="320" r="9"/>
+      <circle cx="1392" cy="320" r="9"/><circle cx="1682" cy="320" r="9"/>
+    </g>
+    <g stroke="#B9C6D3" stroke-width="2">
+      <line x1="232" y1="332" x2="232" y2="374"/><line x1="522" y1="332" x2="522" y2="374"/>
+      <line x1="812" y1="332" x2="812" y2="374"/><line x1="1102" y1="332" x2="1102" y2="374"/>
+      <line x1="1392" y1="332" x2="1392" y2="374"/><line x1="1682" y1="332" x2="1682" y2="374"/>
+    </g>
+    <g stroke="#DDE3EA" stroke-width="1">
+      <line x1="376" y1="382" x2="376" y2="690"/><line x1="666" y1="382" x2="666" y2="690"/>
+      <line x1="956" y1="382" x2="956" y2="690"/><line x1="1246" y1="382" x2="1246" y2="690"/>
+      <line x1="1536" y1="382" x2="1536" y2="690"/>
+    </g>
+    <!-- Veliky Novgorod -->
+    <text x="96" y="421" font-size="27" font-weight="700" fill="#102C55">NovSU</text>
+    <text x="96" y="454" font-size="16" font-weight="700" fill="#2473B6">大学研究团队</text>
+    <line x1="96" y1="466" x2="346" y2="466" stroke="#DDE3EA"/>
+    <text x="96" y="520" font-size="22" font-weight="700" fill="#174478">电渗泵</text>
+    <text x="96" y="554" font-size="19" fill="#3F5064">主动毛细输运</text>
+    <text x="96" y="591" font-size="17" fill="#3F5064">关注主动驱动下的液体输运，</text>
+    <text x="96" y="618" font-size="17" fill="#3F5064">与被动毛细结构研究路线不同。</text>
+    <!-- Moscow -->
+    <text x="386" y="421" font-size="27" font-weight="700" fill="#102C55">MPEI</text>
+    <text x="386" y="454" font-size="19" font-weight="700" fill="#174478">热传递强化研究组</text>
+    <text x="386" y="488" font-size="17" fill="#3F5064">热虹吸 · 表面涂层 · 长期运行</text>
+    <line x1="386" y1="520" x2="636" y2="520" stroke="#DDE3EA"/>
+    <text x="386" y="575" font-size="22" font-weight="700" fill="#102C55">Frumkin Institute</text>
+    <text x="386" y="612" font-size="17" fill="#3F5064">表面化学与润湿性研究</text>
+    <text x="386" y="649" font-size="15" fill="#647386">独立研究机构</text>
+    <!-- Yekaterinburg -->
+    <text x="676" y="421" font-size="21" font-weight="700" fill="#102C55">乌拉尔分院热物理研究所</text>
+    <text x="676" y="454" font-size="19" font-weight="700" fill="#174478">热传递器件实验室</text>
+    <line x1="676" y1="466" x2="926" y2="466" stroke="#DDE3EA"/>
+    <text x="676" y="520" font-size="21" font-weight="700" fill="#102C55">环路热管（LHP）</text>
+    <text x="676" y="557" font-size="18" fill="#3F5064">设计 · 启动 · 运行边界</text>
+    <text x="676" y="597" font-size="17" fill="#3F5064">持续开展器件与运行机理研究</text>
+    <!-- Novosibirsk -->
+    <text x="966" y="421" font-size="21" font-weight="700" fill="#102C55">Kutateladze 热物理研究所</text>
+    <text x="966" y="454" font-size="16" font-weight="700" fill="#2473B6">两条独立实验室研究线</text>
+    <line x1="966" y1="466" x2="1216" y2="466" stroke="#DDE3EA"/>
+    <circle cx="971" cy="495" r="5.5" fill="#2473B6"/>
+    <text x="986" y="505" font-size="20" font-weight="700" fill="#174478">Lab 1.3</text>
+    <text x="986" y="536" font-size="16" fill="#3F5064">介电液体沸腾、干斑演化</text>
+    <text x="986" y="561" font-size="16" fill="#3F5064">与高速实验诊断</text>
+    <line x1="986" y1="570" x2="1216" y2="570" stroke="#DDE3EA"/>
+    <circle cx="971" cy="597" r="5.5" fill="#477F8C"/>
+    <text x="986" y="608" font-size="20" font-weight="700" fill="#174478">Lab 6.6</text>
+    <text x="986" y="639" font-size="16" fill="#3F5064">气液剪切液膜、流型</text>
+    <text x="986" y="664" font-size="16" fill="#3F5064">与自由表面失稳</text>
+    <!-- Tomsk -->
+    <text x="1256" y="421" font-size="27" font-weight="700" fill="#102C55">TPU</text>
+    <text x="1256" y="454" font-size="19" font-weight="700" fill="#174478">激光表面加工</text>
+    <text x="1256" y="488" font-size="17" fill="#3F5064">润湿性调控与沸腾研究</text>
+    <line x1="1256" y1="520" x2="1506" y2="520" stroke="#DDE3EA"/>
+    <text x="1256" y="575" font-size="25" font-weight="700" fill="#102C55">TSU</text>
+    <text x="1256" y="612" font-size="18" font-weight="700" fill="#174478">对流热质传递实验室</text>
+    <text x="1256" y="647" font-size="16" fill="#3F5064">PCM · 通道流动 · 瞬态换热建模</text>
+    <!-- Krasnoyarsk -->
+    <text x="1546" y="421" font-size="27" font-weight="700" fill="#102C55">ICM</text>
+    <text x="1546" y="454" font-size="16" font-weight="700" fill="#2473B6">同一研究所内的两条研究线</text>
+    <line x1="1546" y1="466" x2="1796" y2="466" stroke="#DDE3EA"/>
+    <text x="1546" y="520" font-size="19" font-weight="700" fill="#174478">力学微分方程系</text>
+    <text x="1546" y="554" font-size="16" fill="#3F5064">两相蒸发 · 热毛细对流</text>
+    <text x="1546" y="579" font-size="16" fill="#3F5064">与稳定性建模</text>
+    <line x1="1546" y1="590" x2="1796" y2="590" stroke="#DDE3EA"/>
+    <text x="1546" y="636" font-size="19" font-weight="700" fill="#174478">电子热管理研究线</text>
+    <text x="1546" y="670" font-size="16" fill="#3F5064">平板热管 · LTCC模块热集成</text>
+    <!-- Secondary nodes -->
+    <line x1="96" y1="720" x2="1824" y2="720" stroke="#AEBBC9" stroke-width="2"/>
+    <text x="96" y="773" font-size="18" font-weight="700" fill="#2473B6">其他纳入调研的研究节点</text>
+    <g font-size="19" font-weight="700" fill="#102C55">
+      <text x="96" y="811">BMSTU</text><text x="386" y="811">UUST</text><text x="676" y="811">ITMO</text>
+      <text x="966" y="811">MISIS</text><text x="1256" y="811">TsAGI</text><text x="1546" y="811">PNRPU</text>
+    </g>
+    <g font-size="16" fill="#3F5064">
+      <text x="96" y="840">吸液芯结构</text><text x="386" y="840">微通道与电子冷却</text><text x="676" y="840">器件毛细冷却</text>
+      <text x="966" y="840">固态热管理材料</text><text x="1256" y="840">气动声学</text><text x="1546" y="840">流动测量</text>
+    </g>
+    <!-- Interpretation -->
+    <line x1="96" y1="858" x2="1824" y2="858" stroke="#DDE3EA"/>
+    <text x="96" y="922" font-size="27" font-weight="700" fill="#102C55">机构归属要分清，研究关系不能画成合作关系。</text>
+    <text x="96" y="958" font-size="18" fill="#3F5064">Kutateladze 的两个实验室、ICM 的两条研究线分别呈现；TPU、TSU 与 Frumkin Institute 也各自独立。</text>
+    <text x="96" y="990" font-size="16" fill="#647386">Frumkin Institute 与 TPU 仅按相关论文/项目中的跨机构联系记录，不代表同一机构或已确认合作。</text>
+    <line x1="96" y1="1012" x2="1824" y2="1012" stroke="#DDE3EA"/>
+    <text x="96" y="1047" font-size="14" fill="#738195">来源：各机构官方实验室/部门页面、项目页及公开研究记录；具体来源见本页 Notes。</text>
+    <text x="1824" y="1047" text-anchor="end" font-size="16" font-weight="600" fill="#174478">04 / 18</text>
+  </g>
+</svg>
