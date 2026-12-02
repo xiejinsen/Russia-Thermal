@@ -4,8 +4,8 @@ DO NOT EDIT - GENERATED FROM CANONICAL OBJECTS
 
 - authority: AUTHORITATIVE_V2_1_MAIN
 - mode: PHASE1_PUBLIC_EVIDENCE_RESEARCH
-- phase: S8_CAPABILITY_FIRST_STORYBOARD_REDESIGN
-- next: Build the 18-page slide copy, source notes and visual contracts from the v1.2 capability-first storyboard; create seven representative page pilots before full production.
+- phase: S8_SEVEN_PAGE_PILOT_CONTENT_CONTRACT_COMPLETE
+- next: Produce the seven representative PNG slide designs from the approved content contract, starting with P02; preserve the accepted Editorial v2 direction and keep text/diagrams editable in the subsequent SlidePoise PPTX.
 
 ## Directions
 
