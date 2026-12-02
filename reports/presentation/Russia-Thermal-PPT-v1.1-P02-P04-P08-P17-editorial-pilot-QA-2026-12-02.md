@@ -1,7 +1,9 @@
+> **后续修订：** 本 QA 记录的是 Audience Language v1 视觉样板。用户新增正式材料语言约束后，四页文字和 Speaker Notes 已重写；当前文本、编号清理和构建检查以 [Audience Language v2 QA](./Russia-Thermal-PPT-v1.1-P02-P04-P08-P17-audience-language-v2-QA-2026-12-02.md) 为准。不得将旧版 P1/P2、G0–G5 等内部符号复制到正式材料。
+
 # P02 / P04 / P08 / P17 Editorial Pilot v1｜构建与 QA
 
 **日期：** 2026-12-02  
-**状态：** P02_P08_USER_ACCEPTED / P04_P17_RENDERED_AWAITING_USER_REVIEW  
+**状态：** SUPERSEDED_BY_AUDIENCE_LANGUAGE_V2  
 **内容基线：** 2026-12-01 最终研究报告 v1.1  
 **视觉基线：** 用户已明确接受 P02 / P08 Editorial Redesign v2  
 **范围：** 四张代表页；不是最终 18 页汇报。
