@@ -4,8 +4,8 @@ DO NOT EDIT - GENERATED FROM CANONICAL OBJECTS
 
 - authority: AUTHORITATIVE_V2_1_MAIN
 - mode: PHASE1_PUBLIC_EVIDENCE_RESEARCH
-- phase: S8_CAPABILITY_FIRST_PRESENTATION_REFRAME
-- next: Rewrite the 18-page narrative around Russian thermal-management research teams and their capabilities; replace the investment/phone-validation gate with a request for authorization to conduct initial academic exchanges; then rebuild representative slides.
+- phase: S8_CAPABILITY_FIRST_STORYBOARD_REDESIGN
+- next: Build the 18-page slide copy, source notes and visual contracts from the v1.2 capability-first storyboard; create seven representative page pilots before full production.
 
 ## Directions
 
