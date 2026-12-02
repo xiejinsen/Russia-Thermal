@@ -1,16 +1,18 @@
-# 当前接续入口（2026-12-02）｜S8四页视觉样板已生成，待验收
+# 当前接续入口（2026-12-02）｜S8 P02/P08 编辑式重设计 v2 待验收
 
-## 当前阶段：S8｜P02 / P04 / P08 / P17 视觉样板已渲染，待用户验收
+## 当前阶段：S8｜P02 / P08 已完成编辑式重设计 v2，待用户验收
 
 - 用户已初步接受正式 Word 报告；不再把重复调整 Word 版式作为当前主线。
 - **当前权威执行契约：** [PPT v1.1 内容对齐与制作契约](../reports/presentation/Russia-Thermal-PPT-v1.1-content-reconciliation-and-production-contract-2026-12-02.md)。
 - **首批四页文案已更新：** [P02 / P04 / P08 / P17 投影文案与双部分 Notes](../reports/presentation/Russia-Thermal-PPT-v1.1-pilot-pages-P02-P04-P08-P17-2026-12-02.md)。管理结论、科研能力矩阵、P1 原始实验和 G0–G5 验证门槛已按 12 月 1 日报告 v1.1 对齐。
 - 旧版 18 页 Gate 0–2 逐页文案（2026-10-09/10）仍可复用页面结构、Notes 和逻辑，但不得直接作为当前事实源；所有页面以 2026-12-01 研究报告 v1.1 为准。
-- 四张代表页已生成 16:9 原生可编辑视觉样板，并完成 PDF/PNG 渲染：P02 管理决策、P04 科研能力矩阵、P08 原始实验机制证据、P17 G0–G5 验证路线。详见 [四页视觉样板 QA](../reports/presentation/Russia-Thermal-PPT-v1.1-pilot-visual-QA-2026-12-02.md)。当前等待用户验收，不得提前批量制作。
+- 用户明确反馈首轮卡片式样板 AI 感重；该版已标记为 SUPERSEDED，不作为视觉基准。
+- P02 / P08 已完成编辑式重设计 v2：P02 使用非对称管理简报 + 组合台账；P08 使用实验元数据 + 原生可编辑概念剖面 + 证据层级。详见 [P02/P08 Editorial Redesign v2 QA](../reports/presentation/Russia-Thermal-PPT-v1.1-P02-P08-editorial-redesign-v2-QA-2026-12-02.md)。当前等待用户验收。
+- P04 / P17 尚未重做；视觉方向获用户认可后，分别按矩阵/流程页的真实内容设计，不复制 P02/P08 的版式。禁止批量制作剩余页面。
 - 旧 A/B HTML 试制仅作为视觉经验，不代表用户已批准最终视觉系统。吸收 A 的矩阵可读性与 B 的视觉层次，重新做样张并由用户验收。
-- 视觉通过后按 P01–P06、P07–P12、P13–P18 分批完成可编辑 PPTX；Speaker Notes 每页必须包含 Part I 页面解释和 Part II 逐来源解读。
+- 新视觉方向通过后，先重做 P04 / P17 两种不同页面角色，再完成剩余 14 页的内容/Notes 对齐；每页按实际内容选择构图，不统一套卡片模板。Speaker Notes 每页必须包含 Part I 页面解释和 Part II 逐来源解读。
 - **全局字体硬约束：** 所有 PowerPoint 文本对象、图表、母版、表格、脚注、页码和 Speaker Notes 均显式使用 Microsoft YaHei（微软雅黑）；不允许只依赖主题字体。
-- 当前只有四页 pilot PPTX，不是最终 18 页汇报。用户验收通过后，先完成其余 14 页文案/Notes 对齐，再分批生成完整可编辑 PPTX、PDF、18 张 PNG、源文件/脚本和字体/渲染 QA。
+- 当前只有 P02/P08 两页 redesign v2 pilot，不是最终 18 页汇报。P02/P08 视觉验收通过后再制作 P04/P17 样板，全部通过后完成其余页面并生成完整可编辑 PPTX、PDF、18 张 PNG、源文件/脚本和字体/渲染 QA。
 - 管理边界不变：P1 增量价值 NOT MEASURED；P2 数据依赖型储备；没有手机硬件 PoC 或外部接洽授权。
 
 ## 全局Office字体硬性要求
