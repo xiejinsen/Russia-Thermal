@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs>
+  <linearGradient id="fluid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DCECF4" stop-opacity=".72"/><stop offset="1" stop-color="#BBD7E6" stop-opacity=".46"/></linearGradient>
+  <linearGradient id="sapphire" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BDEBF2" stop-opacity=".72"/><stop offset="1" stop-color="#5FC7D9" stop-opacity=".35"/></linearGradient>
+  <linearGradient id="heat" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F4B36D"/><stop offset=".5" stop-color="#E9824E"/><stop offset="1" stop-color="#F4B36D"/></linearGradient>
+  <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2473B6"/></marker>
+  <marker id="arrowCyan" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#39C7DD"/></marker>
+</defs>
+<rect width="1920" height="1080" fill="#F7F8FA"/>
+<g font-family="Microsoft YaHei, sans-serif" text-rendering="geometricPrecision">
+  <text x="96" y="59" font-size="19" font-weight="600" fill="#174478">俄罗斯热管理科研能力调研</text>
+  <text x="1824" y="59" text-anchor="end" font-size="16" font-weight="600" fill="#647386">KUTATELADZE INSTITUTE  ·  LABORATORY 1.3</text>
+  <line x1="96" y1="82" x2="1824" y2="82" stroke="#CBD4DE" stroke-width="2"/>
+  <text x="96" y="153" font-size="45" font-weight="700" fill="#102C55">高速热像与光学成像，让沸腾危机前的干斑演化可以被定量观察</text>
+  <text x="96" y="193" font-size="24" fill="#5B6B7D">介电液体沸腾实验中的局部干燥、临界热流与不可逆传播</text>
+  <text x="96" y="232" font-size="17" fill="#647386">Kutateladze Institute of Thermophysics  ·  Laboratory 1.3  ·  Novosibirsk</text>
+  <line x1="96" y1="254" x2="1824" y2="254" stroke="#AEBBC9" stroke-width="2"/>
+  <g>
+    <text x="96" y="284" font-size="14" font-weight="700" fill="#2473B6">研究对象</text><text x="96" y="318" font-size="19" font-weight="700" fill="#102C55">介电液体池沸腾</text>
+    <line x1="486" y1="272" x2="486" y2="320" stroke="#DDE3EA"/>
+    <text x="530" y="284" font-size="14" font-weight="700" fill="#2473B6">工质</text><text x="530" y="318" font-size="19" font-weight="700" fill="#102C55">HFE-7100  /  Novec 649</text>
+    <line x1="920" y1="272" x2="920" y2="320" stroke="#DDE3EA"/>
+    <text x="1000" y="284" font-size="14" font-weight="700" fill="#2473B6">加热基底</text><text x="1000" y="318" font-size="19" font-weight="700" fill="#102C55">透明蓝宝石基底</text>
+    <line x1="1390" y1="272" x2="1390" y2="320" stroke="#DDE3EA"/>
+    <text x="1440" y="284" font-size="14" font-weight="700" fill="#2473B6">测量方法</text><text x="1440" y="318" font-size="19" font-weight="700" fill="#102C55">高速 IR  +  LED 反射成像</text>
+  </g>
+
+  <!-- Editable conceptual experiment diagram -->
+  <g transform="translate(96 337)">
+    <rect x="0" y="0" width="920" height="566" fill="#F0F5F8" stroke="#D5DDE6" stroke-width="2"/>
+    <text x="28" y="38" font-size="16" font-weight="700" fill="#174478">实验与双通道诊断（概念示意）</text>
+    <!-- vessel -->
+    <path d="M55 90 L55 405 Q55 430 82 430 L570 430 Q596 430 596 405 L596 90" fill="none" stroke="#6E879B" stroke-width="7"/>
+    <path d="M55 90 Q55 55 90 55 L560 55 Q596 55 596 90" fill="none" stroke="#6E879B" stroke-width="7"/>
+    <path d="M67 150 Q160 137 250 150 T430 150 T584 150 L584 390 Q584 415 560 415 L92 415 Q67 415 67 390 Z" fill="url(#fluid)"/>
+    <path d="M67 150 Q160 137 250 150 T430 150 T584 150" fill="none" stroke="#7AAFC5" stroke-width="4"/>
+    <!-- bubbles -->
+    <g fill="#FFFFFF" fill-opacity=".65" stroke="#72A9C3" stroke-width="2">
+      <circle cx="160" cy="302" r="12"/><circle cx="160" cy="275" r="8"/><circle cx="160" cy="250" r="5"/>
+      <circle cx="280" cy="295" r="24"/><circle cx="280" cy="257" r="15"/><circle cx="280" cy="226" r="8"/>
+      <circle cx="420" cy="306" r="17"/><circle cx="420" cy="275" r="10"/><circle cx="420" cy="250" r="6"/>
+      <circle cx="510" cy="322" r="10"/><circle cx="510" cy="298" r="7"/>
+    </g>
+    <!-- heater and sapphire -->
+    <rect x="70" y="390" width="510" height="28" rx="3" fill="url(#sapphire)" stroke="#49B6C8" stroke-width="3"/>
+    <rect x="80" y="420" width="490" height="23" fill="url(#heat)" opacity=".9"/>
+    <path d="M215 390 Q248 366 281 390 Q314 404 344 390" fill="#D9DDE0" stroke="#E18B54" stroke-width="3"/>
+    <path d="M360 390 Q415 344 470 390 Q485 401 501 390" fill="#D9DDE0" stroke="#E18B54" stroke-width="3"/>
+    <path d="M295 390 Q312 378 326 390" fill="#D9DDE0" stroke="#E18B54" stroke-width="2"/>
+    <text x="85" y="477" font-size="15" fill="#536478">透明蓝宝石加热基底</text>
+    <text x="85" y="500" font-size="15" fill="#536478">局部干燥区与汽泡接触线</text>
+    <!-- LED source and reflected imaging below -->
+    <rect x="120" y="512" width="58" height="28" rx="8" fill="#344C66"/>
+    <circle cx="149" cy="511" r="12" fill="#44D2E6" stroke="#FFFFFF" stroke-width="3"/>
+    <path d="M149 502 L149 407" stroke="#39C7DD" stroke-width="5" stroke-opacity=".75" marker-end="url(#arrowCyan)"/>
+    <rect x="290" y="514" width="104" height="34" rx="7" fill="#334A63"/>
+    <circle cx="310" cy="531" r="12" fill="#9CB9CD" stroke="#E8F1F5" stroke-width="3"/>
+    <path d="M310 515 L310 404" stroke="#39C7DD" stroke-width="3" stroke-dasharray="7 7" marker-end="url(#arrowCyan)"/>
+    <text x="405" y="535" font-size="14" fill="#2473B6">LED 反射光学成像（从基底下方）</text>
+    <!-- IR path represented as separate diagnostic branch, not a physical layout claim -->
+    <g transform="translate(630 58)">
+      <rect x="0" y="0" width="250" height="166" rx="8" fill="#FFFFFF" stroke="#D5DDE6" stroke-width="2"/>
+      <text x="18" y="28" font-size="15" font-weight="700" fill="#174478">红外热响应</text>
+      <rect x="18" y="44" width="214" height="103" rx="5" fill="#163F7C"/>
+      <path d="M22 120 C52 92 67 116 94 88 S140 76 158 97 S196 60 230 70 L230 147 L22 147 Z" fill="#2473B6"/>
+      <path d="M22 130 C52 105 67 127 94 103 S140 90 158 109 S196 74 230 86 L230 147 L22 147 Z" fill="#E58A45" opacity=".9"/>
+      <path d="M80 120 C101 103 123 104 137 115 C148 124 160 118 170 105 C180 92 200 92 213 104 L213 147 L80 147 Z" fill="#F3C15E"/>
+      <text x="18" y="160" font-size="11" fill="#647386">示意热图，非论文原始数据</text>
+    </g>
+    <!-- Optical image branch -->
+    <g transform="translate(630 260)">
+      <rect x="0" y="0" width="250" height="166" rx="8" fill="#FFFFFF" stroke="#D5DDE6" stroke-width="2"/>
+      <text x="18" y="28" font-size="15" font-weight="700" fill="#174478">LED 反射光学图像</text>
+      <rect x="18" y="44" width="214" height="103" rx="5" fill="#4C5660"/>
+      <g fill="#6E7B85" stroke="#D9E1E6" stroke-width="2">
+        <circle cx="55" cy="75" r="13"/><circle cx="100" cy="66" r="9"/><circle cx="190" cy="75" r="12"/>
+      </g>
+      <path d="M95 112 C103 88 137 80 164 95 C188 108 190 130 168 137 C140 145 108 139 95 112 Z" fill="#D6D8D8" stroke="#F4F5F5" stroke-width="3"/>
+      <path d="M42 126 C50 109 68 107 79 121 C85 132 74 140 60 139 C47 138 39 133 42 126 Z" fill="#B9C2C9" stroke="#F4F5F5" stroke-width="2"/>
+      <text x="18" y="160" font-size="11" fill="#647386">示意图像，非论文原始数据</text>
+    </g>
+    <path d="M585 255 C615 255 612 140 630 140" fill="none" stroke="#2473B6" stroke-width="2" stroke-dasharray="6 6" marker-end="url(#arrowBlue)"/>
+    <path d="M585 330 C615 330 612 340 630 340" fill="none" stroke="#2473B6" stroke-width="2" stroke-dasharray="6 6" marker-end="url(#arrowBlue)"/>
+  </g>
+  <text x="96" y="926" font-size="14" fill="#647386">概念示意，非论文原图；测量路径与装置比例已简化</text>
+
+  <!-- Evidence observations -->
+  <text x="1060" y="359" font-size="18" font-weight="700" fill="#2473B6">论文报告的三个关键观察</text>
+  <line x1="1060" y1="375" x2="1824" y2="375" stroke="#AEBBC9" stroke-width="2"/>
+  <text x="1060" y="418" font-size="21" font-weight="700" fill="#2473B6">01</text>
+  <text x="1118" y="418" font-size="21" font-weight="700" fill="#102C55">CHF 附近：干斑面积分布出现双峰特征</text>
+  <text x="1118" y="456" font-size="16" fill="#3F5064">临近临界热流时，近壁两相流结构与干斑演化图景发生变化。</text>
+  <line x1="1118" y1="480" x2="1824" y2="480" stroke="#DDE3EA"/>
+  <text x="1060" y="524" font-size="21" font-weight="700" fill="#2473B6">02</text>
+  <text x="1118" y="524" font-size="21" font-weight="700" fill="#102C55">大尺度、长寿命干燥区域</text>
+  <text x="1118" y="562" font-size="16" fill="#3F5064">论文报告：这类区域出现在不可逆干燥区形成之前。</text>
+  <line x1="1118" y1="586" x2="1824" y2="586" stroke="#DDE3EA"/>
+  <text x="1060" y="630" font-size="21" font-weight="700" fill="#2473B6">03</text>
+  <text x="1118" y="630" font-size="21" font-weight="700" fill="#102C55">不可逆干燥区域的传播速率</text>
+  <text x="1118" y="668" font-size="16" fill="#3F5064">测量其增长速率，并与行进热波解析模型进行比较。</text>
+  <line x1="1118" y1="692" x2="1824" y2="692" stroke="#DDE3EA"/>
+  <text x="1060" y="735" font-size="15" font-weight="700" fill="#2473B6">图像分析提取的量</text>
+  <g font-size="17" font-weight="700" fill="#174478">
+    <text x="1060" y="772">干斑密度</text><text x="1240" y="772">接触线长度</text>
+    <text x="1430" y="772">空隙率</text><text x="1610" y="772">干斑尺寸</text>
+  </g>
+
+  <!-- Process -->
+  <line x1="96" y1="940" x2="1824" y2="940" stroke="#AEBBC9" stroke-width="2"/>
+  <text x="96" y="968" font-size="15" font-weight="700" fill="#2473B6">研究流程</text>
+  <g>
+    <text x="96" y="1000" font-size="16" font-weight="700" fill="#2473B6">01</text><text x="140" y="1000" font-size="18" font-weight="700" fill="#102C55">沸腾实验</text><text x="140" y="1029" font-size="14" fill="#3F5064">局部干斑形成与演化</text>
+    <line x1="451" y1="991" x2="501" y2="991" stroke="#9BAABD" stroke-width="2"/><path d="M492 983 L501 991 L492 999" fill="none" stroke="#9BAABD" stroke-width="2"/>
+    <text x="535" y="1000" font-size="16" font-weight="700" fill="#2473B6">02</text><text x="579" y="1000" font-size="18" font-weight="700" fill="#102C55">双通道记录</text><text x="579" y="1029" font-size="14" fill="#3F5064">红外热响应 / LED 反射图像</text>
+    <line x1="890" y1="991" x2="940" y2="991" stroke="#9BAABD" stroke-width="2"/><path d="M931 983 L940 991 L931 999" fill="none" stroke="#9BAABD" stroke-width="2"/>
+    <text x="974" y="1000" font-size="16" font-weight="700" fill="#2473B6">03</text><text x="1018" y="1000" font-size="18" font-weight="700" fill="#102C55">CNN 辅助识别</text><text x="1018" y="1029" font-size="14" fill="#3F5064">干斑区域分割与统计</text>
+    <line x1="1329" y1="991" x2="1379" y2="991" stroke="#9BAABD" stroke-width="2"/><path d="M1370 983 L1379 991 L1370 999" fill="none" stroke="#9BAABD" stroke-width="2"/>
+    <text x="1413" y="1000" font-size="16" font-weight="700" fill="#2473B6">04</text><text x="1457" y="1000" font-size="18" font-weight="700" fill="#102C55">时空分析</text><text x="1457" y="1029" font-size="14" fill="#3F5064">面积、密度、尺寸与传播</text>
+  </g>
+  <line x1="96" y1="1046" x2="1824" y2="1046" stroke="#DDE3EA"/>
+  <text x="96" y="1067" font-size="13" fill="#647386">边界：特定介电液体沸腾实验，不等同于密封超薄铜水 VC 或手机器件验证。</text>
+  <text x="1824" y="1067" text-anchor="end" font-size="13" font-weight="700" fill="#174478">Surtaev et al. · IJHMT 255 (2026), 127855  |  06 / 18</text>
+</g>
+</svg>
