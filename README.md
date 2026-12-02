@@ -1,6 +1,6 @@
 # Russia-Thermal｜俄罗斯智能手机热管理科研洞察
 
-## 当前阶段（2026-12-02）：S8 领导汇报 PPT 内容对齐与制作
+## 当前阶段（2026-12-02）：S8 四页 PPT 视觉样板已生成，待验收
 
 - [俄罗斯热管理技术与科研能力综合研究报告（v1.1）](reports/russia-thermal-final-research-report-2026-12-01.md)：已完成事实/来源审计、关键基线补强、专利边界补充和技术表达修订；不代表手机级实证或合作授权。
 - [正式 Word 报告 v1.1](reports/russia-thermal-final-research-report-2026-12-01-v1.1.docx)：完整正文，13张图表以微软雅黑字体SVG为主图层，另含PNG兼容回退；Word正文、样式和默认字体均显式指定微软雅黑。
@@ -9,7 +9,8 @@
 - **Office字体硬性规范**：[Word/PPT全部使用微软雅黑（Microsoft YaHei）](reports/presentation/OFFICE-FONT-STANDARD.md)，禁止混用或依赖主题默认字体。
 - **PPT 当前执行契约：** [18页PPT v1.1内容对齐与制作契约](reports/presentation/Russia-Thermal-PPT-v1.1-content-reconciliation-and-production-contract-2026-12-02.md)。旧版10月逐页设计必须以12月1日最终报告v1.1校准，不能直接沿用。
 - [首批四页样板文案与双部分Notes](reports/presentation/Russia-Thermal-PPT-v1.1-pilot-pages-P02-P04-P08-P17-2026-12-02.md)：P02/P04/P08/P17已按v1.1更新。
-- 当前下一步：生成这四张16:9视觉样张并验收；通过后完成其余14页文案/Notes对齐，再分批生成可编辑PPTX。所有文字必须使用微软雅黑。当前尚无最终PPTX。
+- [四页视觉样板构建与QA](reports/presentation/Russia-Thermal-PPT-v1.1-pilot-visual-QA-2026-12-02.md)：4页16:9原生可编辑PPTX、PDF和PNG已生成；字体声明、Notes、画布边界和LibreOffice渲染检查通过。
+- 当前下一步：用户验收四页视觉方向。确认后完成其余14页文案/Notes对齐，再分批生成完整18页可编辑PPTX。Windows PowerPoint实际字体检查尚待安装微软雅黑的环境完成；当前没有最终18页PPTX。
 
 ## 历史阶段记录：S5 WP1/WP2（已完成）
 
