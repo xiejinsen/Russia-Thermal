@@ -4,8 +4,8 @@ DO NOT EDIT - GENERATED FROM CANONICAL OBJECTS
 
 - authority: AUTHORITATIVE_V2_1_MAIN
 - mode: PHASE1_PUBLIC_EVIDENCE_RESEARCH
-- phase: S7_DOCX_AND_FIGURE_BANK_COMPLETE
-- next: Review the regenerated DOCX with Microsoft YaHei SVG figures; after acceptance, reuse SVG/CSV/source assets for the leadership PPT, enforcing the project-wide Microsoft YaHei font standard.
+- phase: S8_PPT_CONTENT_RECONCILIATION
+- next: Align all 18 slide texts, source footers and dual-part speaker notes with final report v1.1; then render P02/P04/P08/P17 pilot slides for visual review before full PPT production.
 
 ## Directions
 
