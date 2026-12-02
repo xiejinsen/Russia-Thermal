@@ -2,8 +2,8 @@
 
 authority: AUTHORITATIVE_V2_1_MAIN
 research_mode: PHASE1_PUBLIC_EVIDENCE_RESEARCH
-current_phase: S8_P02_VISUAL_PILOT_PENDING_REVIEW
-next_action: Review the P02 editorial visual draft; if accepted, produce P04/P06/P08/P09/P16/P18 page-specific PNGs, then review all seven before SlidePoise image-to-PPTX.
+current_phase: S8_P04_VISUAL_PILOT_PENDING_REVIEW
+next_action: P02 editorial direction accepted; review the P04 institution-network visual pilot. If accepted, produce P06/P08/P09/P16/P18 page-specific PNGs, then review all seven before SlidePoise image-to-PPTX.
 
 - [Capability-first presentation reframing](../reports/presentation/2026-12-02-capability-first-presentation-reframing.md): user-confirmed objective is to explain Russian research teams, topics, methods, facilities and evidence to HQ; the presentation is not a phone-product transfer or investment assessment. The proposed HQ decision is whether to authorize limited initial academic exchanges.
 - [PPT v1.2 capability-first storyboard](../reports/presentation/Russia-Thermal-PPT-v1.2-capability-first-storyboard-2026-12-02.md): complete 18-slide narrative, page roles, capability profiles, researcher shortlist, exchange agenda and HQ decision request. This is now the authoritative content architecture.
