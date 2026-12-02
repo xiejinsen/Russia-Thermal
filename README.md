@@ -1,6 +1,6 @@
 # Russia-Thermal｜俄罗斯智能手机热管理科研洞察
 
-## 当前阶段（2026-12-02）：S8 四页样板按 Audience Language v2 重写，待验收
+## 当前阶段（2026-12-02）：S8 汇报定位调整为俄罗斯科研能力介绍，重构页面内容
 
 - [俄罗斯热管理技术与科研能力综合研究报告（v1.1）](reports/russia-thermal-final-research-report-2026-12-01.md)：已完成事实/来源审计、关键基线补强、专利边界补充和技术表达修订；不代表手机级实证或合作授权。
 - [正式 Word 报告 v1.1](reports/russia-thermal-final-research-report-2026-12-01-v1.1.docx)：完整正文，13张图表以微软雅黑字体SVG为主图层，另含PNG兼容回退；Word正文、样式和默认字体均显式指定微软雅黑。
@@ -11,9 +11,10 @@
 - [首批四页样板文案与双部分Notes](reports/presentation/Russia-Thermal-PPT-v1.1-pilot-pages-P02-P04-P08-P17-2026-12-02.md)：P02/P04/P08/P17已按v1.1更新。
 - [首轮卡片式视觉样板 QA](reports/presentation/Russia-Thermal-PPT-v1.1-pilot-visual-QA-2026-12-02.md)：用户认为 AI 感过重，已标记为历史/废弃，不得作为正式视觉基准。
 - [P02/P08 编辑式重设计 v2 QA](reports/presentation/Russia-Thermal-PPT-v1.1-P02-P08-editorial-redesign-v2-QA-2026-12-02.md)：用户已接受其版式方向，作为视觉锚点。
-- [正式汇报材料表达规范](reports/presentation/PRESENTATION-LANGUAGE-STANDARD.md)：不显示研究过程编号、内部状态码和来源档案号；文字采用自然、具体、面向听众的技术表达。
-- [四页 Audience Language v2 QA](reports/presentation/Russia-Thermal-PPT-v1.1-P02-P04-P08-P17-audience-language-v2-QA-2026-12-02.md)：P02/P04/P08/P17 的投影文字与 Speaker Notes 已重写；内部编号清理、字体、Notes、边界和渲染检查通过，当前等待用户验收。
-- 当前下一步：用户验收四页新版的文字表达和 P04/P17 页面；通过后按同一规范完成剩余14页内容/Notes，再制作完整18页。Windows PowerPoint 实际字体检查仍待安装微软雅黑的环境完成。
+- [汇报定位调整记录](reports/presentation/2026-12-02-capability-first-presentation-reframing.md)：本次汇报以俄罗斯热管理研究团队和科研能力为主线，不再以手机产品迁移或是否投入为主线；最终决策请求改为是否批准有限范围的初步学术交流。
+- [正式汇报材料表达规范](reports/presentation/PRESENTATION-LANGUAGE-STANDARD.md)：不显示研究过程编号、内部状态码和来源档案号；文字自然、具体，避免 AI 模板感；同时执行科研能力优先的内容定位。
+- [四页 Audience Language v2 QA](reports/presentation/Russia-Thermal-PPT-v1.1-P02-P04-P08-P17-audience-language-v2-QA-2026-12-02.md)：原四页技术构建、字体、Notes 和渲染 QA 记录保留，但内容框架已被最新定位取代，不能作为当前内容验收版本。
+- 当前下一步：重写 18 页叙事和逐页内容合同，重做 P02/P04/P08/P17 样板；重点删除原第17页“是否值得继续投入”技术验证门，改为初步学术交流建议。
 
 ## 历史阶段记录：S5 WP1/WP2（已完成）
 
