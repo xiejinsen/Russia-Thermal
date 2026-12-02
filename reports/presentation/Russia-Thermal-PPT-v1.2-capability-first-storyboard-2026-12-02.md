@@ -1,7 +1,7 @@
 # Russia-Thermal PPT v1.2｜科研能力优先的领导汇报整体设计
 
 **日期：** 2026-12-02  
-**状态：** PROPOSED_STORYBOARD / USER_DIRECTION_CONFIRMED / CONTENT_REBUILD_REQUIRED  
+**状态：** USER_DIRECTION_CONFIRMED / 18_SLIDE_STORYBOARD_LOCKED / SEVEN_PAGE_CONTENT_CONTRACT_DRAFTED / VISUAL_PRODUCTION_PENDING  
 **适用范围：** 本次面向总部领导的俄罗斯热管理科研能力介绍 PPT。  
 **研究事实基线：** [最终研究报告 v1.1](../russia-thermal-final-research-report-2026-12-01.md)及对应来源、Claim、Actor、Capability 档案。  
 **本文件用途：** 定义汇报目的、讲述逻辑、18页结构、每页信息任务和视觉表达；不是已完成的逐页文案，也不代表外联或合作已获批准。
@@ -170,6 +170,10 @@ P06–P14 不能只放论文标题或研究者照片。每页至少回答：
 这些内容并非无价值，而是属于下一阶段具体研究问题确定后的技术论证材料。本次领导汇报不应让它们压过俄罗斯科研能力本身。
 
 ---
+
+## 7.1 七页代表样板内容合同
+
+已形成 [P02/P04/P06/P08/P09/P16/P18七页内容合同](./Russia-Thermal-PPT-v1.2-seven-page-pilot-content-contract-2026-12-02.md)，包含正式投影文案、构图说明、双部分Speaker Notes、来源与事实QA。后续视觉制作以该合同为准；如原始来源更新，先修订内容合同再更新PNG。
 
 ## 8. 制作顺序与验收门槛
 
