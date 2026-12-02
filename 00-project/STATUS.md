@@ -2,12 +2,12 @@
 
 authority: AUTHORITATIVE_V2_1_MAIN
 research_mode: PHASE1_PUBLIC_EVIDENCE_RESEARCH
-current_phase: S8_SEVEN_PAGE_PILOT_CONTENT_CONTRACT_COMPLETE
-next_action: Produce the seven representative PNG slide designs from the approved content contract, starting with P02; preserve the accepted Editorial v2 direction and keep text/diagrams editable in the subsequent SlidePoise PPTX.
+current_phase: S8_P02_VISUAL_PILOT_PENDING_REVIEW
+next_action: Review the P02 editorial visual draft; if accepted, produce P04/P06/P08/P09/P16/P18 page-specific PNGs, then review all seven before SlidePoise image-to-PPTX.
 
 - [Capability-first presentation reframing](../reports/presentation/2026-12-02-capability-first-presentation-reframing.md): user-confirmed objective is to explain Russian research teams, topics, methods, facilities and evidence to HQ; the presentation is not a phone-product transfer or investment assessment. The proposed HQ decision is whether to authorize limited initial academic exchanges.
 - [PPT v1.2 capability-first storyboard](../reports/presentation/Russia-Thermal-PPT-v1.2-capability-first-storyboard-2026-12-02.md): complete 18-slide narrative, page roles, capability profiles, researcher shortlist, exchange agenda and HQ decision request. This is now the authoritative content architecture.
-- [Seven-page pilot content contract](../reports/presentation/Russia-Thermal-PPT-v1.2-seven-page-pilot-content-contract-2026-12-02.md): P02/P04/P06/P08/P09/P16/P18 slide copy, visual composition, two-part Speaker Notes, source citations and factual QA are drafted. No PNG/PPTX has been produced in this step.
+- [Seven-page pilot content contract](../reports/presentation/Russia-Thermal-PPT-v1.2-seven-page-pilot-content-contract-2026-12-02.md): P02/P04/P06/P08/P09/P16/P18 slide copy, visual composition, two-part Speaker Notes, source citations and factual QA are drafted. P02's 1920×1080 editorial PNG preview is rendered; the editable SVG source and [visual QA record](../reports/presentation/Russia-Thermal-PPT-v1.2-P02-visual-pilot-QA-2026-12-02.md) are committed. PPTX conversion has not started.
 - The existing four-page Audience Language v2 deck passed its build checks, but its product-transfer framing is superseded. P02/P04/P17 need substantive rewriting; P08's experimental case remains useful with a lighter product-transfer caveat.
 - [S5 WP2 phone baseline normalization matrix v0.1](../analysis/audits/s5-phone-baseline-normalization-matrix-2026-12-01.md): source-level first pass completed for (A) sustained hotspot / UTVC, (B) burst-dryout-rewet-recovery, and (C) multi-source LHP. Numeric claims remain attached to their own apparatus; no cross-device leaderboard created.
 - Main normalization findings: China has the most phone-proximate public UTVC/device-stack evidence (0.31/0.41 mm micromembrane UTVC, 0.39/0.4 mm sealed UTVC and smartphone-display stack); global internal T/P instrumentation plus saturation-aware transient models already provide strong dryout/rewet ground truth and prediction baselines; China dual/multi-evaporator LHP work refutes broad Russian uniqueness in operating-limit physics but remains laptop/bench scale.
