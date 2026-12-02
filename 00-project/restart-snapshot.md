@@ -4,8 +4,8 @@ DO NOT EDIT - GENERATED FROM CANONICAL OBJECTS
 
 - authority: AUTHORITATIVE_V2_1_MAIN
 - mode: PHASE1_PUBLIC_EVIDENCE_RESEARCH
-- phase: S8_PPT_CONTENT_RECONCILIATION
-- next: Align all 18 slide texts, source footers and dual-part speaker notes with final report v1.1; then render P02/P04/P08/P17 pilot slides for visual review before full PPT production.
+- phase: S8_PPT_PILOT_COPY_READY
+- next: Render P02/P04/P08/P17 as 16:9 visual pilots using Microsoft YaHei; review readability, diagrams, arrows and density before approval to produce the full 18-slide deck.
 
 ## Directions
 
