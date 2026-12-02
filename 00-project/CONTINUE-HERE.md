@@ -8,6 +8,7 @@
 - 旧版 18 页 Gate 0–2 逐页文案（2026-10-09/10）仍可复用页面结构、Notes 和逻辑，但不得直接作为当前事实源；所有页面以 2026-12-01 研究报告 v1.1 为准。
 - 用户明确反馈首轮卡片式样板 AI 感重；该版已标记为 SUPERSEDED，不作为视觉基准。
 - P02 / P08 的编辑式构图已获用户明确接受，继续作为视觉锚点：P02 为非对称管理简报；P08 为实验元数据 + 原生可编辑概念剖面 + 论文发现层级。详见 [P02/P08 QA](../reports/presentation/Russia-Thermal-PPT-v1.1-P02-P08-editorial-redesign-v2-QA-2026-12-02.md)。
+- 正式 Word 报告 v1.1 仍保留部分内部方向/状态标签，便于审计追溯；尚未按新规范制作读者版。若该报告也要直接分发给领导或外部专家，应另生成读者版，不覆盖已审计的 v1.1 底稿。
 - 用户新增正式材料约束：正文和 Speaker Notes 不得出现 P1/P2、RESERVE/WATCH/HOLD、G0–G5、M0–M3、L0–L2 等研究过程编号或状态码；文字要自然、具体，避免 AI 模板感。该要求适用于 PPT、摘要、报告正文、图表和 Notes，内部研究仓库可保留编号追溯。
 - 已建立 [正式汇报材料表达规范](../reports/presentation/PRESENTATION-LANGUAGE-STANDARD.md)，并完成四页 Audience Language v2 文字重写。P02/P04/P08/P17 的投影内容、Speaker Notes、内部编号扫描和结构 QA 见 [Audience Language v2 QA](../reports/presentation/Russia-Thermal-PPT-v1.1-P02-P04-P08-P17-audience-language-v2-QA-2026-12-02.md)。当前等待用户验收四页新文本及 P04/P17 页面。
 - 旧 A/B HTML 试制仅作为历史设计经验；其矩阵可读性与视觉层次已吸收进当前页面级构图。当前不再等待 A/B 方向选择，P02/P08 已验收，P04/P17 等待逐页验收。
