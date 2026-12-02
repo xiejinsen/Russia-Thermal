@@ -4,8 +4,8 @@ DO NOT EDIT - GENERATED FROM CANONICAL OBJECTS
 
 - authority: AUTHORITATIVE_V2_1_MAIN
 - mode: PHASE1_PUBLIC_EVIDENCE_RESEARCH
-- phase: S8_P02_P08_ACCEPTED_P04_P17_REVIEW
-- next: User review of P04/P17 editorial pilot; if accepted, lock the four page-role anchors, align the remaining 14 pages and their Notes, then begin batch production.
+- phase: S8_AUDIENCE_LANGUAGE_V2_REVIEW
+- next: User review of the four-page audience-language v2 pilot; if accepted, apply the same language standard to the remaining 14 pages and Notes, then begin batch production.
 
 ## Directions
 
