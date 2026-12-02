@@ -1,7 +1,9 @@
+> **视觉版本说明（2026-12-02）：** 本文件继续作为 P02/P04/P08/P17 的内容与双部分 Notes 合同；其中早期视觉建议不再是当前视觉规范。首轮卡片式样板已被用户拒绝。P02/P08 的当前视觉版本见 [Editorial Redesign v2 QA](./Russia-Thermal-PPT-v1.1-P02-P08-editorial-redesign-v2-QA-2026-12-02.md)；P04/P17 尚待按各自内容角色重新设计。
+
 # Russia-Thermal PPT v1.1｜首批四张样板页内容合同（P02 / P04 / P08 / P17）
 
 **日期：** 2026-12-02  
-**状态：** PILOT_RENDERED / USER_VISUAL_REVIEW_PENDING / NOT_VISUALLY_APPROVED  
+**状态：** CONTENT_AND_NOTES_CONTRACT / INITIAL_VISUAL_LAYOUT_SUPERSEDED  
 **内容权威：** [最终研究报告 v1.1](../russia-thermal-final-research-report-2026-12-01.md)  
 **制作约束：** [PPT v1.1 总体制作契约](./Russia-Thermal-PPT-v1.1-content-reconciliation-and-production-contract-2026-12-02.md)  
 **字体：** 所有 PPT 文本对象、图表文字和 Speaker Notes 必须为 Microsoft YaHei（微软雅黑）。
