@@ -1,7 +1,7 @@
 # Russia-Thermal PPT v1.2｜P06 实验诊断能力视觉样板与 QA
 
-**日期：** 2026-12-02  
-**状态：** PNG_RENDERED / SVG_SOURCE_CREATED / CONTENT_REVIEW_PASS / USER_VISUAL_REVIEW_PENDING  
+**日期：** 2026-12-04  
+**状态：** USER_APPROVED / EDITABLE_PPTX_BUILT / LEADERSHIP_COPY_CLEANUP_DONE / WINDOWS_POWERPOINT_RENDER_PENDING  
 **页面：** P06 Kutateladze Institute Laboratory 1.3  
 **画布：** 1920 × 1080（16:9）  
 **内容基线：** [七页样板内容合同](./Russia-Thermal-PPT-v1.2-seven-page-pilot-content-contract-2026-12-02.md)  
@@ -51,3 +51,12 @@
 ## 6. 下一步
 
 先由用户审阅 P06 的实验示意准确性、文字密度和信息层级。通过后继续制作 P08（MPEI 长期运行研究）；七页视觉样板全部通过后，再进入 SlidePoise image-to-PPTX 与可编辑性 QA。
+
+
+## 7. 用户审阅与领导汇报版修订（2026-12-04）
+
+- 用户确认P04/P06当前排版可以接受，并要求将制作说明和面向研究人员的事实核查文字从投影页面移出。
+- P06投影页保留实验对象、工质、透明蓝宝石基底、双通道测量方法、论文观察、图像分析和研究流程。
+- “概念示意/手机器件适用边界”等详细说明不再作为页面主文案；必要的装置属性和实验适用范围保留在Speaker Notes。
+- P06已进入三页可编辑审阅包；实验装置示意中的基底、加热面、气泡、干斑、测量路径、箭头和标注为独立PowerPoint对象，整页没有图片化。
+- 用户已确认领导汇报版可以接受。Windows PowerPoint实际字体渲染仍待安装微软雅黑的环境复核。
