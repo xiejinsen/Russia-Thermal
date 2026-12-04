@@ -1,6 +1,6 @@
-# 当前接续入口（2026-12-04）｜S8 科研能力优先的18页汇报：前8页可编辑审阅稿已补齐
+# 当前接续入口（2026-12-04）｜S8 科研能力优先的18页汇报：P10–P12可编辑审阅稿已完成
 
-## 当前阶段：P01–P08八页均已有原生可编辑页面草稿；P09、P16、P17、P18也已制作，等待分批审核与后续整合
+## 当前阶段：P01–P12均已有原生可编辑页面草稿；P16–P18也已制作，仅P13–P15待制作
 
 - **用户已明确本次汇报的核心目标：** 向总部领导讲清俄罗斯有哪些热管理研究团队、他们分别研究什么、具备哪些理论/实验/测量/建模/器件研究能力，以及这些能力由哪些公开成果支撑。
 - **这不是手机产品技术转移评估，也不是研发立项。** 不预设老师现有能力必须直接应用于公司产品；没有手机器件验证也不能作为否定科研能力的理由。
@@ -14,10 +14,10 @@
 - **第18页已再次调整：** 删除总部审批/交流请求，改为全篇研究能力总结；不出现“请总部批准”“是否同意交流”等措辞。
 - **其他页面也需要随之调整：** P02从“手机适用性判断”改为研究能力总览；P04改为研究对象、方法、代表成果和可确认能力；减少以中国/国际基线和手机迁移为主线的页面；P08保留为实验能力案例，但不让产品迁移限制占据主导。
 - **原四页 Audience Language v2 PPTX 已被 v1.2 科研能力优先内容取代。P02的 Editorial 视觉方向此前已获认可，但旧SVG底部仍残留审批请求；本轮已修正SVG并制作新的原生可编辑P02，当前版本等待用户审阅。P04已获认可；P06视觉稿等待审阅；P08保留主要实验内容并调整边界表达。P17已制作成新的研究议题框架页，等待用户审阅。不得直接以旧版四页内容继续批量生产。
-- **下一步执行：** 前8页P01–P08现均已有原生可编辑页面草稿；P09、P16、P17、P18也已有页面。接下来先请用户分批审核已完成页面，同时按v1.2 Storyboard制作剩余6页P10–P15。全部完成后，再进行18页标题串读、事实一致性、视觉一致性和Windows PowerPoint渲染审计。后续每页先写结论式标题，再组织证据和排版；直接交付可编辑PPTX，PNG/PDF只作预览，禁止用整页图片替代PPT页面。
+- **下一步执行：** P01–P12现均已有原生可编辑页面草稿；P16–P18也已有页面。仅剩P13–P15三页待制作。接下来完成这三页后，整合18页完整PPTX，进行标题串读、事实一致性、视觉一致性和Windows PowerPoint渲染审计。用户可并行审核当前分批审阅包；后续每页继续保持原生可编辑PPT，PNG/PDF只作预览，禁止用整页图片替代PPT页面。
 - 正式 Word 报告 v1.1 是研究审计底稿，保留内部方向/状态标签便于追溯；如需面向领导分发读者版，应单独制作，不覆盖审计底稿。
 
-- **前8页补齐结果（2026-12-04）：** P01/P03/P05/P07已新增原生可编辑审阅稿，连同P02/P04/P06/P08，前8页均已有可编辑页面。审阅QA见 [P01/P03/P05/P07 QA](../reports/presentation/Russia-Thermal-PPT-v1.2-P01-P03-P05-P07-editable-review-QA-2026-12-04.md)，Speaker Notes见 [P01/P03/P05/P07 Notes](../reports/presentation/Russia-Thermal-PPT-v1.2-P01-P03-P05-P07-speaker-notes-2026-12-04.md)。P07的2022联合加热实验、2024绝热狭缝流型研究和2026专利已按不同证据类型分开呈现。\n- **最新制作结果（2026-12-04）：** P02/P17两页原生可编辑审阅稿已完成，文件名为 `Russia-Thermal-v1.2-P02-P17-editable-review-v1.pptx`。两页分别含41和39个原生PowerPoint对象；文字、分隔线和标记均可编辑；两页均已写入Speaker Notes Part I/II；所有文本run显式指定Microsoft YaHei。LibreOffice PDF渲染通过，P02旧审批请求和内部状态码扫描通过。审阅QA见 [P02/P17可编辑审阅QA](../reports/presentation/Russia-Thermal-PPT-v1.2-P02-P17-editable-review-QA-2026-12-04.md)，备注见 [P02/P17 Speaker Notes](../reports/presentation/Russia-Thermal-PPT-v1.2-P02-P17-speaker-notes-2026-12-04.md)。Windows PowerPoint字体/版面复核及用户审核仍待完成。\n\n## 交付形式纠偏（2026-12-04）
+- **P10–P12制作结果（2026-12-04）：** 新增ITP-Ural环路热管、NovSU电渗泵主动回液、TPU激光表面工程三页。QA见 [P10/P11/P12 QA](../reports/presentation/Russia-Thermal-PPT-v1.2-P10-P11-P12-editable-review-QA-2026-12-04.md)，备注见 [P10/P11/P12 Notes](../reports/presentation/Russia-Thermal-PPT-v1.2-P10-P11-P12-speaker-notes-2026-12-04.md)。P12已将疏水化论文年份校正为2026，和2025年池沸腾论文分开。\n- **前8页补齐结果（2026-12-04）：** P01/P03/P05/P07已新增原生可编辑审阅稿，连同P02/P04/P06/P08，前8页均已有可编辑页面。审阅QA见 [P01/P03/P05/P07 QA](../reports/presentation/Russia-Thermal-PPT-v1.2-P01-P03-P05-P07-editable-review-QA-2026-12-04.md)，Speaker Notes见 [P01/P03/P05/P07 Notes](../reports/presentation/Russia-Thermal-PPT-v1.2-P01-P03-P05-P07-speaker-notes-2026-12-04.md)。P07的2022联合加热实验、2024绝热狭缝流型研究和2026专利已按不同证据类型分开呈现。\n- **最新制作结果（2026-12-04）：** P02/P17两页原生可编辑审阅稿已完成，文件名为 `Russia-Thermal-v1.2-P02-P17-editable-review-v1.pptx`。两页分别含41和39个原生PowerPoint对象；文字、分隔线和标记均可编辑；两页均已写入Speaker Notes Part I/II；所有文本run显式指定Microsoft YaHei。LibreOffice PDF渲染通过，P02旧审批请求和内部状态码扫描通过。审阅QA见 [P02/P17可编辑审阅QA](../reports/presentation/Russia-Thermal-PPT-v1.2-P02-P17-editable-review-QA-2026-12-04.md)，备注见 [P02/P17 Speaker Notes](../reports/presentation/Russia-Thermal-PPT-v1.2-P02-P17-speaker-notes-2026-12-04.md)。Windows PowerPoint字体/版面复核及用户审核仍待完成。\n\n## 交付形式纠偏（2026-12-04）
 
 - 用户明确要求审核可编辑PowerPoint，而不是PNG图片或整页图片化PPT。后续每页必须以原生PowerPoint文本框、形状、连接线、时间轴、图表和可编辑示意图构建。
 - 实验装置或复杂科研图可作为独立图片素材，但标题、正文、数据、箭头、流程和标注不得与整页合并为单张位图。
