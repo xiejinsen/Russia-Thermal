@@ -2,8 +2,8 @@
 
 authority: AUTHORITATIVE_V2_1_MAIN
 research_mode: PHASE1_PUBLIC_EVIDENCE_RESEARCH
-current_phase: S8_CONCLUSION_LED_TITLE_AUDIT_AND_P09_EDITABLE_PILOT_PENDING_REVIEW
-next_action: P08 accepted; review the conclusion-led P04/P06/P08 headlines and editable P09 mathematical-modelling pilot. After P09 approval, build P16/P18 as native editable PowerPoint pages; PNG/PDF are preview-only.
+current_phase: S8_P16_EDITABLE_REVIEW_READY_P18_NEXT
+next_action: P16 researcher-team matrix built as a native editable PowerPoint page and rendered; review the five-page editable deck, then build P18 as the final HQ decision-request page. PNG/PDF are preview-only.
 
 - [Capability-first presentation reframing](../reports/presentation/2026-12-02-capability-first-presentation-reframing.md): user-confirmed objective is to explain Russian research teams, topics, methods, facilities and evidence to HQ; the presentation is not a phone-product transfer or investment assessment. The proposed HQ decision is whether to authorize limited initial academic exchanges.
 - [PPT v1.2 capability-first storyboard](../reports/presentation/Russia-Thermal-PPT-v1.2-capability-first-storyboard-2026-12-02.md): complete 18-slide narrative, page roles, capability profiles, researcher shortlist, exchange agenda and HQ decision request. This is now the authoritative content architecture.
@@ -38,3 +38,5 @@ next_action: P08 accepted; review the conclusion-led P04/P06/P08 headlines and e
 
 
 - [Conclusion-led headline audit and P09 editable pilot QA](../reports/presentation/Russia-Thermal-PPT-v1.2-conclusion-led-headlines-and-P09-editable-pilot-QA-2026-12-04.md): P04/P06/P08/P09 headline revisions, P09 evidence and native-editability checks are recorded. The audience-language standard now requires each slide title to state its conclusion.
+
+- [P16 researcher-team matrix QA](../reports/presentation/Russia-Thermal-PPT-v1.2-P16-researcher-team-matrix-QA-2026-12-04.md): P16 built as native editable PowerPoint; latest official Lab 6.6 leadership roles corrected (Kochkin acting head; Kabov chief researcher/professor); 59 native shapes, 42 editable text objects, Notes and render checks passed.
