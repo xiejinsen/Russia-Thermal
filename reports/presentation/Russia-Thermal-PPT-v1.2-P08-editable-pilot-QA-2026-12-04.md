@@ -1,7 +1,7 @@
 # Russia-Thermal PPT v1.2｜P08 MPEI 长期运行研究可编辑样板 QA
 
 **日期：** 2026-12-04  
-**状态：** EDITABLE_PPTX_BUILT / PDF_RENDER_CHECKED / USER_REVIEW_PENDING  
+**状态：** EDITABLE_PPTX_BUILT / PDF_RENDER_CHECKED / USER_ACCEPTED / CONCLUSION_HEADLINE_REVISED  
 **页面：** P08 MPEI 长期运行研究  
 **画布：** 16:9（13.333 × 7.5 in）  
 **内容基线：** [七页样板内容合同](./Russia-Thermal-PPT-v1.2-seven-page-pilot-content-contract-2026-12-02.md)  
@@ -19,7 +19,7 @@
 ## 2. 页面内容
 
 ### 页面标题
-**42个月周期运行后，整体热性能与毛细状态呈现不同变化**
+**42个月运行研究显示：整体热阻约0.015 K/W，运行后毛细吸液速率下降**
 
 ### 研究对象
 - 不锈钢 R410A 两相热虹吸。
