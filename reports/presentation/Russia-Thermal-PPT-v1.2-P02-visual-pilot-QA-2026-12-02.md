@@ -57,6 +57,6 @@
 - 两页审阅包：`Russia-Thermal-v1.2-P02-P17-editable-review-v1.pptx`
 - PDF 预览：`Russia-Thermal-v1.2-P02-P17-editable-review-v1.pdf`
 - P02 SVG 源：[`P02-editorial-management-brief.svg`](./visual-pilots/v1.2/P02-editorial-management-brief.svg)
-- Speaker Notes：[`P02-P17-speaker-notes-v1.md`](./Russia-Thermal-PPT-v1.2-P02-P17-speaker-notes-2026-12-04.md)
+- Speaker Notes：[`Russia-Thermal-PPT-v1.2-P02-P17-speaker-notes-2026-12-04.md`](./Russia-Thermal-PPT-v1.2-P02-P17-speaker-notes-2026-12-04.md)
 
 **待完成：** 用户审阅当前 P02 文案与页面；在安装 Microsoft YaHei 的 Windows PowerPoint 环境复核字体、换行和实际投影效果。旧版 SVG 的审批请求已修正，不再作为当前内容基线。
