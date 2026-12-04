@@ -480,7 +480,7 @@ ICM这支数学团队研究的不是某一种热管器件，而是两相蒸发�
 | 机构 / 实验室 | 可核实的代表研究人员 | 公开研究主题 |
 |---|---|---|
 | Kutateladze Institute · Lab 1.3 | **Alexander N. Pavlenko**（实验室负责人）；**Anton S. Surtaev**（高级研究人员） | 沸腾危机、干斑演化和高速实验诊断 |
-| Kutateladze Institute · Lab 6.6 | **Oleg A. Kabov**（相关液膜研究线代表研究者） | 气液剪切液膜、界面失稳和局部加热 |
+| Kutateladze Institute · Lab 6.6 | **Dmitry Yu. Kochkin**（代理实验室主任）；**Oleg A. Kabov**（首席研究员、教授） | 气液剪切液膜、界面失稳、微通道与电子冷却 |
 | ICM · 力学微分方程系 | **Victoria B. Bekezhanova**（系负责人）；**Irina V. Stepanova**（高级研究人员） | 两相蒸发、热毛细对流和稳定性建模 |
 | ITP Ural · 热传递器件实验室 | **Yury F. Maydanik**（实验室负责人）；**Mariya A. Chernysheva、Sergey V. Vershinin**（高级研究人员）；**Anna S. Panasenko**（研究工程师） | 环路热管设计、实验与运行边界 |
 
@@ -504,7 +504,7 @@ ICM这支数学团队研究的不是某一种热管器件，而是两相蒸发�
 - 机构/实验室名称放第一层；人员姓名放第二层；职务用小号灰色文字；研究主题放第三层。
 - 不使用未经授权的个人照片；如无官方头像，不用AI生成人物肖像。
 - 可用细线把人员与所属实验室连接，但不要把跨机构共同作者画成同一团队成员。
-- Lab 6.6 的 Kabov 只标“相关研究线代表研究者”，不擅自添加未核实的现任职务或负责人头衔。
+- Lab 6.6 按2026-12-04最新官方页面更新：Dmitry Yu. Kochkin为代理实验室主任；Oleg A. Kabov为首席研究员、教授，不得把Kabov写成现任实验室主任。
 - MPEI Ivanov标为研究人员，不把他写成2026论文之外的合著者或实验室负责人。
 - TPU Feoktistov的项目负责人身份和研究组织职务分开表达；2026年论文的七位作者不能自动全部归属TPU。
 - 页面脚注可注明“职务核验日期：2026-12-02；外联前需再次复核”。
@@ -535,7 +535,7 @@ ICM数学团队由Victoria Bekezhanova负责，Irina Stepanova参与相关解析
 ## Speaker Notes Part II｜来源逐条说明
 
 - **Kutateladze Lab 1.3：** 官方实验室页面确认Alexander N. Pavlenko的负责人身份及Anton S. Surtaev当前在岗研究人员身份。Lab 1.3的论文作者名单不等同于当前员工名单；尤其不能把V. I. Zhukov与官方名录中的V. E. Zhukov混为一人。
-- **Kutateladze Lab 6.6：** 官方实验室页面确认该实验室及其研究方向；Oleg A. Kabov与液膜/界面研究线关联。由于当前公开资料对其现任正式岗位的确认不如Lab 1.3清晰，页面不添加“实验室主任”等未经核实头衔。
+- **Kutateladze Lab 6.6：** 2026-12-04核对的官方页面显示Dmitry Yu. Kochkin为代理实验室主任；官方人员名录列Oleg A. Kabov为首席研究员、教授。页面按此区分组织负责人和研究线代表。
 - **ICM：** 官方力学微分方程系页面确认Victoria B. Bekezhanova为系负责人；机构人员和研究记录将Irina V. Stepanova列为该系高级研究人员。两人属于数学研究线，不应与ICM电子热管理实验线混淆。
 - **ITP Ural：** 官方员工名录确认Yury F. Maydanik为热传递器件实验室负责人，Mariya A. Chernysheva和Sergey V. Vershinin为高级研究人员，Anna S. Panasenko为研究工程师。名录中的翻译人员不应列为热工研究人员。
 - **MPEI：** Nikita S. Ivanov的2026年长期运行论文为单作者；不要将Yuri Kuzma-Kichta或Maria Alyautdinova写成该论文共同作者。人员记录将Ivanov列为MPEI热物理研究人员/副教授，但不将其升级为实验室负责人。
