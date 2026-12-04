@@ -4,7 +4,7 @@
 **状态：** FULL_18_SLIDE_EDITABLE_DECK_ASSEMBLED / LOCAL_STRUCTURAL_QA_PASSED / AWAITING_USER_AND_WINDOWS_OFFICE_REVIEW  
 **正式审阅文件：** `Russia-Thermal-v1.2-Full-18-Slides-Editable-v1.pptx`  
 **PDF预览：** `Russia-Thermal-v1.2-Full-18-Slides-Editable-v1.pdf`  
-**完整交付包：** `Russia-Thermal-v1.2-Full-18-Slides-Delivery-Package-v1.zip`  
+**完整交付包：** `Russia-Thermal-v1.2-Full-18-Slides-Delivery-Package-v2.zip`  
 **QA数据：** `Russia-Thermal-v1.2-Full-18-Slides-QA-v1.json`
 
 ## 1. 整合范围与顺序
