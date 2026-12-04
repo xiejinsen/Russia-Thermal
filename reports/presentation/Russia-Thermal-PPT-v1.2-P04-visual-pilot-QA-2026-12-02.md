@@ -1,7 +1,7 @@
 # Russia-Thermal PPT v1.2｜P04 机构网络图视觉样板与 QA
 
-**日期：** 2026-12-02  
-**状态：** PNG_RENDERED / SVG_XML_VALID / CONTENT_REVIEW_PASS / USER_VISUAL_ACCEPTED  
+**日期：** 2026-12-04  
+**状态：** USER_APPROVED / EDITABLE_PPTX_BUILT / LEADERSHIP_COPY_CLEANUP_DONE / WINDOWS_POWERPOINT_RENDER_PENDING  
 **页面：** P04 科研机构与实验室分布  
 **画布：** 1920 × 1080（16:9）  
 **内容基线：** [七页样板内容合同](./Russia-Thermal-PPT-v1.2-seven-page-pilot-content-contract-2026-12-02.md)  
@@ -62,3 +62,13 @@
 ## 6. 下一步
 
 用户已确认P04的机构层级、城市分布、信息密度和文字清晰度符合预期。下一步审阅P06实验诊断页；通过后继续制作P08、P09、P16和P18。七页视觉样板全部通过后，再进入SlidePoise image-to-PPTX和可编辑性QA。
+
+
+## 7. 用户审阅与领导汇报版修订（2026-12-04）
+
+- 用户确认当前P04版式符合预期，并明确指出机构归属/合作关系核查文字属于制作和事实审计说明，不适合放在领导投影页。
+- 投影页已删除“机构归属要分清，研究关系不能画成合作关系”等制作者说明，以及对Frumkin Institute与TPU关系的防误读长句。
+- 机构层级和研究主题仍在图中分别呈现；跨机构论文/项目联系、机构关系核查细节保留在Speaker Notes。
+- P04已进入三页可编辑审阅包。版面中的标题、机构节点、文字、分隔线和关系层级均为独立PowerPoint对象，不是整页图片。
+- 用户已确认领导汇报版P04可以接受；后续不再把制图规则或审计提醒放回投影页面。
+- Windows PowerPoint实际字体渲染仍待安装微软雅黑的环境复核。
