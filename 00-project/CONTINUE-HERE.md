@@ -23,7 +23,7 @@
 - 实验装置或复杂科研图可作为独立图片素材，但标题、正文、数据、箭头、流程和标注不得与整页合并为单张位图。
 - PNG/PDF只用于视觉预览；正式审阅交付必须包含可编辑PPTX。
 - P04/P06已按领导汇报表达规范清理页面文字：机构关系核查、制图说明和详细证据限制放入Speaker Notes或研究仓库；投影页只保留研究对象、方法、发现和研究价值。
-- 当前审阅包：`Russia-Thermal-v1.2-P04-P06-P08-P09-conclusion-led-review-final.pptx`（P04/P06/P08/P09四页；当前对话已交付）。
+- 当前审阅包：`Russia-Thermal-v1.2-P04-P06-P08-P09-conclusion-led-review-final-v2.pptx`（P04/P06/P08/P09四页；当前对话已交付）。
 
 ## 全局Office字体硬性要求
 
