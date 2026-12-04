@@ -72,6 +72,6 @@
 
 - 两页审阅包：`Russia-Thermal-v1.2-P02-P17-editable-review-v1.pptx`
 - PDF 预览：`Russia-Thermal-v1.2-P02-P17-editable-review-v1.pdf`
-- Speaker Notes：[`P02-P17-speaker-notes-v1.md`](./Russia-Thermal-PPT-v1.2-P02-P17-speaker-notes-2026-12-04.md)
+- Speaker Notes：[`Russia-Thermal-PPT-v1.2-P02-P17-speaker-notes-2026-12-04.md`](./Russia-Thermal-PPT-v1.2-P02-P17-speaker-notes-2026-12-04.md)
 
 **待完成：** 用户审阅页面标题、三栏问题和人员信息范围；在 Windows PowerPoint 环境复核字体与版面。
